@@ -9,6 +9,19 @@
     "geom:bbox":"125.57,38.70811,125.57,38.70811",
     "geom:latitude":38.70811,
     "geom:longitude":125.57,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"12902805",
+    "gn:asciiname":"Ihwa-dong",
+    "gn:country_code":"KP",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903170,
+    "gn:latitude":38.70811,
+    "gn:longitude":125.57,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ihwa-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747021 (Nampho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903170"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +81,7 @@
         }
     ],
     "wof:id":9895033973,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ihwa-dong",
     "wof:parent_id":1108747021,
     "wof:placetype":"locality",

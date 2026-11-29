@@ -9,6 +9,18 @@
     "geom:bbox":"129.40016,41.25422,129.40016,41.25422",
     "geom:latitude":41.25422,
     "geom:longitude":129.40016,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Buhwa-dong",
+    "gn:country_code":"KP",
+    "gn:dem":296,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094578,
+    "gn:latitude":41.25422,
+    "gn:longitude":129.40016,
+    "gn:modification_date":"2025-08-14",
+    "gn:name":"Buhwa-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094578: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094578"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032889,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Buhwa-dong",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

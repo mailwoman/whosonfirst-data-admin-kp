@@ -9,6 +9,19 @@
     "geom:bbox":"126.97045,38.95744,126.97045,38.95744",
     "geom:latitude":38.95744,
     "geom:longitude":126.97045,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870370",
+    "gn:asciiname":"Ha-dong",
+    "gn:country_code":"KP",
+    "gn:dem":456,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13542915,
+    "gn:latitude":38.95744,
+    "gn:longitude":126.97045,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Ha-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13542915: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13542915"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034792,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ha-dong",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

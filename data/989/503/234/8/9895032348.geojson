@@ -9,6 +9,18 @@
     "geom:bbox":"125.36945,38.17924,125.36945,38.17924",
     "geom:latitude":38.17924,
     "geom:longitude":125.36945,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Hwanggum-ni",
+    "gn:country_code":"KP",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1930943,
+    "gn:latitude":38.17924,
+    "gn:longitude":125.36945,
+    "gn:modification_date":"2022-11-12",
+    "gn:name":"Hwangg\u016dm-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747921 (Phyoksong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1930943: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1930943"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032348,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hwangg\u016dm-ni",
     "wof:parent_id":1108747921,
     "wof:placetype":"locality",

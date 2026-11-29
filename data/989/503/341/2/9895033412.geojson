@@ -9,6 +9,18 @@
     "geom:bbox":"127.09474,38.41712,127.09474,38.41712",
     "geom:latitude":38.41712,
     "geom:longitude":127.09474,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Sep'a-ri",
+    "gn:country_code":"KP",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500164,
+    "gn:latitude":38.41712,
+    "gn:longitude":127.09474,
+    "gn:modification_date":"2022-11-13",
+    "gn:name":"Sep'a-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747947 (Pyonggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500164"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033412,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sep'a-ri",
     "wof:parent_id":1108747947,
     "wof:placetype":"locality",

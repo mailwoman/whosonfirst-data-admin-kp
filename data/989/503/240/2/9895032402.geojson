@@ -9,6 +9,18 @@
     "geom:bbox":"126.22449,38.46978,126.22449,38.46978",
     "geom:latitude":38.46978,
     "geom:longitude":126.22449,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Kulch'on-dong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1948259,
+    "gn:latitude":38.46978,
+    "gn:longitude":126.22449,
+    "gn:modification_date":"2026-06-17",
+    "gn:name":"Kulch'on-dong-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1948259: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1948259"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032402,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kulch'on-dong-ma\u016dl",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

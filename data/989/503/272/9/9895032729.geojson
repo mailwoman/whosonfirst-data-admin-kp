@@ -9,6 +9,18 @@
     "geom:bbox":"129.98826,42.46594,129.98826,42.46594",
     "geom:latitude":42.46594,
     "geom:longitude":129.98826,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Kalmadok",
+    "gn:country_code":"KP",
+    "gn:dem":468,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12086190,
+    "gn:latitude":42.46594,
+    "gn:longitude":129.98826,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Kalmad\u014fk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12086190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12086190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032729,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kalmad\u014fk",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

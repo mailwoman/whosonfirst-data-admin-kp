@@ -9,6 +9,18 @@
     "geom:bbox":"124.57406,39.76212,124.57406,39.76212",
     "geom:latitude":39.76212,
     "geom:longitude":124.57406,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Toromi",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13623691,
+    "gn:latitude":39.76212,
+    "gn:longitude":124.57406,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Tor\u014fmi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676633 (North P'y\u014fngan), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623691: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623691"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090360,
-    "wof:lastmodified":1795746181,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tor\u014fmi",
     "wof:parent_id":85676633,
     "wof:placetype":"locality",

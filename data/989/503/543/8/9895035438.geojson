@@ -9,6 +9,19 @@
     "geom:bbox":"126.42457,38.85595,126.42457,38.85595",
     "geom:latitude":38.85595,
     "geom:longitude":126.42457,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865975",
+    "gn:asciiname":"Chimak-tong",
+    "gn:country_code":"KP",
+    "gn:dem":411,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13603476,
+    "gn:latitude":38.85595,
+    "gn:longitude":126.42457,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Chimak-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748111 (Yonsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13603476: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13603476"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035438,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chimak-tong",
     "wof:parent_id":1108748111,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.08182,40.45848,125.08182,40.45848",
     "geom:latitude":40.45848,
     "geom:longitude":125.08182,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Soyonp'yong",
+    "gn:country_code":"KP",
+    "gn:dem":234,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12786243,
+    "gn:latitude":40.45848,
+    "gn:longitude":125.08182,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Soy\u014fnp'y\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747721 (Changsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12786243: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12786243"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033779,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Soy\u014fnp'y\u014fng",
     "wof:parent_id":1108747721,
     "wof:placetype":"locality",

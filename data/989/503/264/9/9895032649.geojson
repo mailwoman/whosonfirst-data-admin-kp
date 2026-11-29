@@ -9,6 +9,18 @@
     "geom:bbox":"129.84936,42.73143,129.84936,42.73143",
     "geom:latitude":42.73143,
     "geom:longitude":129.84936,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Chukki-dong",
+    "gn:country_code":"KP",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12083900,
+    "gn:latitude":42.73143,
+    "gn:longitude":129.84936,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Chukki-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12083900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12083900"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032649,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chukki-dong",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

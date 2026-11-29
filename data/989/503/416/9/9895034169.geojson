@@ -9,6 +9,19 @@
     "geom:bbox":"126.62232,39.79758,126.62232,39.79758",
     "geom:latitude":39.79758,
     "geom:longitude":126.62232,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1874668",
+    "gn:asciiname":"Tolmegi",
+    "gn:country_code":"KP",
+    "gn:dem":436,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13106421,
+    "gn:latitude":39.79758,
+    "gn:longitude":126.62232,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Tolmegi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747005 (Maengsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13106421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13106421"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034169,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tolmegi",
     "wof:parent_id":1108747005,
     "wof:placetype":"locality",

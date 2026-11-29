@@ -9,6 +9,18 @@
     "geom:bbox":"127.06686,38.43318,127.06686,38.43318",
     "geom:latitude":38.43318,
     "geom:longitude":127.06686,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Yangdae",
+    "gn:country_code":"KP",
+    "gn:dem":174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500165,
+    "gn:latitude":38.43318,
+    "gn:longitude":127.06686,
+    "gn:modification_date":"2022-11-13",
+    "gn:name":"Yangdae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747947 (Pyonggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500165"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033413,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yangdae",
     "wof:parent_id":1108747947,
     "wof:placetype":"locality",

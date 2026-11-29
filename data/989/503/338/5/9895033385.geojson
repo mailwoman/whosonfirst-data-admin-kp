@@ -9,6 +9,18 @@
     "geom:bbox":"126.75733,38.264,126.75733,38.264",
     "geom:latitude":38.264,
     "geom:longitude":126.75733,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Kwanch'on-dong",
+    "gn:country_code":"KP",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12498872,
+    "gn:latitude":38.264,
+    "gn:longitude":126.75733,
+    "gn:modification_date":"2022-11-13",
+    "gn:name":"Kwanch'\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747189 (Thosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12498872: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12498872"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033385,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwanch'\u014fn-dong",
     "wof:parent_id":1108747189,
     "wof:placetype":"locality",

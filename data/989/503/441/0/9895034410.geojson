@@ -9,6 +9,19 @@
     "geom:bbox":"129.54972,40.87968,129.54972,40.87968",
     "geom:latitude":40.87968,
     "geom:longitude":129.54972,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2043963",
+    "gn:asciiname":"Kyohyang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447435,
+    "gn:latitude":40.87968,
+    "gn:longitude":129.54972,
+    "gn:modification_date":"2025-08-14",
+    "gn:name":"Kyohyang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747763 (Hwadae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447435"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034410,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kyohyang-dong",
     "wof:parent_id":1108747763,
     "wof:placetype":"locality",

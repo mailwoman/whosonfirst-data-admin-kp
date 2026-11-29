@@ -9,6 +9,19 @@
     "geom:bbox":"126.76111,38.30235,126.76111,38.30235",
     "geom:latitude":38.30235,
     "geom:longitude":126.76111,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1867627",
+    "gn:asciiname":"Pirame",
+    "gn:country_code":"KP",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13558138,
+    "gn:latitude":38.30235,
+    "gn:longitude":126.76111,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Pirame",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747189 (Thosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13558138: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13558138"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034947,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pirame",
     "wof:parent_id":1108747189,
     "wof:placetype":"locality",

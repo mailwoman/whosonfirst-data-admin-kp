@@ -9,6 +9,19 @@
     "geom:bbox":"128.24578,38.70051,128.24578,38.70051",
     "geom:latitude":38.70051,
     "geom:longitude":128.24578,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875619",
+    "gn:asciiname":"Unnae",
+    "gn:country_code":"KP",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13515796,
+    "gn:latitude":38.70051,
+    "gn:longitude":128.24578,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Unnae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746975 (Kosong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13515796: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13515796"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034491,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Unnae",
     "wof:parent_id":1108746975,
     "wof:placetype":"locality",

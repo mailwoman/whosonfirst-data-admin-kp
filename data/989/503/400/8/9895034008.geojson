@@ -9,6 +9,19 @@
     "geom:bbox":"127.43452,40.04089,127.43452,40.04089",
     "geom:latitude":40.04089,
     "geom:longitude":127.43452,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"Hungdong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907876,
+    "gn:latitude":40.04089,
+    "gn:longitude":127.43452,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"H\u016dngd\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907876: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907876"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034008,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"H\u016dngd\u014fng-ni",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

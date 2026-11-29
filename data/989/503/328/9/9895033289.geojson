@@ -9,6 +9,18 @@
     "geom:bbox":"125.12297,38.49416,125.12297,38.49416",
     "geom:latitude":38.49416,
     "geom:longitude":125.12297,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Nuri-gol",
+    "gn:country_code":"KP",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12279271,
+    "gn:latitude":38.49416,
+    "gn:longitude":125.12297,
+    "gn:modification_date":"2022-06-21",
+    "gn:name":"N\u016dri-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747219 (Unryul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12279271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12279271"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033289,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"N\u016dri-gol",
     "wof:parent_id":1108747219,
     "wof:placetype":"locality",

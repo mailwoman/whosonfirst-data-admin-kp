@@ -9,6 +9,18 @@
     "geom:bbox":"127.63832,41.36101,127.63832,41.36101",
     "geom:latitude":41.36101,
     "geom:longitude":127.63832,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sinhung-ni",
+    "gn:country_code":"KP",
+    "gn:dem":1219,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120788,
+    "gn:latitude":41.36101,
+    "gn:longitude":127.63832,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Sinh\u016dng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746961 (Kim Jong Suk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120788"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033093,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sinh\u016dng-ni",
     "wof:parent_id":1108746961,
     "wof:placetype":"locality",

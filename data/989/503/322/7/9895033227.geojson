@@ -9,6 +9,18 @@
     "geom:bbox":"126.79128,41.36874,126.79128,41.36874",
     "geom:latitude":41.36874,
     "geom:longitude":126.79128,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Taehoe-dong",
+    "gn:country_code":"KP",
+    "gn:dem":457,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12145544,
+    "gn:latitude":41.36874,
+    "gn:longitude":126.79128,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Taehoe-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747767 (Hwaphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12145544: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12145544"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033227,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taehoe-dong",
     "wof:parent_id":1108747767,
     "wof:placetype":"locality",

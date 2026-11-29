@@ -9,6 +9,19 @@
     "geom:bbox":"126.20492,38.47437,126.20492,38.47437",
     "geom:latitude":38.47437,
     "geom:longitude":126.20492,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Raengch'on-dong",
+    "gn:country_code":"KP",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13655286,
+    "gn:latitude":38.47437,
+    "gn:longitude":126.20492,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Raengch'\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655286"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036002,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Raengch'\u014fn-dong",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.53812,38.84873,125.53812,38.84873",
     "geom:latitude":38.84873,
     "geom:longitude":125.53812,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Kakkok",
+    "gn:country_code":"KP",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792039,
+    "gn:latitude":38.84873,
+    "gn:longitude":125.53812,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Kakkok",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747815 (Kangnam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792039: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792039"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032598,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kakkok",
     "wof:parent_id":1108747815,
     "wof:placetype":"locality",

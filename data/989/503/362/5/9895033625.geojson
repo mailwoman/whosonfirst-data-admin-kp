@@ -9,6 +9,18 @@
     "geom:bbox":"126.18316,39.58613,126.18316,39.58613",
     "geom:latitude":39.58613,
     "geom:longitude":126.18316,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Sohak-tong",
+    "gn:country_code":"KP",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545415,
+    "gn:latitude":39.58613,
+    "gn:longitude":126.18316,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"S\u014fhak-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747203 (Tukjang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545415: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545415"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033625,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fhak-tong",
     "wof:parent_id":1108747203,
     "wof:placetype":"locality",

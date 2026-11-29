@@ -9,6 +9,19 @@
     "geom:bbox":"126.50582,38.2061,126.50582,38.2061",
     "geom:latitude":38.2061,
     "geom:longitude":126.50582,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875414",
+    "gn:asciiname":"Majol-li",
+    "gn:country_code":"KP",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13578095,
+    "gn:latitude":38.2061,
+    "gn:longitude":126.50582,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Maj\u014fl-li",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578095"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035241,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maj\u014fl-li",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

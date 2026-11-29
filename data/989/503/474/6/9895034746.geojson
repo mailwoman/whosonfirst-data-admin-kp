@@ -9,6 +9,19 @@
     "geom:bbox":"127.03685,38.81763,127.03685,38.81763",
     "geom:latitude":38.81763,
     "geom:longitude":127.03685,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Cholturu",
+    "gn:country_code":"KP",
+    "gn:dem":188,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13540246,
+    "gn:latitude":38.81763,
+    "gn:longitude":127.03685,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Ch\u014flturu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13540246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13540246"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034746,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014flturu",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

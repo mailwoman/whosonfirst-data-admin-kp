@@ -9,6 +9,18 @@
     "geom:bbox":"125.99503,39.40054,125.99503,39.40054",
     "geom:latitude":39.40054,
     "geom:longitude":125.99503,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"So-ch'on",
+    "gn:country_code":"KP",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12542766,
+    "gn:latitude":39.40054,
+    "gn:longitude":125.99503,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"S\u014f-ch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748035 (Sunchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12542766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12542766"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033563,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014f-ch'on",
     "wof:parent_id":1108748035,
     "wof:placetype":"locality",

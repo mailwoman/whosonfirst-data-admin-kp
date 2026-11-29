@@ -9,6 +9,18 @@
     "geom:bbox":"128.21856,40.48127,128.21856,40.48127",
     "geom:latitude":40.48127,
     "geom:longitude":128.21856,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Manjon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12826619,
+    "gn:latitude":40.48127,
+    "gn:longitude":128.21856,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Manj\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747193 (Toksong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12826619: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12826619"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033917,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Manj\u014fn-dong",
     "wof:parent_id":1108747193,
     "wof:placetype":"locality",

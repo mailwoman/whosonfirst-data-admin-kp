@@ -9,6 +9,18 @@
     "geom:bbox":"128.01399,40.25045,128.01399,40.25045",
     "geom:latitude":40.25045,
     "geom:longitude":128.01399,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Myongdang",
+    "gn:country_code":"KP",
+    "gn:dem":642,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12826632,
+    "gn:latitude":40.25045,
+    "gn:longitude":128.01399,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"My\u014fngdang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746889 (Hongwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12826632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12826632"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033925,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"My\u014fngdang",
     "wof:parent_id":1108746889,
     "wof:placetype":"locality",

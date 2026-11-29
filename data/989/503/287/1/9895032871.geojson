@@ -9,6 +9,18 @@
     "geom:bbox":"128.97434,41.65814,128.97434,41.65814",
     "geom:latitude":41.65814,
     "geom:longitude":128.97434,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Sahoji",
+    "gn:country_code":"KP",
+    "gn:dem":1390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094204,
+    "gn:latitude":41.65814,
+    "gn:longitude":128.97434,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Sahoji",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748113 (Yonsa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094204"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032871,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sahoji",
     "wof:parent_id":1108748113,
     "wof:placetype":"locality",

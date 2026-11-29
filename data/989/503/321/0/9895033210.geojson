@@ -9,6 +9,18 @@
     "geom:bbox":"126.65329,41.48862,126.65329,41.48862",
     "geom:latitude":41.48862,
     "geom:longitude":126.65329,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Youl",
+    "gn:country_code":"KP",
+    "gn:dem":327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12144428,
+    "gn:latitude":41.48862,
+    "gn:longitude":126.65329,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Y\u014ful",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12144428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12144428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033210,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014ful",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

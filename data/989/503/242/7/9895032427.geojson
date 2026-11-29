@@ -9,7 +9,19 @@
     "geom:bbox":"126.375,41.07889,126.375,41.07889",
     "geom:latitude":41.07889,
     "geom:longitude":126.375,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Sijung",
+    "gn:country_code":"KP",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2041137,
+    "gn:latitude":41.07889,
+    "gn:longitude":126.375,
+    "gn:modification_date":"2024-04-08",
+    "gn:name":"Sijung",
     "gn:population":41842,
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747121 (Sijung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2041137: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2041137"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895032427,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sijung",
     "wof:parent_id":1108747121,
     "wof:placetype":"locality",

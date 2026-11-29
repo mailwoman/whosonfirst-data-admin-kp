@@ -9,6 +9,18 @@
     "geom:bbox":"126.12784,39.11469,126.12784,39.11469",
     "geom:latitude":39.11469,
     "geom:longitude":126.12784,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Yangjin-mal",
+    "gn:country_code":"KP",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792032,
+    "gn:latitude":39.11469,
+    "gn:longitude":126.12784,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Yangjin-mal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747811 (Kangdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792032: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792032"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yangjin-mal",
     "wof:parent_id":1108747811,
     "wof:placetype":"locality",

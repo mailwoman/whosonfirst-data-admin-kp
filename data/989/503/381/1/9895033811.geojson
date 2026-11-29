@@ -9,6 +9,18 @@
     "geom:bbox":"126.05179,40.47728,126.05179,40.47728",
     "geom:latitude":40.47728,
     "geom:longitude":126.05179,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Musaem",
+    "gn:country_code":"KP",
+    "gn:dem":632,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12788091,
+    "gn:latitude":40.47728,
+    "gn:longitude":126.05179,
+    "gn:modification_date":"2025-09-11",
+    "gn:name":"Musaem",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748027 (Songwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12788091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12788091"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033811,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Musaem",
     "wof:parent_id":1108748027,
     "wof:placetype":"locality",

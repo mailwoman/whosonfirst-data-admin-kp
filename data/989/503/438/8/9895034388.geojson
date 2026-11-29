@@ -9,6 +9,19 @@
     "geom:bbox":"129.718,42.41246,129.718,42.41246",
     "geom:latitude":42.41246,
     "geom:longitude":129.718,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2044094",
+    "gn:asciiname":"Tokso-ri",
+    "gn:country_code":"KP",
+    "gn:dem":250,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13388246,
+    "gn:latitude":42.41246,
+    "gn:longitude":129.718,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"T\u014fks\u014f-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13388246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13388246"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034388,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T\u014fks\u014f-ri",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

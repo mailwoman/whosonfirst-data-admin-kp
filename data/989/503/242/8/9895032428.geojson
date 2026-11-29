@@ -9,6 +9,18 @@
     "geom:bbox":"129.34861,42.03306,129.34861,42.03306",
     "geom:latitude":42.03306,
     "geom:longitude":129.34861,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Sangobong",
+    "gn:country_code":"KP",
+    "gn:dem":961,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2041270,
+    "gn:latitude":42.03306,
+    "gn:longitude":129.34861,
+    "gn:modification_date":"2019-09-05",
+    "gn:name":"Sangobong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747013 (Musan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2041270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2041270"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032428,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangobong",
     "wof:parent_id":1108747013,
     "wof:placetype":"locality",

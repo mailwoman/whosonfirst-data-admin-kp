@@ -9,6 +9,18 @@
     "geom:bbox":"126.36278,38.02917,126.36278,38.02917",
     "geom:latitude":38.02917,
     "geom:longitude":126.36278,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Chojang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":73,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1966679,
+    "gn:latitude":38.02917,
+    "gn:longitude":126.36278,
+    "gn:modification_date":"2021-12-16",
+    "gn:name":"Chojang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747905 (Paechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1966679: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1966679"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032416,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chojang-dong",
     "wof:parent_id":1108747905,
     "wof:placetype":"locality",

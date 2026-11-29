@@ -9,6 +9,19 @@
     "geom:bbox":"129.09637,41.70127,129.09637,41.70127",
     "geom:latitude":41.70127,
     "geom:longitude":129.09637,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2038910",
+    "gn:asciiname":"Sol-lyong",
+    "gn:country_code":"KP",
+    "gn:dem":1245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13515118,
+    "gn:latitude":41.70127,
+    "gn:longitude":129.09637,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"S\u014fl-ly\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748113 (Yonsa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13515118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13515118"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034483,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fl-ly\u014fng",
     "wof:parent_id":1108748113,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"126.74815,40.11928,126.74815,40.11928",
     "geom:latitude":40.11928,
     "geom:longitude":126.74815,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Chambol",
+    "gn:country_code":"KP",
+    "gn:dem":704,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6281264,
+    "gn:latitude":40.11928,
+    "gn:longitude":126.74815,
+    "gn:modification_date":"2025-10-14",
+    "gn:name":"Chamb\u014fl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748047 (Taehung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6281264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6281264"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032507,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chamb\u014fl",
     "wof:parent_id":1108748047,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"126.3259,39.65449,126.3259,39.65449",
     "geom:latitude":39.65449,
     "geom:longitude":126.3259,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Mun'gaebol",
+    "gn:country_code":"KP",
+    "gn:dem":421,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545100,
+    "gn:latitude":39.65449,
+    "gn:longitude":126.3259,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Mun'gaeb\u014fl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747069 (Pukchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545100: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545100"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033598,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mun'gaeb\u014fl",
     "wof:parent_id":1108747069,
     "wof:placetype":"locality",

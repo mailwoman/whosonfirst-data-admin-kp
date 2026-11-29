@@ -9,6 +9,18 @@
     "geom:bbox":"124.98667,40.02264,124.98667,40.02264",
     "geom:latitude":40.02264,
     "geom:longitude":124.98667,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Osong",
+    "gn:country_code":"KP",
+    "gn:dem":162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12692335,
+    "gn:latitude":40.02264,
+    "gn:longitude":124.98667,
+    "gn:modification_date":"2024-01-10",
+    "gn:name":"Os\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746867 (Chonma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12692335: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12692335"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033752,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Os\u014fng",
     "wof:parent_id":1108746867,
     "wof:placetype":"locality",

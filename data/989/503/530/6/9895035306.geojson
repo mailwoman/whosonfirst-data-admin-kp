@@ -9,6 +9,19 @@
     "geom:bbox":"126.57251,38.53372,126.57251,38.53372",
     "geom:latitude":38.53372,
     "geom:longitude":126.57251,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870544",
+    "gn:asciiname":"Chujong",
+    "gn:country_code":"KP",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13587541,
+    "gn:latitude":38.53372,
+    "gn:longitude":126.57251,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Chuj\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747999 (Sinkye), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13587541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13587541"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035306,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chuj\u014fng",
     "wof:parent_id":1108747999,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"128.01618,38.85205,128.01618,38.85205",
     "geom:latitude":38.85205,
     "geom:longitude":128.01618,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"T'ogijom",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13521093,
+    "gn:latitude":38.85205,
+    "gn:longitude":128.01618,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"T'ogij\u014fm",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746975 (Kosong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13521093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13521093"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895034589,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T'ogij\u014fm",
     "wof:parent_id":1108746975,
     "wof:placetype":"locality",

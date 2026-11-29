@@ -9,6 +9,18 @@
     "geom:bbox":"124.72967,39.75654,124.72967,39.75654",
     "geom:latitude":39.75654,
     "geom:longitude":124.72967,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Subu-ri",
+    "gn:country_code":"KP",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1869132,
+    "gn:latitude":39.75654,
+    "gn:longitude":124.72967,
+    "gn:modification_date":"2026-04-17",
+    "gn:name":"Subu-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747725 (Cholwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1869132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1869132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032224,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Subu-ri",
     "wof:parent_id":1108747725,
     "wof:placetype":"locality",

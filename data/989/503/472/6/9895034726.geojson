@@ -9,6 +9,19 @@
     "geom:bbox":"127.07514,38.98001,127.07514,38.98001",
     "geom:latitude":38.98001,
     "geom:longitude":127.07514,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872294",
+    "gn:asciiname":"Ch'onmulgubi",
+    "gn:country_code":"KP",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13540040,
+    "gn:latitude":38.98001,
+    "gn:longitude":127.07514,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Ch'\u014fnmulgubi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747065 (Popdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13540040: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13540040"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034726,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'\u014fnmulgubi",
     "wof:parent_id":1108747065,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"126.76561,38.47843,126.76561,38.47843",
     "geom:latitude":38.47843,
     "geom:longitude":126.76561,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Yonghung-dong",
+    "gn:country_code":"KP",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12498884,
+    "gn:latitude":38.47843,
+    "gn:longitude":126.76561,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Y\u014fngh\u016dng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12498884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12498884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033395,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fngh\u016dng-dong",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

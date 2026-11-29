@@ -9,6 +9,19 @@
     "geom:bbox":"125.23814,38.88125,125.23814,38.88125",
     "geom:latitude":38.88125,
     "geom:longitude":125.23814,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"1873193",
+    "gn:asciiname":"Karugae",
+    "gn:country_code":"KP",
+    "gn:dem":34,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903123,
+    "gn:latitude":38.88125,
+    "gn:longitude":125.23814,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Karugae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747027 (Onchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903123: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903123"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895033958,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Karugae",
     "wof:parent_id":1108747027,
     "wof:placetype":"locality",

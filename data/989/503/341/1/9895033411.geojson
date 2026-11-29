@@ -9,6 +9,18 @@
     "geom:bbox":"127.1992,38.39221,127.1992,38.39221",
     "geom:latitude":38.39221,
     "geom:longitude":127.1992,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Kyemyong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500163,
+    "gn:latitude":38.39221,
+    "gn:longitude":127.1992,
+    "gn:modification_date":"2022-11-13",
+    "gn:name":"Kyemy\u014fng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747947 (Pyonggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500163"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033411,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kyemy\u014fng-dong",
     "wof:parent_id":1108747947,
     "wof:placetype":"locality",

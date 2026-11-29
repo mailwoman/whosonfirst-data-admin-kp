@@ -9,6 +9,18 @@
     "geom:bbox":"125.29912,37.90751,125.29912,37.90751",
     "geom:latitude":37.90751,
     "geom:longitude":125.29912,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Hongsan",
+    "gn:country_code":"KP",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12402491,
+    "gn:latitude":37.90751,
+    "gn:longitude":125.29912,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"Hongsan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747029 (Ongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12402491: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12402491"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033301,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hongsan",
     "wof:parent_id":1108747029,
     "wof:placetype":"locality",

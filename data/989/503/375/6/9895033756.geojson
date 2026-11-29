@@ -9,6 +9,18 @@
     "geom:bbox":"124.90539,40.05432,124.90539,40.05432",
     "geom:latitude":40.05432,
     "geom:longitude":124.90539,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Maujin",
+    "gn:country_code":"KP",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12692341,
+    "gn:latitude":40.05432,
+    "gn:longitude":124.90539,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Maujin",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746867 (Chonma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12692341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12692341"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033756,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maujin",
     "wof:parent_id":1108746867,
     "wof:placetype":"locality",

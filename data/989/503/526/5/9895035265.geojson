@@ -9,6 +9,19 @@
     "geom:bbox":"126.55263,38.15471,126.55263,38.15471",
     "geom:latitude":38.15471,
     "geom:longitude":126.55263,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875414",
+    "gn:asciiname":"Chesok-tong",
+    "gn:country_code":"KP",
+    "gn:dem":148,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13578180,
+    "gn:latitude":38.15471,
+    "gn:longitude":126.55263,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Ches\u014fk-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035265,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ches\u014fk-tong",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

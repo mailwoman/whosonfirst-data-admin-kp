@@ -9,6 +9,18 @@
     "geom:bbox":"126.72028,38.48935,126.72028,38.48935",
     "geom:latitude":38.48935,
     "geom:longitude":126.72028,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Oegyok-tong",
+    "gn:country_code":"KP",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12497527,
+    "gn:latitude":38.48935,
+    "gn:longitude":126.72028,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Oegy\u014fk-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12497527: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12497527"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033375,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Oegy\u014fk-tong",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

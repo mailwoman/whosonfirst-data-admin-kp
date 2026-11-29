@@ -9,6 +9,19 @@
     "geom:bbox":"125.28138,39.94105,125.28138,39.94105",
     "geom:latitude":39.94105,
     "geom:longitude":125.28138,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1875101",
+    "gn:asciiname":"Chaechung",
+    "gn:country_code":"KP",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13557923,
+    "gn:latitude":39.94105,
+    "gn:longitude":125.28138,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Chaechung",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747859 (Kusong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13557923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13557923"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034930,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chaechung",
     "wof:parent_id":1108747859,
     "wof:placetype":"locality",

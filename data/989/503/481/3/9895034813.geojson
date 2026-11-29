@@ -9,6 +9,19 @@
     "geom:bbox":"126.81661,38.8664,126.81661,38.8664",
     "geom:latitude":38.8664,
     "geom:longitude":126.81661,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870370",
+    "gn:asciiname":"Tolt'ak-kol",
+    "gn:country_code":"KP",
+    "gn:dem":386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13543135,
+    "gn:latitude":38.8664,
+    "gn:longitude":126.81661,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Tolt'ak-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13543135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13543135"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034813,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tolt'ak-kol",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.86586,38.47117,126.86586,38.47117",
     "geom:latitude":38.47117,
     "geom:longitude":126.86586,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1876674",
+    "gn:asciiname":"Oduni",
+    "gn:country_code":"KP",
+    "gn:dem":177,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13552625,
+    "gn:latitude":38.47117,
+    "gn:longitude":126.86586,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"\u014eduni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13552625: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13552625"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034883,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u014eduni",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

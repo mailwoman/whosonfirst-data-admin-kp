@@ -9,6 +9,18 @@
     "geom:bbox":"126.1858,39.3764,126.1858,39.3764",
     "geom:latitude":39.3764,
     "geom:longitude":126.1858,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Ogumi",
+    "gn:country_code":"KP",
+    "gn:dem":196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12539868,
+    "gn:latitude":39.3764,
+    "gn:longitude":126.1858,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Ogumi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748091 (Unsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12539868: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12539868"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033518,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ogumi",
     "wof:parent_id":1108748091,
     "wof:placetype":"locality",

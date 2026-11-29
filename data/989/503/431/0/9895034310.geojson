@@ -9,6 +9,19 @@
     "geom:bbox":"125.58926,40.50898,125.58926,40.50898",
     "geom:latitude":40.50898,
     "geom:longitude":125.58926,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2041678",
+    "gn:asciiname":"Ch'obu-ri",
+    "gn:country_code":"KP",
+    "gn:dem":480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13289922,
+    "gn:latitude":40.50898,
+    "gn:longitude":125.58926,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Ch'obu-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747945 (Pyokdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13289922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13289922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034310,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'obu-ri",
     "wof:parent_id":1108747945,
     "wof:placetype":"locality",

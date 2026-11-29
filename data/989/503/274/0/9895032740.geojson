@@ -9,6 +9,18 @@
     "geom:bbox":"129.803,42.43309,129.803,42.43309",
     "geom:latitude":42.43309,
     "geom:longitude":129.803,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Nong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":271,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12086548,
+    "gn:latitude":42.43309,
+    "gn:longitude":129.803,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Nong-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12086548: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12086548"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032740,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nong-dong",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.36734,40.38006,125.36734,40.38006",
     "geom:latitude":40.38006,
     "geom:longitude":125.36734,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Hoesin-dong",
+    "gn:country_code":"KP",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12785837,
+    "gn:latitude":40.38006,
+    "gn:longitude":125.36734,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Hoesin-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747721 (Changsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12785837: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12785837"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033771,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hoesin-dong",
     "wof:parent_id":1108747721,
     "wof:placetype":"locality",

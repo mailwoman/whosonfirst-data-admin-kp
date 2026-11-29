@@ -9,6 +9,18 @@
     "geom:bbox":"126.53643,40.3809,126.53643,40.3809",
     "geom:latitude":40.3809,
     "geom:longitude":126.53643,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Kiri",
+    "gn:country_code":"KP",
+    "gn:dem":419,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12788421,
+    "gn:latitude":40.3809,
+    "gn:longitude":126.53643,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Kiri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747201 (Tongsin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12788421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12788421"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033833,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kiri",
     "wof:parent_id":1108747201,
     "wof:placetype":"locality",

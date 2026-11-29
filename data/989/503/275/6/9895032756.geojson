@@ -9,6 +9,18 @@
     "geom:bbox":"129.63809,42.34908,129.63809,42.34908",
     "geom:latitude":42.34908,
     "geom:longitude":129.63809,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Unnamsan",
+    "gn:country_code":"KP",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12086668,
+    "gn:latitude":42.34908,
+    "gn:longitude":129.63809,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Unnamsan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12086668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12086668"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032756,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Unnamsan",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

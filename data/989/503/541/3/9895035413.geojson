@@ -9,6 +9,19 @@
     "geom:bbox":"126.41065,38.93523,126.41065,38.93523",
     "geom:latitude":38.93523,
     "geom:longitude":126.41065,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1877192",
+    "gn:asciiname":"Kul-gol",
+    "gn:country_code":"KP",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13600027,
+    "gn:latitude":38.93523,
+    "gn:longitude":126.41065,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Kul-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746883 (Hoechang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13600027: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13600027"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035413,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kul-gol",
     "wof:parent_id":1108746883,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"125.38916,39.96313,125.38916,39.96313",
     "geom:latitude":39.96313,
     "geom:longitude":125.38916,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1868849",
+    "gn:asciiname":"Yokchon-maul",
+    "gn:country_code":"KP",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13558197,
+    "gn:latitude":39.96313,
+    "gn:longitude":125.38916,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Y\u014fkch\u014fn-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747183 (Thaechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13558197: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13558197"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034948,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fkch\u014fn-ma\u016dl",
     "wof:parent_id":1108747183,
     "wof:placetype":"locality",

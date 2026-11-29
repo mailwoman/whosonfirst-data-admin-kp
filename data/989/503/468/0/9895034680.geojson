@@ -9,6 +9,19 @@
     "geom:bbox":"127.47224,38.89917,127.47224,38.89917",
     "geom:latitude":38.89917,
     "geom:longitude":127.47224,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875637",
+    "gn:asciiname":"Chindong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13533389,
+    "gn:latitude":38.89917,
+    "gn:longitude":127.47224,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Chindong-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533389: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533389"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034680,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chindong-ma\u016dl",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

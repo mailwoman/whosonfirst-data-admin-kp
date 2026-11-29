@@ -9,6 +9,19 @@
     "geom:bbox":"126.93305,38.83501,126.93305,38.83501",
     "geom:latitude":38.83501,
     "geom:longitude":126.93305,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Pakkakkarae-gol",
+    "gn:country_code":"KP",
+    "gn:dem":475,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13543140,
+    "gn:latitude":38.83501,
+    "gn:longitude":126.93305,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Pakkakkarae-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13543140: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13543140"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034818,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pakkakkarae-gol",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

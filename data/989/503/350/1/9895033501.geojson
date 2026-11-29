@@ -9,6 +9,18 @@
     "geom:bbox":"126.07915,39.43722,126.07915,39.43722",
     "geom:latitude":39.43722,
     "geom:longitude":126.07915,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Anhwa",
+    "gn:country_code":"KP",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12539838,
+    "gn:latitude":39.43722,
+    "gn:longitude":126.07915,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Anhwa",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748091 (Unsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12539838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12539838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033501,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Anhwa",
     "wof:parent_id":1108748091,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"129.90722,42.08007,129.90722,42.08007",
     "geom:latitude":42.08007,
     "geom:longitude":129.90722,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Aegultunji",
+    "gn:country_code":"KP",
+    "gn:dem":82,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12087456,
+    "gn:latitude":42.08007,
+    "gn:longitude":129.90722,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Aegultunji",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12087456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12087456"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032778,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Aegultunji",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

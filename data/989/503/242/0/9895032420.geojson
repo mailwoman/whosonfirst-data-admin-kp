@@ -9,6 +9,18 @@
     "geom:bbox":"129.67029,41.14489,129.67029,41.14489",
     "geom:latitude":41.14489,
     "geom:longitude":129.67029,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Usang",
+    "gn:country_code":"KP",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2039503,
+    "gn:latitude":41.14489,
+    "gn:longitude":129.67029,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Usang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2039503: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2039503"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032420,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Usang",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

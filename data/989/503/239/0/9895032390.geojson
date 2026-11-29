@@ -9,6 +9,18 @@
     "geom:bbox":"125.77333,39.05861,125.77333,39.05861",
     "geom:latitude":39.05861,
     "geom:longitude":125.77333,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Sonsam-dong",
+    "gn:country_code":"KP",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1932409,
+    "gn:latitude":39.05861,
+    "gn:longitude":125.77333,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"S\u014fnsam-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1932409: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1932409"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032390,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fnsam-dong",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

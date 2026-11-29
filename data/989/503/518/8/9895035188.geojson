@@ -9,6 +9,19 @@
     "geom:bbox":"126.52828,38.61388,126.52828,38.61388",
     "geom:latitude":38.61388,
     "geom:longitude":126.52828,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1869140",
+    "gn:asciiname":"Togun-dong",
+    "gn:country_code":"KP",
+    "gn:dem":208,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13573395,
+    "gn:latitude":38.61388,
+    "gn:longitude":126.52828,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"T\u014fgun-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748029 (Suan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13573395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13573395"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035188,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T\u014fgun-dong",
     "wof:parent_id":1108748029,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"127.92942,38.8759,127.92942,38.8759",
     "geom:latitude":38.8759,
     "geom:longitude":127.92942,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1867930",
+    "gn:asciiname":"Ryongam-ni",
+    "gn:country_code":"KP",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13523872,
+    "gn:latitude":38.8759,
+    "gn:longitude":127.92942,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ryongam-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747187 (Thongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13523872: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13523872"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034607,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ryongam-ni",
     "wof:parent_id":1108747187,
     "wof:placetype":"locality",

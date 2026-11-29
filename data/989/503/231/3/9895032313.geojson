@@ -9,6 +9,18 @@
     "geom:bbox":"127.13028,39.93167,127.13028,39.93167",
     "geom:latitude":39.93167,
     "geom:longitude":127.13028,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Paek-kol",
+    "gn:country_code":"KP",
+    "gn:dem":626,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1891837,
+    "gn:latitude":39.93167,
+    "gn:longitude":127.13028,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Paek-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747747 (Hamju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1891837: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1891837"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032313,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Paek-kol",
     "wof:parent_id":1108747747,
     "wof:placetype":"locality",

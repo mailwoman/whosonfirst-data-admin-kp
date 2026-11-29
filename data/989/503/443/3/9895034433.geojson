@@ -9,6 +9,19 @@
     "geom:bbox":"126.33718,39.72052,126.33718,39.72052",
     "geom:latitude":39.72052,
     "geom:longitude":126.33718,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1865781",
+    "gn:asciiname":"An'gaejigol",
+    "gn:country_code":"KP",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13452450,
+    "gn:latitude":39.72052,
+    "gn:longitude":126.33718,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"An'gaejigol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747191 (Tokchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13452450: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13452450"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034433,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"An'gaejigol",
     "wof:parent_id":1108747191,
     "wof:placetype":"locality",

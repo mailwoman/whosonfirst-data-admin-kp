@@ -9,6 +9,18 @@
     "geom:bbox":"129.37582,40.84455,129.37582,40.84455",
     "geom:latitude":40.84455,
     "geom:longitude":129.37582,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Opi-gol",
+    "gn:country_code":"KP",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12103230,
+    "gn:latitude":40.84455,
+    "gn:longitude":129.37582,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Opi-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746955 (Kilju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12103230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12103230"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032968,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Opi-gol",
     "wof:parent_id":1108746955,
     "wof:placetype":"locality",

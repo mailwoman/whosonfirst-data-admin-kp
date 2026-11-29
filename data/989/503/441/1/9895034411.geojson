@@ -9,6 +9,19 @@
     "geom:bbox":"129.46668,42.00302,129.46668,42.00302",
     "geom:latitude":42.00302,
     "geom:longitude":129.46668,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2044754",
+    "gn:asciiname":"Mayang",
+    "gn:country_code":"KP",
+    "gn:dem":849,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447634,
+    "gn:latitude":42.00302,
+    "gn:longitude":129.46668,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Mayang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447634"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034411,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mayang",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

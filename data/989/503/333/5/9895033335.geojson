@@ -9,6 +9,18 @@
     "geom:bbox":"126.01562,37.98434,126.01562,37.98434",
     "geom:latitude":37.98434,
     "geom:longitude":126.01562,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Kamabawi",
+    "gn:country_code":"KP",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12451255,
+    "gn:latitude":37.98434,
+    "gn:longitude":126.01562,
+    "gn:modification_date":"2022-04-19",
+    "gn:name":"Kamabawi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747729 (Chongdan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451255: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451255"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033335,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kamabawi",
     "wof:parent_id":1108747729,
     "wof:placetype":"locality",

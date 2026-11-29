@@ -9,6 +9,19 @@
     "geom:bbox":"128.58448,40.64713,128.58448,40.64713",
     "geom:latitude":40.64713,
     "geom:longitude":128.58448,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2044126",
+    "gn:asciiname":"Habu-dong",
+    "gn:country_code":"KP",
+    "gn:dem":484,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908316,
+    "gn:latitude":40.64713,
+    "gn:longitude":128.58448,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Habu-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746881 (Hochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908316: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908316"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034072,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Habu-dong",
     "wof:parent_id":1108746881,
     "wof:placetype":"locality",

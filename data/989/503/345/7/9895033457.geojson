@@ -9,6 +9,18 @@
     "geom:bbox":"126.61535,39.60337,126.61535,39.60337",
     "geom:latitude":39.60337,
     "geom:longitude":126.61535,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Kwanch'ongmal",
+    "gn:country_code":"KP",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535544,
+    "gn:latitude":39.60337,
+    "gn:longitude":126.61535,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Kwanch'\u014fngmal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747005 (Maengsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535544: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535544"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033457,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwanch'\u014fngmal",
     "wof:parent_id":1108747005,
     "wof:placetype":"locality",

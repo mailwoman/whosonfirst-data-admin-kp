@@ -9,6 +9,19 @@
     "geom:bbox":"126.70279,38.19733,126.70279,38.19733",
     "geom:latitude":38.19733,
     "geom:longitude":126.70279,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Won-gol",
+    "gn:country_code":"KP",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578082,
+    "gn:latitude":38.19733,
+    "gn:longitude":126.70279,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"W\u014fn-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578082"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035235,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"W\u014fn-gol",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

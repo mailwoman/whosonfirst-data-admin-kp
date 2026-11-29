@@ -9,7 +9,20 @@
     "geom:bbox":"130.41081,42.34166,130.41081,42.34166",
     "geom:latitude":42.34166,
     "geom:longitude":130.41081,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"2042641",
+    "gn:asciiname":"Unggi",
+    "gn:country_code":"KP",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13446724,
+    "gn:latitude":42.34166,
+    "gn:longitude":130.41081,
+    "gn:modification_date":"2025-09-16",
+    "gn:name":"Unggi",
     "gn:population":27331,
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747091 (Rason), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13446724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13446724"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895034403,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Unggi",
     "wof:parent_id":1108747091,
     "wof:placetype":"locality",

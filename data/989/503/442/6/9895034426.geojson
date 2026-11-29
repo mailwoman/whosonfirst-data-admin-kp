@@ -9,6 +9,19 @@
     "geom:bbox":"126.42825,39.34514,126.42825,39.34514",
     "geom:latitude":39.34514,
     "geom:longitude":126.42825,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1870271",
+    "gn:asciiname":"Sangdan",
+    "gn:country_code":"KP",
+    "gn:dem":232,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13452395,
+    "gn:latitude":39.34514,
+    "gn:longitude":126.42825,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sangdan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747141 (Sinyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13452395: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13452395"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034426,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangdan",
     "wof:parent_id":1108747141,
     "wof:placetype":"locality",

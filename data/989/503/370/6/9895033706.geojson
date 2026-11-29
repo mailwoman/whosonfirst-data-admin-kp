@@ -9,6 +9,18 @@
     "geom:bbox":"127.35835,39.5122,127.35835,39.5122",
     "geom:latitude":39.5122,
     "geom:longitude":127.35835,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Anhungonch'on",
+    "gn:country_code":"KP",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606747,
+    "gn:latitude":39.5122,
+    "gn:longitude":127.35835,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Anh\u016dngonch'\u014fn",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747857 (Kumya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606747"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033706,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Anh\u016dngonch'\u014fn",
     "wof:parent_id":1108747857,
     "wof:placetype":"locality",

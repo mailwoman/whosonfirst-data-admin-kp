@@ -9,6 +9,19 @@
     "geom:bbox":"127.56948,38.73631,127.56948,38.73631",
     "geom:latitude":38.73631,
     "geom:longitude":127.56948,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1877150",
+    "gn:asciiname":"Twittul",
+    "gn:country_code":"KP",
+    "gn:dem":431,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13519795,
+    "gn:latitude":38.73631,
+    "gn:longitude":127.56948,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Twitt\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746887 (Hoeyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13519795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13519795"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034553,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Twitt\u016dl",
     "wof:parent_id":1108746887,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"127.65222,39.84167,127.65222,39.84167",
     "geom:latitude":39.84167,
     "geom:longitude":127.65222,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Yujong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1865884,
+    "gn:latitude":39.84167,
+    "gn:longitude":127.65222,
+    "gn:modification_date":"2024-05-15",
+    "gn:name":"Yuj\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747745 (Hamhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1865884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1865884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032213,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yuj\u014fng-ni",
     "wof:parent_id":1108747745,
     "wof:placetype":"locality",

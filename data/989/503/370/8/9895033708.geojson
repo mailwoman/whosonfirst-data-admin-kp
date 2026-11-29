@@ -9,6 +9,18 @@
     "geom:bbox":"127.29797,39.68788,127.29797,39.68788",
     "geom:latitude":39.68788,
     "geom:longitude":127.29797,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Hadae",
+    "gn:country_code":"KP",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606751,
+    "gn:latitude":39.68788,
+    "gn:longitude":127.29797,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Hadae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747795 (Jongphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606751"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033708,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hadae",
     "wof:parent_id":1108747795,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.97388,38.46422,125.97388,38.46422",
     "geom:latitude":38.46422,
     "geom:longitude":125.97388,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Hwagye-dong",
+    "gn:country_code":"KP",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1926626,
+    "gn:latitude":38.46422,
+    "gn:longitude":125.97388,
+    "gn:modification_date":"2021-09-08",
+    "gn:name":"Hwagye-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747063 (Pongsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1926626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1926626"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032325,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hwagye-dong",
     "wof:parent_id":1108747063,
     "wof:placetype":"locality",

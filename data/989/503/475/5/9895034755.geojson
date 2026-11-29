@@ -9,6 +9,19 @@
     "geom:bbox":"127.05925,38.77362,127.05925,38.77362",
     "geom:latitude":38.77362,
     "geom:longitude":127.05925,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Unhang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":391,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13540290,
+    "gn:latitude":38.77362,
+    "gn:longitude":127.05925,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"\u016cnhang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13540290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13540290"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034755,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u016cnhang-dong",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

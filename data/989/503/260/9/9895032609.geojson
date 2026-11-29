@@ -9,6 +9,18 @@
     "geom:bbox":"130.35659,42.57447,130.35659,42.57447",
     "geom:latitude":42.57447,
     "geom:longitude":130.35659,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Kasa-gol",
+    "gn:country_code":"KP",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12083730,
+    "gn:latitude":42.57447,
+    "gn:longitude":130.35659,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Kasa-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746997 (Kyonghung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12083730: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12083730"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032609,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kasa-gol",
     "wof:parent_id":1108746997,
     "wof:placetype":"locality",

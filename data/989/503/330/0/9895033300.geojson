@@ -9,6 +9,18 @@
     "geom:bbox":"125.34709,37.98631,125.34709,37.98631",
     "geom:latitude":37.98631,
     "geom:longitude":125.34709,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Chadan-dong",
+    "gn:country_code":"KP",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12402489,
+    "gn:latitude":37.98631,
+    "gn:longitude":125.34709,
+    "gn:modification_date":"2022-01-20",
+    "gn:name":"Chadan-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747029 (Ongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12402489: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12402489"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033300,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chadan-dong",
     "wof:parent_id":1108747029,
     "wof:placetype":"locality",

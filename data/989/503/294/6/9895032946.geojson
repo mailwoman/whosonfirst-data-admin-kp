@@ -9,6 +9,18 @@
     "geom:bbox":"129.20284,40.91104,129.20284,40.91104",
     "geom:latitude":40.91104,
     "geom:longitude":129.20284,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Magae-ri",
+    "gn:country_code":"KP",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102832,
+    "gn:latitude":40.91104,
+    "gn:longitude":129.20284,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Magae-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746955 (Kilju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102832"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032946,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Magae-ri",
     "wof:parent_id":1108746955,
     "wof:placetype":"locality",

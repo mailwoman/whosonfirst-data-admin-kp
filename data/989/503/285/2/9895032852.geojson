@@ -9,6 +9,18 @@
     "geom:bbox":"128.98718,42.04631,128.98718,42.04631",
     "geom:latitude":42.04631,
     "geom:longitude":128.98718,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Wonbong",
+    "gn:country_code":"KP",
+    "gn:dem":585,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12092973,
+    "gn:latitude":42.04631,
+    "gn:longitude":128.98718,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"W\u014fnbong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748045 (Taehongdan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12092973: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12092973"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032852,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"W\u014fnbong",
     "wof:parent_id":1108748045,
     "wof:placetype":"locality",

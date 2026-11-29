@@ -9,7 +9,19 @@
     "geom:bbox":"125.13722,38.36028,125.13722,38.36028",
     "geom:latitude":38.36028,
     "geom:longitude":125.13722,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Songhwa",
+    "gn:country_code":"KP",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1869577,
+    "gn:latitude":38.36028,
+    "gn:longitude":125.13722,
+    "gn:modification_date":"2024-04-08",
+    "gn:name":"Songhwa",
     "gn:population":44274,
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748021 (Songhwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1869577: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1869577"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895032228,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Songhwa",
     "wof:parent_id":1108748021,
     "wof:placetype":"locality",

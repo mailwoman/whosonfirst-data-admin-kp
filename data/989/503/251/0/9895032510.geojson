@@ -9,6 +9,18 @@
     "geom:bbox":"126.85967,40.13493,126.85967,40.13493",
     "geom:latitude":40.13493,
     "geom:longitude":126.85967,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Chunghung-ni",
+    "gn:country_code":"KP",
+    "gn:dem":974,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6281278,
+    "gn:latitude":40.13493,
+    "gn:longitude":126.85967,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Chungh\u016dng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748047 (Taehung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6281278: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6281278"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032510,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chungh\u016dng-ni",
     "wof:parent_id":1108748047,
     "wof:placetype":"locality",

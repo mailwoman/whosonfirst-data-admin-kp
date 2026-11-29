@@ -9,6 +9,19 @@
     "geom:bbox":"126.78789,40.81733,126.78789,40.81733",
     "geom:latitude":40.81733,
     "geom:longitude":126.78789,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2040630",
+    "gn:asciiname":"Saeattok",
+    "gn:country_code":"KP",
+    "gn:dem":802,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13658112,
+    "gn:latitude":40.81733,
+    "gn:longitude":126.78789,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Saeatt\u014fk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748019 (Songgan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13658112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13658112"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036155,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saeatt\u014fk",
     "wof:parent_id":1108748019,
     "wof:placetype":"locality",

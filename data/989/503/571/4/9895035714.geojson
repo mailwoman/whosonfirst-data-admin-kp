@@ -9,6 +9,19 @@
     "geom:bbox":"125.91281,38.67835,125.91281,38.67835",
     "geom:latitude":38.67835,
     "geom:longitude":125.91281,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865966",
+    "gn:asciiname":"Mok-tong",
+    "gn:country_code":"KP",
+    "gn:dem":54,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628609,
+    "gn:latitude":38.67835,
+    "gn:longitude":125.91281,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"M\u014fk-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748117 (Yonthan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628609"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035714,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"M\u014fk-tong",
     "wof:parent_id":1108748117,
     "wof:placetype":"locality",

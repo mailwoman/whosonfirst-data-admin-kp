@@ -9,6 +9,18 @@
     "geom:bbox":"127.42201,38.78262,127.42201,38.78262",
     "geom:latitude":38.78262,
     "geom:longitude":127.42201,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Hajongsil-li",
+    "gn:country_code":"KP",
+    "gn:dem":695,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6367212,
+    "gn:latitude":38.78262,
+    "gn:longitude":127.42201,
+    "gn:modification_date":"2023-02-11",
+    "gn:name":"Haj\u014fngsil-li",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6367212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6367212"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032565,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Haj\u014fngsil-li",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

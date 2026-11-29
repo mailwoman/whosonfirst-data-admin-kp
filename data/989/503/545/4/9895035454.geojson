@@ -9,6 +9,19 @@
     "geom:bbox":"126.31486,38.8509,126.31486,38.8509",
     "geom:latitude":38.8509,
     "geom:longitude":126.31486,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865975",
+    "gn:asciiname":"Changp'o",
+    "gn:country_code":"KP",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13603524,
+    "gn:latitude":38.8509,
+    "gn:longitude":126.31486,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Changp'o",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748111 (Yonsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13603524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13603524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035454,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Changp'o",
     "wof:parent_id":1108748111,
     "wof:placetype":"locality",

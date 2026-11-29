@@ -9,6 +9,18 @@
     "geom:bbox":"127.15453,40.0381,127.15453,40.0381",
     "geom:latitude":40.0381,
     "geom:longitude":127.15453,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Chigyong-bau",
+    "gn:country_code":"KP",
+    "gn:dem":612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6281188,
+    "gn:latitude":40.0381,
+    "gn:longitude":127.15453,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Chigy\u014fng-bau",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747747 (Hamju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6281188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6281188"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032504,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chigy\u014fng-bau",
     "wof:parent_id":1108747747,
     "wof:placetype":"locality",

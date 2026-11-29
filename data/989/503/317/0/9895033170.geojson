@@ -9,6 +9,18 @@
     "geom:bbox":"126.80694,41.72021,126.80694,41.72021",
     "geom:latitude":41.72021,
     "geom:longitude":126.80694,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Pongdaeji",
+    "gn:country_code":"KP",
+    "gn:dem":441,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12121487,
+    "gn:latitude":41.72021,
+    "gn:longitude":126.80694,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Pongdaeji",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747797 (Junggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121487: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121487"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033170,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pongdaeji",
     "wof:parent_id":1108747797,
     "wof:placetype":"locality",

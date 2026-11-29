@@ -9,6 +9,18 @@
     "geom:bbox":"129.54841,41.31,129.54841,41.31",
     "geom:latitude":41.31,
     "geom:longitude":129.54841,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Pusan-dong",
+    "gn:country_code":"KP",
+    "gn:dem":66,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094617,
+    "gn:latitude":41.31,
+    "gn:longitude":129.54841,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"Pusan-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747903 (Orang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094617"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032894,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pusan-dong",
     "wof:parent_id":1108747903,
     "wof:placetype":"locality",

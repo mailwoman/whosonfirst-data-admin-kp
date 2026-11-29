@@ -9,6 +9,19 @@
     "geom:bbox":"127.49254,38.89487,127.49254,38.89487",
     "geom:latitude":38.89487,
     "geom:longitude":127.49254,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875637",
+    "gn:asciiname":"Onggijom",
+    "gn:country_code":"KP",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13533426,
+    "gn:latitude":38.89487,
+    "gn:longitude":127.49254,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Onggij\u014fm",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533426: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533426"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034695,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Onggij\u014fm",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

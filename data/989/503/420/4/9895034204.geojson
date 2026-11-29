@@ -9,6 +9,19 @@
     "geom:bbox":"126.58562,39.45291,126.58562,39.45291",
     "geom:latitude":39.45291,
     "geom:longitude":126.58562,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1870271",
+    "gn:asciiname":"Hwaam-dong",
+    "gn:country_code":"KP",
+    "gn:dem":416,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121877,
+    "gn:latitude":39.45291,
+    "gn:longitude":126.58562,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Hwaam-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747141 (Sinyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121877"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034204,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hwaam-dong",
     "wof:parent_id":1108747141,
     "wof:placetype":"locality",

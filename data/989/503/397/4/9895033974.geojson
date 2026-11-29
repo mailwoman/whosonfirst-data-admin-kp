@@ -9,6 +9,19 @@
     "geom:bbox":"125.57759,38.71793,125.57759,38.71793",
     "geom:latitude":38.71793,
     "geom:longitude":125.57759,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"12902805",
+    "gn:asciiname":"Komsanyaksu",
+    "gn:country_code":"KP",
+    "gn:dem":43,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903171,
+    "gn:latitude":38.71793,
+    "gn:longitude":125.57759,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"K\u014fmsanyaksu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747021 (Nampho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903171: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903171"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +81,7 @@
         }
     ],
     "wof:id":9895033974,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u014fmsanyaksu",
     "wof:parent_id":1108747021,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.24462,39.58739,126.24462,39.58739",
     "geom:latitude":39.58739,
     "geom:longitude":126.24462,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1872201",
+    "gn:asciiname":"Kalgol",
+    "gn:country_code":"KP",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13452454,
+    "gn:latitude":39.58739,
+    "gn:longitude":126.24462,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Kalgol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747069 (Pukchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13452454: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13452454"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034434,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kalgol",
     "wof:parent_id":1108747069,
     "wof:placetype":"locality",

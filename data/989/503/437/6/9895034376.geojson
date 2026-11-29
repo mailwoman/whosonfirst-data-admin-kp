@@ -9,6 +9,19 @@
     "geom:bbox":"128.81943,41.83466,128.81943,41.83466",
     "geom:latitude":41.83466,
     "geom:longitude":128.81943,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"2042211",
+    "gn:asciiname":"Samsup'yong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":1125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13373226,
+    "gn:latitude":41.83466,
+    "gn:longitude":128.81943,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Samsup'y\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747907 (Paekam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13373226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13373226"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034376,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Samsup'y\u014fng-ni",
     "wof:parent_id":1108747907,
     "wof:placetype":"locality",

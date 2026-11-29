@@ -9,6 +9,19 @@
     "geom:bbox":"127.65645,38.90189,127.65645,38.90189",
     "geom:latitude":38.90189,
     "geom:longitude":127.65645,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1879673",
+    "gn:asciiname":"Un-maul",
+    "gn:country_code":"KP",
+    "gn:dem":253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13531832,
+    "gn:latitude":38.90189,
+    "gn:longitude":127.65645,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Un-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746845 (Anbyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13531832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13531832"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034642,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Un-ma\u016dl",
     "wof:parent_id":1108746845,
     "wof:placetype":"locality",

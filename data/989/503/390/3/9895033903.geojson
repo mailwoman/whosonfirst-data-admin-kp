@@ -9,6 +9,18 @@
     "geom:bbox":"127.60203,40.45826,127.60203,40.45826",
     "geom:latitude":40.45826,
     "geom:longitude":127.60203,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Chinhogulmaul",
+    "gn:country_code":"KP",
+    "gn:dem":1255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12809166,
+    "gn:latitude":40.45826,
+    "gn:longitude":127.60203,
+    "gn:modification_date":"2024-05-16",
+    "gn:name":"Chinhogulma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747067 (Pujon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12809166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12809166"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033903,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chinhogulma\u016dl",
     "wof:parent_id":1108747067,
     "wof:placetype":"locality",

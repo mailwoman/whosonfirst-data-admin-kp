@@ -9,6 +9,19 @@
     "geom:bbox":"126.22071,38.36443,126.22071,38.36443",
     "geom:latitude":38.36443,
     "geom:longitude":126.22071,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Saem-gogae-maul",
+    "gn:country_code":"KP",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13655843,
+    "gn:latitude":38.36443,
+    "gn:longitude":126.22071,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Saem-gogae-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655843: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655843"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036029,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saem-gogae-ma\u016dl",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

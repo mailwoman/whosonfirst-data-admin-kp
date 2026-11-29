@@ -9,6 +9,18 @@
     "geom:bbox":"129.84855,42.51674,129.84855,42.51674",
     "geom:latitude":42.51674,
     "geom:longitude":129.84855,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Tari-gol",
+    "gn:country_code":"KP",
+    "gn:dem":409,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6305721,
+    "gn:latitude":42.51674,
+    "gn:longitude":129.84855,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Tari-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6305721: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6305721"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032541,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tari-gol",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

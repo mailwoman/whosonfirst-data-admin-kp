@@ -9,6 +9,18 @@
     "geom:bbox":"127.66405,38.46415,127.66405,38.46415",
     "geom:latitude":38.46415,
     "geom:longitude":127.66405,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"T'an'gam",
+    "gn:country_code":"KP",
+    "gn:dem":409,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1948312,
+    "gn:latitude":38.46415,
+    "gn:longitude":127.66405,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"T'an'gam",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746967 (Kimhwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1948312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1948312"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032403,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T'an'gam",
     "wof:parent_id":1108746967,
     "wof:placetype":"locality",

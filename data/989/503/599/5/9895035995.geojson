@@ -9,6 +9,19 @@
     "geom:bbox":"126.10296,38.44405,126.10296,38.44405",
     "geom:latitude":38.44405,
     "geom:longitude":126.10296,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Hadal-li",
+    "gn:country_code":"KP",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13655245,
+    "gn:latitude":38.44405,
+    "gn:longitude":126.10296,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Hadal-li",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655245: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655245"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035995,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hadal-li",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

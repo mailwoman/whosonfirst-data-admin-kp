@@ -9,6 +9,18 @@
     "geom:bbox":"127.23836,40.39279,127.23836,40.39279",
     "geom:latitude":40.39279,
     "geom:longitude":127.23836,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Nalgaegol",
+    "gn:country_code":"KP",
+    "gn:dem":1093,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12788405,
+    "gn:latitude":40.39279,
+    "gn:longitude":127.23836,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Nalgaegol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746913 (Jangjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12788405: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12788405"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033818,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nalgaegol",
     "wof:parent_id":1108746913,
     "wof:placetype":"locality",

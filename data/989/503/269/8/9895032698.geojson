@@ -9,6 +9,18 @@
     "geom:bbox":"130.15885,42.07522,130.15885,42.07522",
     "geom:latitude":42.07522,
     "geom:longitude":130.15885,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Unyoukkut",
+    "gn:country_code":"KP",
+    "gn:dem":90,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12084972,
+    "gn:latitude":42.07522,
+    "gn:longitude":130.15885,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Uny\u014fukk\u016dt",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12084972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12084972"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032698,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Uny\u014fukk\u016dt",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

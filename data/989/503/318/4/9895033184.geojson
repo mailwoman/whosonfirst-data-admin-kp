@@ -9,6 +9,18 @@
     "geom:bbox":"129.08051,40.53082,129.08051,40.53082",
     "geom:latitude":40.53082,
     "geom:longitude":129.08051,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Pom-gol",
+    "gn:country_code":"KP",
+    "gn:dem":256,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12121552,
+    "gn:latitude":40.53082,
+    "gn:longitude":129.08051,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"P\u014fm-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748049 (Tanchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121552: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121552"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033184,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"P\u014fm-gol",
     "wof:parent_id":1108748049,
     "wof:placetype":"locality",

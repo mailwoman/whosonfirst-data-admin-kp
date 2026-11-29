@@ -9,6 +9,18 @@
     "geom:bbox":"125.33328,39.86869,125.33328,39.86869",
     "geom:latitude":39.86869,
     "geom:longitude":125.33328,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tulsanmoru",
+    "gn:country_code":"KP",
+    "gn:dem":132,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12255381,
+    "gn:latitude":39.86869,
+    "gn:longitude":125.33328,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"T\u016dlsanmoru",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747183 (Thaechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12255381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12255381"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033282,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T\u016dlsanmoru",
     "wof:parent_id":1108747183,
     "wof:placetype":"locality",

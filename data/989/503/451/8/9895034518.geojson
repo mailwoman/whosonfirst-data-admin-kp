@@ -9,6 +9,19 @@
     "geom:bbox":"128.23573,38.41488,128.23573,38.41488",
     "geom:latitude":38.41488,
     "geom:longitude":128.23573,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875619",
+    "gn:asciiname":"Songo-ri",
+    "gn:country_code":"KP",
+    "gn:dem":222,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13517598,
+    "gn:latitude":38.41488,
+    "gn:longitude":128.23573,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Song\u014f-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746975 (Kosong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13517598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13517598"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034518,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Song\u014f-ri",
     "wof:parent_id":1108746975,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"130.18776,42.12396,130.18776,42.12396",
     "geom:latitude":42.12396,
     "geom:longitude":130.18776,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Tongsokkumi",
+    "gn:country_code":"KP",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12086110,
+    "gn:latitude":42.12396,
+    "gn:longitude":130.18776,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Tongs\u014fkkumi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12086110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12086110"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032707,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tongs\u014fkkumi",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

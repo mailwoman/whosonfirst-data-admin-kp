@@ -9,6 +9,19 @@
     "geom:bbox":"125.60218,39.78919,125.60218,39.78919",
     "geom:latitude":39.78919,
     "geom:longitude":125.60218,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1872819",
+    "gn:asciiname":"O-ch'on",
+    "gn:country_code":"KP",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656842,
+    "gn:latitude":39.78919,
+    "gn:longitude":125.60218,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"O-ch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747909 (Pakchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656842: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656842"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036135,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"O-ch'on",
     "wof:parent_id":1108747909,
     "wof:placetype":"locality",

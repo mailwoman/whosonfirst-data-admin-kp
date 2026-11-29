@@ -9,6 +9,18 @@
     "geom:bbox":"129.2993,41.92866,129.2993,41.92866",
     "geom:latitude":41.92866,
     "geom:longitude":129.2993,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Ssaksae",
+    "gn:country_code":"KP",
+    "gn:dem":1078,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12118384,
+    "gn:latitude":41.92866,
+    "gn:longitude":129.2993,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Ssaksae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747013 (Musan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12118384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12118384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033035,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ssaksae",
     "wof:parent_id":1108747013,
     "wof:placetype":"locality",

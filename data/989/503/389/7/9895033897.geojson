@@ -9,6 +9,18 @@
     "geom:bbox":"124.55254,40.00878,124.55254,40.00878",
     "geom:latitude":40.00878,
     "geom:longitude":124.55254,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Sogol",
+    "gn:country_code":"KP",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12809131,
+    "gn:latitude":40.00878,
+    "gn:longitude":124.55254,
+    "gn:modification_date":"2024-05-16",
+    "gn:name":"S\u014fgol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747047 (Phihyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12809131: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12809131"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033897,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fgol",
     "wof:parent_id":1108747047,
     "wof:placetype":"locality",

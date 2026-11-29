@@ -9,6 +9,19 @@
     "geom:bbox":"125.86427,40.2824,125.86427,40.2824",
     "geom:latitude":40.2824,
     "geom:longitude":125.86427,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2040482",
+    "gn:asciiname":"Sodure",
+    "gn:country_code":"KP",
+    "gn:dem":367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037586,
+    "gn:latitude":40.2824,
+    "gn:longitude":125.86427,
+    "gn:modification_date":"2025-09-11",
+    "gn:name":"Sodure",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748027 (Songwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037586"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034086,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sodure",
     "wof:parent_id":1108748027,
     "wof:placetype":"locality",

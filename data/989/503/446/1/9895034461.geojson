@@ -9,6 +9,19 @@
     "geom:bbox":"127.06394,40.24247,127.06394,40.24247",
     "geom:latitude":40.24247,
     "geom:longitude":127.06394,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"2040178",
+    "gn:asciiname":"Saengdong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":1161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456175,
+    "gn:latitude":40.24247,
+    "gn:longitude":127.06394,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Saengd\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748047 (Taehung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456175: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456175"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034461,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saengd\u014fng-ni",
     "wof:parent_id":1108748047,
     "wof:placetype":"locality",

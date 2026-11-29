@@ -9,6 +9,19 @@
     "geom:bbox":"125.89247,40.48667,125.89247,40.48667",
     "geom:latitude":40.48667,
     "geom:longitude":125.89247,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2043336",
+    "gn:asciiname":"Ryonggok",
+    "gn:country_code":"KP",
+    "gn:dem":396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13037587,
+    "gn:latitude":40.48667,
+    "gn:longitude":125.89247,
+    "gn:modification_date":"2025-09-11",
+    "gn:name":"Ryonggok",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746971 (Kophung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13037587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13037587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034087,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ryonggok",
     "wof:parent_id":1108746971,
     "wof:placetype":"locality",

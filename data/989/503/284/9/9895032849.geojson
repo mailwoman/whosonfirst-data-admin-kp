@@ -9,6 +9,18 @@
     "geom:bbox":"129.86321,41.81189,129.86321,41.81189",
     "geom:latitude":41.81189,
     "geom:longitude":129.86321,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Unsosura",
+    "gn:country_code":"KP",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12092917,
+    "gn:latitude":41.81189,
+    "gn:longitude":129.86321,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"\u016cns\u014fsura",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12092917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12092917"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032849,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u016cns\u014fsura",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

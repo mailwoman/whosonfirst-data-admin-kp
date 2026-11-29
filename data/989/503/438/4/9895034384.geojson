@@ -9,6 +9,19 @@
     "geom:bbox":"129.65393,42.40747,129.65393,42.40747",
     "geom:latitude":42.40747,
     "geom:longitude":129.65393,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2044094",
+    "gn:asciiname":"Ponam-ni",
+    "gn:country_code":"KP",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13388233,
+    "gn:latitude":42.40747,
+    "gn:longitude":129.65393,
+    "gn:modification_date":"2025-06-14",
+    "gn:name":"Ponam-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13388233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13388233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034384,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ponam-ni",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

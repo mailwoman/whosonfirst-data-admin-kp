@@ -9,6 +9,19 @@
     "geom:bbox":"126.61887,38.54999,126.61887,38.54999",
     "geom:latitude":38.54999,
     "geom:longitude":126.61887,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870544",
+    "gn:asciiname":"Hwach'on-dong",
+    "gn:country_code":"KP",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13587496,
+    "gn:latitude":38.54999,
+    "gn:longitude":126.61887,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Hwach'\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747999 (Sinkye), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13587496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13587496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035289,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hwach'\u014fn-dong",
     "wof:parent_id":1108747999,
     "wof:placetype":"locality",

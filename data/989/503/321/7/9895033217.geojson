@@ -9,6 +9,18 @@
     "geom:bbox":"126.89967,41.44859,126.89967,41.44859",
     "geom:latitude":41.44859,
     "geom:longitude":126.89967,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Mundong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":729,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12145056,
+    "gn:latitude":41.44859,
+    "gn:longitude":126.89967,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mund\u014fng-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12145056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12145056"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033217,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mund\u014fng-ma\u016dl",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

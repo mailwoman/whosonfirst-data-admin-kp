@@ -9,6 +9,19 @@
     "geom:bbox":"126.84608,38.67324,126.84608,38.67324",
     "geom:latitude":38.67324,
     "geom:longitude":126.84608,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Chungsut'o",
+    "gn:country_code":"KP",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13545831,
+    "gn:latitude":38.67324,
+    "gn:longitude":126.84608,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Chungsut'\u014f",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13545831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13545831"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034849,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chungsut'\u014f",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

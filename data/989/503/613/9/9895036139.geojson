@@ -9,6 +9,19 @@
     "geom:bbox":"125.60817,39.77438,125.60817,39.77438",
     "geom:latitude":39.77438,
     "geom:longitude":125.60817,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1872819",
+    "gn:asciiname":"Mujigae-gol",
+    "gn:country_code":"KP",
+    "gn:dem":84,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656847,
+    "gn:latitude":39.77438,
+    "gn:longitude":125.60817,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Mujigae-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747909 (Pakchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656847"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036139,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mujigae-gol",
     "wof:parent_id":1108747909,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.42903,38.17423,125.42903,38.17423",
     "geom:latitude":38.17423,
     "geom:longitude":125.42903,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Hyangmokchong",
+    "gn:country_code":"KP",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1876782,
+    "gn:latitude":38.17423,
+    "gn:longitude":125.42903,
+    "gn:modification_date":"2022-11-11",
+    "gn:name":"Hyangmokch\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747921 (Phyoksong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1876782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1876782"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032263,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hyangmokch\u014fng",
     "wof:parent_id":1108747921,
     "wof:placetype":"locality",

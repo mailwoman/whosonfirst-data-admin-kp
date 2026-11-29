@@ -9,6 +9,18 @@
     "geom:bbox":"128.83877,41.21713,128.83877,41.21713",
     "geom:latitude":41.21713,
     "geom:longitude":128.83877,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Namgi",
+    "gn:country_code":"KP",
+    "gn:dem":1220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12153123,
+    "gn:latitude":41.21713,
+    "gn:longitude":128.83877,
+    "gn:modification_date":"2020-04-11",
+    "gn:name":"Namgi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747907 (Paekam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12153123: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12153123"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033233,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Namgi",
     "wof:parent_id":1108747907,
     "wof:placetype":"locality",

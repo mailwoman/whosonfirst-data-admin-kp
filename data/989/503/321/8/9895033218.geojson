@@ -9,6 +9,18 @@
     "geom:bbox":"126.99467,41.41845,126.99467,41.41845",
     "geom:latitude":41.41845,
     "geom:longitude":126.99467,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chonjin",
+    "gn:country_code":"KP",
+    "gn:dem":861,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12145057,
+    "gn:latitude":41.41845,
+    "gn:longitude":126.99467,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Ch\u014fnjin",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747767 (Hwaphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12145057: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12145057"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033218,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014fnjin",
     "wof:parent_id":1108747767,
     "wof:placetype":"locality",

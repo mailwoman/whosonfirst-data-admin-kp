@@ -9,6 +9,18 @@
     "geom:bbox":"127.06052,38.78621,127.06052,38.78621",
     "geom:latitude":38.78621,
     "geom:longitude":127.06052,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Kurummok",
+    "gn:country_code":"KP",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6279188,
+    "gn:latitude":38.78621,
+    "gn:longitude":127.06052,
+    "gn:modification_date":"2025-11-16",
+    "gn:name":"Kur\u016dmmok",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6279188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6279188"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032499,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kur\u016dmmok",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

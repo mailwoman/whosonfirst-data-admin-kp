@@ -9,6 +9,18 @@
     "geom:bbox":"127.02344,41.70928,127.02344,41.70928",
     "geom:latitude":41.70928,
     "geom:longitude":127.02344,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Komdok",
+    "gn:country_code":"KP",
+    "gn:dem":777,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12121047,
+    "gn:latitude":41.70928,
+    "gn:longitude":127.02344,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Komd\u014fk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747797 (Junggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121047: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121047"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033124,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Komd\u014fk",
     "wof:parent_id":1108747797,
     "wof:placetype":"locality",

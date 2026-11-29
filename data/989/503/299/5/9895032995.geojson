@@ -9,6 +9,18 @@
     "geom:bbox":"128.29033,41.55885,128.29033,41.55885",
     "geom:latitude":41.55885,
     "geom:longitude":128.29033,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Kusimul-tong",
+    "gn:country_code":"KP",
+    "gn:dem":941,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12108735,
+    "gn:latitude":41.55885,
+    "gn:longitude":128.29033,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Kusimul-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747927 (Pochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108735: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108735"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032995,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kusimul-tong",
     "wof:parent_id":1108747927,
     "wof:placetype":"locality",

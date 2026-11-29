@@ -9,6 +9,18 @@
     "geom:bbox":"126.6885,38.79519,126.6885,38.79519",
     "geom:latitude":38.79519,
     "geom:longitude":126.6885,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Yunhyon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12543384,
+    "gn:latitude":38.79519,
+    "gn:longitude":126.6885,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Yunhy\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746969 (Koksan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12543384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12543384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033576,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yunhy\u014fn-dong",
     "wof:parent_id":1108746969,
     "wof:placetype":"locality",

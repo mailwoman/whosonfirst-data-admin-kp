@@ -9,6 +9,18 @@
     "geom:bbox":"129.37852,40.81439,129.37852,40.81439",
     "geom:latitude":40.81439,
     "geom:longitude":129.37852,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Yangsang",
+    "gn:country_code":"KP",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102881,
+    "gn:latitude":40.81439,
+    "gn:longitude":129.37852,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Yangsang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747763 (Hwadae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102881: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102881"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032959,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yangsang",
     "wof:parent_id":1108747763,
     "wof:placetype":"locality",

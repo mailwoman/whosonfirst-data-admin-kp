@@ -9,6 +9,19 @@
     "geom:bbox":"127.73301,38.66305,127.73301,38.66305",
     "geom:latitude":38.66305,
     "geom:longitude":127.73301,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1879312",
+    "gn:asciiname":"Tokchon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":527,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13519875,
+    "gn:latitude":38.66305,
+    "gn:longitude":127.73301,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"T\u014fkch\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746849 (Changdo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13519875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13519875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034575,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T\u014fkch\u014fn-dong",
     "wof:parent_id":1108746849,
     "wof:placetype":"locality",

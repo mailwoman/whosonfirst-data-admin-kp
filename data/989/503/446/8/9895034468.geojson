@@ -9,6 +9,19 @@
     "geom:bbox":"125.71571,40.64184,125.71571,40.64184",
     "geom:latitude":40.64184,
     "geom:longitude":125.71571,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2039499",
+    "gn:asciiname":"Yong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458067,
+    "gn:latitude":40.64184,
+    "gn:longitude":125.71571,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Yong-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747225 (Usi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458067: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458067"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034468,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yong-ni",
     "wof:parent_id":1108747225,
     "wof:placetype":"locality",

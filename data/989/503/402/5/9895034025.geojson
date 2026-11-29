@@ -9,6 +9,19 @@
     "geom:bbox":"127.41814,40.19903,127.41814,40.19903",
     "geom:latitude":40.19903,
     "geom:longitude":127.41814,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"Kaesimsa",
+    "gn:country_code":"KP",
+    "gn:dem":403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12907893,
+    "gn:latitude":40.19903,
+    "gn:longitude":127.41814,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Kaesimsa",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034025,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kaesimsa",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

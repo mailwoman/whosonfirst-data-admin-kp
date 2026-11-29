@@ -9,6 +9,18 @@
     "geom:bbox":"127.23646,39.19751,127.23646,39.19751",
     "geom:latitude":39.19751,
     "geom:longitude":127.23646,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Hukp'o-ri",
+    "gn:country_code":"KP",
+    "gn:dem":296,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606632,
+    "gn:latitude":39.19751,
+    "gn:longitude":127.23646,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"H\u016dkp'o-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747009 (Munchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606632"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033687,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"H\u016dkp'o-ri",
     "wof:parent_id":1108747009,
     "wof:placetype":"locality",

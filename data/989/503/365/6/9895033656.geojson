@@ -9,6 +9,18 @@
     "geom:bbox":"125.72006,39.41595,125.72006,39.41595",
     "geom:latitude":39.41595,
     "geom:longitude":125.72006,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Aemaesan",
+    "gn:country_code":"KP",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545454,
+    "gn:latitude":39.41595,
+    "gn:longitude":125.72006,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Aemaesan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748033 (Sukchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545454: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545454"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033656,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Aemaesan",
     "wof:parent_id":1108748033,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"125.9459,40.27943,125.9459,40.27943",
     "geom:latitude":40.27943,
     "geom:longitude":125.9459,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2040482",
+    "gn:asciiname":"Kwandae-dong",
+    "gn:country_code":"KP",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13529654,
+    "gn:latitude":40.27943,
+    "gn:longitude":125.9459,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Kwandae-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748027 (Songwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13529654: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13529654"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034632,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwandae-dong",
     "wof:parent_id":1108748027,
     "wof:placetype":"locality",

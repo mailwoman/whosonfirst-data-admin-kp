@@ -9,6 +9,18 @@
     "geom:bbox":"129.65691,41.51645,129.65691,41.51645",
     "geom:latitude":41.51645,
     "geom:longitude":129.65691,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Pur-am",
+    "gn:country_code":"KP",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2046211,
+    "gn:latitude":41.51645,
+    "gn:longitude":129.65691,
+    "gn:modification_date":"2020-01-09",
+    "gn:name":"Pur-am",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747903 (Orang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2046211: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2046211"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032452,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pur-am",
     "wof:parent_id":1108747903,
     "wof:placetype":"locality",

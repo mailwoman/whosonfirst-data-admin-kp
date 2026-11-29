@@ -9,6 +9,19 @@
     "geom:bbox":"124.78889,40.1305,124.78889,40.1305",
     "geom:latitude":40.1305,
     "geom:longitude":124.78889,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2044670",
+    "gn:asciiname":"Saejim-maul",
+    "gn:country_code":"KP",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13629150,
+    "gn:latitude":40.1305,
+    "gn:longitude":124.78889,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Saejim-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746867 (Chonma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13629150: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13629150"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035854,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saejim-ma\u016dl",
     "wof:parent_id":1108746867,
     "wof:placetype":"locality",

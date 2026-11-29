@@ -9,6 +9,18 @@
     "geom:bbox":"127.75251,41.30827,127.75251,41.30827",
     "geom:latitude":41.30827,
     "geom:longitude":127.75251,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Ulsandong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":1005,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120774,
+    "gn:latitude":41.30827,
+    "gn:longitude":127.75251,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Ulsand\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746961 (Kim Jong Suk), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033091,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ulsand\u014fng-ni",
     "wof:parent_id":1108746961,
     "wof:placetype":"locality",

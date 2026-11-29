@@ -9,6 +9,19 @@
     "geom:bbox":"126.20558,38.55463,126.20558,38.55463",
     "geom:latitude":38.55463,
     "geom:longitude":126.20558,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Masan-dong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623854,
+    "gn:latitude":38.55463,
+    "gn:longitude":126.20558,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Masan-dong-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623854"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035624,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Masan-dong-ma\u016dl",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

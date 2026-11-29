@@ -9,6 +9,18 @@
     "geom:bbox":"126.94613,39.54666,126.94613,39.54666",
     "geom:latitude":39.54666,
     "geom:longitude":126.94613,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Konggul",
+    "gn:country_code":"KP",
+    "gn:dem":376,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6367253,
+    "gn:latitude":39.54666,
+    "gn:longitude":126.94613,
+    "gn:modification_date":"2023-07-11",
+    "gn:name":"Konggul",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748103 (Yodok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6367253: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6367253"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032569,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Konggul",
     "wof:parent_id":1108748103,
     "wof:placetype":"locality",

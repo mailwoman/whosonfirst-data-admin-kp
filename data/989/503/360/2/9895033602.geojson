@@ -9,6 +9,18 @@
     "geom:bbox":"126.26504,39.67307,126.26504,39.67307",
     "geom:latitude":39.67307,
     "geom:longitude":126.26504,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Yonjaegan-dong",
+    "gn:country_code":"KP",
+    "gn:dem":276,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545105,
+    "gn:latitude":39.67307,
+    "gn:longitude":126.26504,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Y\u014fnjaegan-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747069 (Pukchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545105"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033602,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fnjaegan-dong",
     "wof:parent_id":1108747069,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"124.78616,40.01575,124.78616,40.01575",
     "geom:latitude":40.01575,
     "geom:longitude":124.78616,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1867778",
+    "gn:asciiname":"Nurak-kol",
+    "gn:country_code":"KP",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13629201,
+    "gn:latitude":40.01575,
+    "gn:longitude":124.78616,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Nurak-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747199 (Tongrim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13629201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13629201"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035865,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nurak-kol",
     "wof:parent_id":1108747199,
     "wof:placetype":"locality",

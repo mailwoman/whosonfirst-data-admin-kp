@@ -9,6 +9,18 @@
     "geom:bbox":"129.30627,41.25064,129.30627,41.25064",
     "geom:latitude":41.25064,
     "geom:longitude":129.30627,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Kwanhakkol",
+    "gn:country_code":"KP",
+    "gn:dem":668,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":2055442,
+    "gn:latitude":41.25064,
+    "gn:longitude":129.30627,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Kwanhakkol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2055442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2055442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032475,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwanhakkol",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

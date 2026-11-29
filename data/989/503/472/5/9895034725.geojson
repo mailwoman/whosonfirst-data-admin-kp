@@ -9,6 +9,19 @@
     "geom:bbox":"127.05997,38.92038,127.05997,38.92038",
     "geom:latitude":38.92038,
     "geom:longitude":127.05997,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872294",
+    "gn:asciiname":"Sego-ri",
+    "gn:country_code":"KP",
+    "gn:dem":316,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13540029,
+    "gn:latitude":38.92038,
+    "gn:longitude":127.05997,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Seg\u014f-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747065 (Popdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13540029: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13540029"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Seg\u014f-ri",
     "wof:parent_id":1108747065,
     "wof:placetype":"locality",

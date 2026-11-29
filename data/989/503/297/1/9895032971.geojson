@@ -9,6 +9,18 @@
     "geom:bbox":"129.5074,40.9309,129.5074,40.9309",
     "geom:latitude":40.9309,
     "geom:longitude":129.5074,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Yongdokko-ri",
+    "gn:country_code":"KP",
+    "gn:dem":490,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12103233,
+    "gn:latitude":40.9309,
+    "gn:longitude":129.5074,
+    "gn:modification_date":"2025-08-14",
+    "gn:name":"Y\u014fngd\u014fkk\u014f-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747015 (Myongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12103233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12103233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032971,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fngd\u014fkk\u014f-ri",
     "wof:parent_id":1108747015,
     "wof:placetype":"locality",

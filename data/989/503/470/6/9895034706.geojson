@@ -9,6 +9,19 @@
     "geom:bbox":"127.07471,38.86747,127.07471,38.86747",
     "geom:latitude":38.86747,
     "geom:longitude":127.07471,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Pemuru",
+    "gn:country_code":"KP",
+    "gn:dem":325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13539645,
+    "gn:latitude":38.86747,
+    "gn:longitude":127.07471,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Pemur\u016d",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13539645: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13539645"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034706,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pemur\u016d",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

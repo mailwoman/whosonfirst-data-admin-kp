@@ -9,6 +9,18 @@
     "geom:bbox":"125.91222,38.36556,125.91222,38.36556",
     "geom:latitude":38.36556,
     "geom:longitude":125.91222,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Toryoul",
+    "gn:country_code":"KP",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1926628,
+    "gn:latitude":38.36556,
+    "gn:longitude":125.91222,
+    "gn:modification_date":"2021-09-08",
+    "gn:name":"Tory\u014ful",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747217 (Unpha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1926628: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1926628"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032327,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tory\u014ful",
     "wof:parent_id":1108747217,
     "wof:placetype":"locality",

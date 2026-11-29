@@ -9,6 +9,19 @@
     "geom:bbox":"125.14025,40.34991,125.14025,40.34991",
     "geom:latitude":40.34991,
     "geom:longitude":125.14025,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2041535",
+    "gn:asciiname":"Kalbatkol",
+    "gn:country_code":"KP",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13288228,
+    "gn:latitude":40.34991,
+    "gn:longitude":125.14025,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Kalbatkol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747105 (Sakju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13288228: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13288228"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034258,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kalbatkol",
     "wof:parent_id":1108747105,
     "wof:placetype":"locality",

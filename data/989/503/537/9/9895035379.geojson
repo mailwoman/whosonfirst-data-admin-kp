@@ -9,6 +9,19 @@
     "geom:bbox":"125.35112,39.76063,125.35112,39.76063",
     "geom:latitude":39.76063,
     "geom:longitude":125.35112,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1878391",
+    "gn:asciiname":"P'yong-ch'on",
+    "gn:country_code":"KP",
+    "gn:dem":99,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13588972,
+    "gn:latitude":39.76063,
+    "gn:longitude":125.35112,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"P'y\u014fng-ch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747793 (Jongju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13588972: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13588972"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"P'y\u014fng-ch'on",
     "wof:parent_id":1108747793,
     "wof:placetype":"locality",

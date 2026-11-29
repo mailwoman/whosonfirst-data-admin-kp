@@ -9,6 +9,18 @@
     "geom:bbox":"129.15739,41.83112,129.15739,41.83112",
     "geom:latitude":41.83112,
     "geom:longitude":129.15739,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Turyong-gol",
+    "gn:country_code":"KP",
+    "gn:dem":1140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12094200,
+    "gn:latitude":41.83112,
+    "gn:longitude":129.15739,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Tury\u014fng-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748113 (Yonsa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032869,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tury\u014fng-gol",
     "wof:parent_id":1108748113,
     "wof:placetype":"locality",

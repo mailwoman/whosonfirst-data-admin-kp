@@ -9,6 +9,18 @@
     "geom:bbox":"126.88703,41.38816,126.88703,41.38816",
     "geom:latitude":41.38816,
     "geom:longitude":126.88703,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Salmegidong-gu",
+    "gn:country_code":"KP",
+    "gn:dem":494,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12145351,
+    "gn:latitude":41.38816,
+    "gn:longitude":126.88703,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Salmegidong-gu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747767 (Hwaphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12145351: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12145351"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033222,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Salmegidong-gu",
     "wof:parent_id":1108747767,
     "wof:placetype":"locality",

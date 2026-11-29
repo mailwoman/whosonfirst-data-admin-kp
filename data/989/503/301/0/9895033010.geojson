@@ -9,6 +9,18 @@
     "geom:bbox":"128.75427,41.6641,128.75427,41.6641",
     "geom:latitude":41.6641,
     "geom:longitude":128.75427,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sam Ho",
+    "gn:country_code":"KP",
+    "gn:dem":1147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12108875,
+    "gn:latitude":41.6641,
+    "gn:longitude":128.75427,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Sam Ho",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747907 (Paekam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033010,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sam Ho",
     "wof:parent_id":1108747907,
     "wof:placetype":"locality",

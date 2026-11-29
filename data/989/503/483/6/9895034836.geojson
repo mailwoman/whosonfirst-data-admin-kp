@@ -9,6 +9,19 @@
     "geom:bbox":"126.74861,38.7554,126.74861,38.7554",
     "geom:latitude":38.7554,
     "geom:longitude":126.74861,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875793",
+    "gn:asciiname":"Sagun-dong",
+    "gn:country_code":"KP",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13543271,
+    "gn:latitude":38.7554,
+    "gn:longitude":126.74861,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Sag\u016dn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746969 (Koksan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13543271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13543271"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034836,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sag\u016dn-dong",
     "wof:parent_id":1108746969,
     "wof:placetype":"locality",

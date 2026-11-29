@@ -9,6 +9,18 @@
     "geom:bbox":"125.33194,40.09961,125.33194,40.09961",
     "geom:latitude":40.09961,
     "geom:longitude":125.33194,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Simyon",
+    "gn:country_code":"KP",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12650880,
+    "gn:latitude":40.09961,
+    "gn:longitude":125.33194,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Simy\u014fn",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748041 (Taegwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12650880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12650880"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033750,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Simy\u014fn",
     "wof:parent_id":1108748041,
     "wof:placetype":"locality",

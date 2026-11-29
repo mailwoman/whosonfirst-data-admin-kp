@@ -9,6 +9,18 @@
     "geom:bbox":"128.32233,41.35298,128.32233,41.35298",
     "geom:latitude":41.35298,
     "geom:longitude":128.32233,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Taemun-dong",
+    "gn:country_code":"KP",
+    "gn:dem":958,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119597,
+    "gn:latitude":41.35298,
+    "gn:longitude":128.32233,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Taemun-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746903 (Hyesan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119597"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033064,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taemun-dong",
     "wof:parent_id":1108746903,
     "wof:placetype":"locality",

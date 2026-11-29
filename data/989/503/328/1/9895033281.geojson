@@ -9,6 +9,18 @@
     "geom:bbox":"125.17498,39.8361,125.17498,39.8361",
     "geom:latitude":39.8361,
     "geom:longitude":125.17498,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Osang",
+    "gn:country_code":"KP",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12255378,
+    "gn:latitude":39.8361,
+    "gn:longitude":125.17498,
+    "gn:modification_date":"2021-07-13",
+    "gn:name":"Osang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747859 (Kusong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12255378: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12255378"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033281,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Osang",
     "wof:parent_id":1108747859,
     "wof:placetype":"locality",

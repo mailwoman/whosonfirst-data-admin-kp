@@ -9,6 +9,18 @@
     "geom:bbox":"126.54623,38.91793,126.54623,38.91793",
     "geom:latitude":38.91793,
     "geom:longitude":126.54623,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Pongsal-li",
+    "gn:country_code":"KP",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1866114,
+    "gn:latitude":38.91793,
+    "gn:longitude":126.54623,
+    "gn:modification_date":"2023-07-11",
+    "gn:name":"Pongsal-li",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1866114: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1866114"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032214,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pongsal-li",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",
