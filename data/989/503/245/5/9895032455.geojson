@@ -9,6 +9,18 @@
     "geom:bbox":"125.72018,40.75783,125.72018,40.75783",
     "geom:latitude":40.75783,
     "geom:longitude":125.72018,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chung-dong",
+    "gn:country_code":"KP",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":2049173,
+    "gn:latitude":40.75783,
+    "gn:longitude":125.72018,
+    "gn:modification_date":"2025-04-15",
+    "gn:name":"Chung-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747741 (Chosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2049173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2049173"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032455,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chung-dong",
     "wof:parent_id":1108747741,
     "wof:placetype":"locality",

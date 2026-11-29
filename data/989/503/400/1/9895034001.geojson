@@ -9,6 +9,19 @@
     "geom:bbox":"127.36737,40.07455,127.36737,40.07455",
     "geom:latitude":40.07455,
     "geom:longitude":127.36737,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"P'abalgo-ri",
+    "gn:country_code":"KP",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12907869,
+    "gn:latitude":40.07455,
+    "gn:longitude":127.36737,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"P'abalg\u014f-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907869"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034001,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"P'abalg\u014f-ri",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

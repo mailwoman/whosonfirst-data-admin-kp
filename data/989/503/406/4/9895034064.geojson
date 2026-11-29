@@ -9,6 +9,19 @@
     "geom:bbox":"128.52482,40.56735,128.52482,40.56735",
     "geom:latitude":40.56735,
     "geom:longitude":128.52482,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2040063",
+    "gn:asciiname":"Namhyangch'on",
+    "gn:country_code":"KP",
+    "gn:dem":840,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12908304,
+    "gn:latitude":40.56735,
+    "gn:longitude":128.52482,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Namhyangch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748049 (Tanchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908304"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034064,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Namhyangch'on",
     "wof:parent_id":1108748049,
     "wof:placetype":"locality",

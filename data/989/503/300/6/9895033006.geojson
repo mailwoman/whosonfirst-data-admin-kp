@@ -9,6 +9,18 @@
     "geom:bbox":"128.82683,41.57571,128.82683,41.57571",
     "geom:latitude":41.57571,
     "geom:longitude":128.82683,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Hyongjemu-ri",
+    "gn:country_code":"KP",
+    "gn:dem":1272,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12108860,
+    "gn:latitude":41.57571,
+    "gn:longitude":128.82683,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Hy\u014fngjemu-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747907 (Paekam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108860"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hy\u014fngjemu-ri",
     "wof:parent_id":1108747907,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.53797,38.69138,126.53797,38.69138",
     "geom:latitude":38.69138,
     "geom:longitude":126.53797,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875793",
+    "gn:asciiname":"Soksu-dong",
+    "gn:country_code":"KP",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13573273,
+    "gn:latitude":38.69138,
+    "gn:longitude":126.53797,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"S\u014fksu-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746969 (Koksan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13573273: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13573273"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035143,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fksu-dong",
     "wof:parent_id":1108746969,
     "wof:placetype":"locality",

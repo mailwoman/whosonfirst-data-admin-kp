@@ -9,6 +9,19 @@
     "geom:bbox":"127.38803,38.98955,127.38803,38.98955",
     "geom:latitude":38.98955,
     "geom:longitude":127.38803,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875637",
+    "gn:asciiname":"Tan'gongmun",
+    "gn:country_code":"KP",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13533136,
+    "gn:latitude":38.98955,
+    "gn:longitude":127.38803,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Tan'gongmun",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533136: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533136"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034662,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tan'gongmun",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

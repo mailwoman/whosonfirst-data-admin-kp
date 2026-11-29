@@ -9,6 +9,19 @@
     "geom:bbox":"125.50974,39.77387,125.50974,39.77387",
     "geom:latitude":39.77387,
     "geom:longitude":125.50974,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1867275",
+    "gn:asciiname":"Och'on-maul",
+    "gn:country_code":"KP",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656845,
+    "gn:latitude":39.77387,
+    "gn:longitude":125.50974,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Och'on-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747213 (Unjon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656845"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036138,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Och'on-ma\u016dl",
     "wof:parent_id":1108747213,
     "wof:placetype":"locality",

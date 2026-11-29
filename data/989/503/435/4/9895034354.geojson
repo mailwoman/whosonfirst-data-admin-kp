@@ -9,6 +9,19 @@
     "geom:bbox":"128.17918,41.39748,128.17918,41.39748",
     "geom:latitude":41.39748,
     "geom:longitude":128.17918,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"2041411",
+    "gn:asciiname":"Yonbong Il-tong",
+    "gn:country_code":"KP",
+    "gn:dem":753,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13321101,
+    "gn:latitude":41.39748,
+    "gn:longitude":128.17918,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Y\u014fnbong Il-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747113 (Samsu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13321101: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13321101"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034354,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fnbong Il-tong",
     "wof:parent_id":1108747113,
     "wof:placetype":"locality",

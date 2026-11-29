@@ -9,6 +9,19 @@
     "geom:bbox":"127.36524,39.88099,127.36524,39.88099",
     "geom:latitude":39.88099,
     "geom:longitude":127.36524,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"1877442",
+    "gn:asciiname":"Sindong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13456313,
+    "gn:latitude":39.88099,
+    "gn:longitude":127.36524,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sind\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747747 (Hamju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13456313: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13456313"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034464,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sind\u014fng-ni",
     "wof:parent_id":1108747747,
     "wof:placetype":"locality",

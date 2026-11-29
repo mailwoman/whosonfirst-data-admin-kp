@@ -9,6 +9,19 @@
     "geom:bbox":"127.62398,39.99672,127.62398,39.99672",
     "geom:latitude":39.99672,
     "geom:longitude":127.62398,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"1877447",
+    "gn:asciiname":"Songho",
+    "gn:country_code":"KP",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455182,
+    "gn:latitude":39.99672,
+    "gn:longitude":127.62398,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Songho",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747745 (Hamhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455182: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455182"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034446,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Songho",
     "wof:parent_id":1108747745,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.28451,40.27455,125.28451,40.27455",
     "geom:latitude":40.27455,
     "geom:longitude":125.28451,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Yegi-dong",
+    "gn:country_code":"KP",
+    "gn:dem":352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12785834,
+    "gn:latitude":40.27455,
+    "gn:longitude":125.28451,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Yegi-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747721 (Changsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12785834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12785834"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033769,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yegi-dong",
     "wof:parent_id":1108747721,
     "wof:placetype":"locality",

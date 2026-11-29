@@ -9,6 +9,18 @@
     "geom:bbox":"125.75468,40.21386,125.75468,40.21386",
     "geom:latitude":40.21386,
     "geom:longitude":125.75468,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tonggol",
+    "gn:country_code":"KP",
+    "gn:dem":252,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607147,
+    "gn:latitude":40.21386,
+    "gn:longitude":125.75468,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Tonggol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748089 (Unsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607147"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033737,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tonggol",
     "wof:parent_id":1108748089,
     "wof:placetype":"locality",

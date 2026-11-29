@@ -9,6 +9,19 @@
     "geom:bbox":"126.91165,38.22497,126.91165,38.22497",
     "geom:latitude":38.22497,
     "geom:longitude":126.91165,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1878166",
+    "gn:asciiname":"Rojang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569892,
+    "gn:latitude":38.22497,
+    "gn:longitude":126.91165,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Rojang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747727 (Cholwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569892: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569892"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035057,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Rojang-dong",
     "wof:parent_id":1108747727,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"126.71869,41.48737,126.71869,41.48737",
     "geom:latitude":41.48737,
     "geom:longitude":126.71869,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Horae-dong",
+    "gn:country_code":"KP",
+    "gn:dem":416,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12144459,
+    "gn:latitude":41.48737,
+    "gn:longitude":126.71869,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Horae-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12144459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12144459"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033211,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Horae-dong",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

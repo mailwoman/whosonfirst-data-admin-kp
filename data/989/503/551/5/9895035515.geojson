@@ -9,6 +9,19 @@
     "geom:bbox":"124.74763,39.98263,124.74763,39.98263",
     "geom:latitude":39.98263,
     "geom:longitude":124.74763,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1867778",
+    "gn:asciiname":"Sango-ch'on",
+    "gn:country_code":"KP",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13605148,
+    "gn:latitude":39.98263,
+    "gn:longitude":124.74763,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Sango-ch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747199 (Tongrim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13605148: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13605148"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035515,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sango-ch'on",
     "wof:parent_id":1108747199,
     "wof:placetype":"locality",

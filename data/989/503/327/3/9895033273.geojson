@@ -9,6 +9,18 @@
     "geom:bbox":"125.03232,39.64268,125.03232,39.64268",
     "geom:latitude":39.64268,
     "geom:longitude":125.03232,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Wol-tong",
+    "gn:country_code":"KP",
+    "gn:dem":10,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12255360,
+    "gn:latitude":39.64268,
+    "gn:longitude":125.03232,
+    "gn:modification_date":"2021-07-13",
+    "gn:name":"W\u014fl-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746995 (Kwaksan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12255360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12255360"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033273,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"W\u014fl-tong",
     "wof:parent_id":1108746995,
     "wof:placetype":"locality",

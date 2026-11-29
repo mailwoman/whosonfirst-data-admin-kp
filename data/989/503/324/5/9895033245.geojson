@@ -9,6 +9,18 @@
     "geom:bbox":"125.76233,38.92238,125.76233,38.92238",
     "geom:latitude":38.92238,
     "geom:longitude":125.76233,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Saeto",
+    "gn:country_code":"KP",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12158858,
+    "gn:latitude":38.92238,
+    "gn:longitude":125.76233,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Saet\u014f",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12158858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12158858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033245,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saet\u014f",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

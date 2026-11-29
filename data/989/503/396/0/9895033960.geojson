@@ -9,6 +9,19 @@
     "geom:bbox":"125.21643,38.8511,125.21643,38.8511",
     "geom:latitude":38.8511,
     "geom:longitude":125.21643,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"1873193",
+    "gn:asciiname":"Kobang-ni",
+    "gn:country_code":"KP",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12903125,
+    "gn:latitude":38.8511,
+    "gn:longitude":125.21643,
+    "gn:modification_date":"2024-07-12",
+    "gn:name":"Kobang-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747027 (Onchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12903125: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12903125"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895033960,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kobang-ni",
     "wof:parent_id":1108747027,
     "wof:placetype":"locality",

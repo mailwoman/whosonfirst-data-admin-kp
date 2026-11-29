@@ -9,6 +9,18 @@
     "geom:bbox":"126.84695,39.73387,126.84695,39.73387",
     "geom:latitude":39.73387,
     "geom:longitude":126.84695,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Sondolmaul",
+    "gn:country_code":"KP",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541977,
+    "gn:latitude":39.73387,
+    "gn:longitude":126.84695,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"S\u014fndolma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748103 (Yodok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541977: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541977"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033552,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fndolma\u016dl",
     "wof:parent_id":1108748103,
     "wof:placetype":"locality",

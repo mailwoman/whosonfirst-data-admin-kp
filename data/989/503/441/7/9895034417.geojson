@@ -9,6 +9,19 @@
     "geom:bbox":"125.13587,39.73418,125.13587,39.73418",
     "geom:latitude":39.73418,
     "geom:longitude":125.13587,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1878391",
+    "gn:asciiname":"Tangha",
+    "gn:country_code":"KP",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13449681,
+    "gn:latitude":39.73418,
+    "gn:longitude":125.13587,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Tangha",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747793 (Jongju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13449681: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13449681"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034417,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tangha",
     "wof:parent_id":1108747793,
     "wof:placetype":"locality",

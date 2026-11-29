@@ -9,6 +9,18 @@
     "geom:bbox":"126.62311,38.3415,126.62311,38.3415",
     "geom:latitude":38.3415,
     "geom:longitude":126.62311,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Chan-gogae-dong",
+    "gn:country_code":"KP",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1931329,
+    "gn:latitude":38.3415,
+    "gn:longitude":126.62311,
+    "gn:modification_date":"2025-12-15",
+    "gn:name":"Chan-gogae-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747189 (Thosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931329"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032357,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chan-gogae-dong",
     "wof:parent_id":1108747189,
     "wof:placetype":"locality",

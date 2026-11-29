@@ -9,6 +9,18 @@
     "geom:bbox":"129.33239,40.82638,129.33239,40.82638",
     "geom:latitude":40.82638,
     "geom:longitude":129.33239,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Sok-tong",
+    "gn:country_code":"KP",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102875,
+    "gn:latitude":40.82638,
+    "gn:longitude":129.33239,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"S\u014fk-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747763 (Hwadae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032956,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fk-tong",
     "wof:parent_id":1108747763,
     "wof:placetype":"locality",

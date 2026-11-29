@@ -9,6 +9,18 @@
     "geom:bbox":"126.78562,39.11139,126.78562,39.11139",
     "geom:latitude":39.11139,
     "geom:longitude":126.78562,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Hyonnae-dong",
+    "gn:country_code":"KP",
+    "gn:dem":612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12515709,
+    "gn:latitude":39.11139,
+    "gn:longitude":126.78562,
+    "gn:modification_date":"2023-03-09",
+    "gn:name":"Hy\u014fnnae-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12515709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12515709"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033443,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hy\u014fnnae-dong",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

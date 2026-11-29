@@ -9,6 +9,18 @@
     "geom:bbox":"128.49684,41.51415,128.49684,41.51415",
     "geom:latitude":41.51415,
     "geom:longitude":128.49684,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sinjon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":1186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12108629,
+    "gn:latitude":41.51415,
+    "gn:longitude":128.49684,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Sinj\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747927 (Pochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108629"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032989,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sinj\u014fn-dong",
     "wof:parent_id":1108747927,
     "wof:placetype":"locality",

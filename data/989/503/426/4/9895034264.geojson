@@ -9,6 +9,19 @@
     "geom:bbox":"125.13692,40.53703,125.13692,40.53703",
     "geom:latitude":40.53703,
     "geom:longitude":125.13692,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2045038",
+    "gn:asciiname":"Osang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":179,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13288238,
+    "gn:latitude":40.53703,
+    "gn:longitude":125.13692,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"\u014esang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747721 (Changsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13288238: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13288238"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u014esang-dong",
     "wof:parent_id":1108747721,
     "wof:placetype":"locality",

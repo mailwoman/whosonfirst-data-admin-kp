@@ -9,6 +9,18 @@
     "geom:bbox":"126.92158,39.37048,126.92158,39.37048",
     "geom:latitude":39.37048,
     "geom:longitude":126.92158,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Konch'on",
+    "gn:country_code":"KP",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12539520,
+    "gn:latitude":39.37048,
+    "gn:longitude":126.92158,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"K\u014fnch'\u014fn",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748031 (Sudong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12539520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12539520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033490,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u014fnch'\u014fn",
     "wof:parent_id":1108748031,
     "wof:placetype":"locality",

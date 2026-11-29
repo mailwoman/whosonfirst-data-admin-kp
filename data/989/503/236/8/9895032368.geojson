@@ -9,6 +9,18 @@
     "geom:bbox":"126.04159,38.64561,126.04159,38.64561",
     "geom:latitude":38.64561,
     "geom:longitude":126.04159,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Kwangsok-tong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":1931545,
+    "gn:latitude":38.64561,
+    "gn:longitude":126.04159,
+    "gn:modification_date":"2026-04-17",
+    "gn:name":"Kwangs\u014fk-tong-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748117 (Yonthan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931545: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931545"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032368,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwangs\u014fk-tong-ma\u016dl",
     "wof:parent_id":1108748117,
     "wof:placetype":"locality",

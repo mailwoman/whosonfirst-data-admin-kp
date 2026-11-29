@@ -9,6 +9,19 @@
     "geom:bbox":"126.52345,38.28949,126.52345,38.28949",
     "geom:latitude":38.28949,
     "geom:longitude":126.52345,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875414",
+    "gn:asciiname":"Sangsin-dong",
+    "gn:country_code":"KP",
+    "gn:dem":35,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13568294,
+    "gn:latitude":38.28949,
+    "gn:longitude":126.52345,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Sangsin-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13568294: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13568294"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035006,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangsin-dong",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.49392,38.92576,126.49392,38.92576",
     "geom:latitude":38.92576,
     "geom:longitude":126.49392,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1877192",
+    "gn:asciiname":"Semyonggae",
+    "gn:country_code":"KP",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13600021,
+    "gn:latitude":38.92576,
+    "gn:longitude":126.49392,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Semy\u014fnggae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746883 (Hoechang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13600021: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13600021"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035409,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Semy\u014fnggae",
     "wof:parent_id":1108746883,
     "wof:placetype":"locality",

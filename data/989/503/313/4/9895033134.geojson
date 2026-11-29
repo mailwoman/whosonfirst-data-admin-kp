@@ -9,6 +9,18 @@
     "geom:bbox":"127.16453,41.43446,127.16453,41.43446",
     "geom:latitude":41.43446,
     "geom:longitude":127.16453,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Hoeyang-gol",
+    "gn:country_code":"KP",
+    "gn:dem":650,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12121170,
+    "gn:latitude":41.43446,
+    "gn:longitude":127.16453,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Hoeyang-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746965 (Kimh Yong Jik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121170"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033134,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hoeyang-gol",
     "wof:parent_id":1108746965,
     "wof:placetype":"locality",

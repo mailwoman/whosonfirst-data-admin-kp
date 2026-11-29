@@ -9,6 +9,18 @@
     "geom:bbox":"130.27414,42.14966,130.27414,42.14966",
     "geom:latitude":42.14966,
     "geom:longitude":130.27414,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Taejin",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12084949,
+    "gn:latitude":42.14966,
+    "gn:longitude":130.27414,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Taejin",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747091 (Rason), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12084949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12084949"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032693,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taejin",
     "wof:parent_id":1108747091,
     "wof:placetype":"locality",

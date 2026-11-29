@@ -9,6 +9,19 @@
     "geom:bbox":"127.47491,40.14234,127.47491,40.14234",
     "geom:latitude":40.14234,
     "geom:longitude":127.47491,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2041012",
+    "gn:asciiname":"P'ungsang-ni",
+    "gn:country_code":"KP",
+    "gn:dem":151,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13455289,
+    "gn:latitude":40.14234,
+    "gn:longitude":127.47491,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"P'ungsang-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747129 (Sinhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13455289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13455289"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034452,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"P'ungsang-ni",
     "wof:parent_id":1108747129,
     "wof:placetype":"locality",

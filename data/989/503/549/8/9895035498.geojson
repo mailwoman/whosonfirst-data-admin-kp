@@ -9,6 +9,19 @@
     "geom:bbox":"124.62692,39.92212,124.62692,39.92212",
     "geom:latitude":39.92212,
     "geom:longitude":124.62692,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1866590",
+    "gn:asciiname":"Ryong-gok",
+    "gn:country_code":"KP",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13605050,
+    "gn:latitude":39.92212,
+    "gn:longitude":124.62692,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Ryong-gok",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748105 (Yomju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13605050: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13605050"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035498,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ryong-gok",
     "wof:parent_id":1108748105,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.29133,38.40419,126.29133,38.40419",
     "geom:latitude":38.40419,
     "geom:longitude":126.29133,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1871875",
+    "gn:asciiname":"Sambong-gol",
+    "gn:country_code":"KP",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13643686,
+    "gn:latitude":38.40419,
+    "gn:longitude":126.29133,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Sambong-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747923 (Phyongsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13643686: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13643686"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035912,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sambong-gol",
     "wof:parent_id":1108747923,
     "wof:placetype":"locality",

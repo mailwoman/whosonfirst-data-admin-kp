@@ -9,6 +9,18 @@
     "geom:bbox":"127.00206,41.73398,127.00206,41.73398",
     "geom:latitude":41.73398,
     "geom:longitude":127.00206,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Sijon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12121046,
+    "gn:latitude":41.73398,
+    "gn:longitude":127.00206,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Sij\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747797 (Junggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121046: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121046"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033123,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sij\u014fn-dong",
     "wof:parent_id":1108747797,
     "wof:placetype":"locality",

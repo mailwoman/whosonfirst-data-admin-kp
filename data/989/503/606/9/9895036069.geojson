@@ -9,6 +9,19 @@
     "geom:bbox":"126.17581,38.38357,126.17581,38.38357",
     "geom:latitude":38.38357,
     "geom:longitude":126.17581,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Araebaem-gol",
+    "gn:country_code":"KP",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13655970,
+    "gn:latitude":38.38357,
+    "gn:longitude":126.17581,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Araebaem-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655970"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036069,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Araebaem-gol",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

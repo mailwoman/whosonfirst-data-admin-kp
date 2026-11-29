@@ -9,6 +9,19 @@
     "geom:bbox":"127.24595,40.12061,127.24595,40.12061",
     "geom:latitude":40.12061,
     "geom:longitude":127.24595,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"Seda-ri",
+    "gn:country_code":"KP",
+    "gn:dem":412,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13101952,
+    "gn:latitude":40.12061,
+    "gn:longitude":127.24595,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Seda-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13101952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13101952"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034158,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Seda-ri",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

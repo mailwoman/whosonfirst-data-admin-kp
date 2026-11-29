@@ -9,6 +9,19 @@
     "geom:bbox":"125.4969,39.93483,125.4969,39.93483",
     "geom:latitude":39.93483,
     "geom:longitude":125.4969,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1868849",
+    "gn:asciiname":"Raengji-gol",
+    "gn:country_code":"KP",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569801,
+    "gn:latitude":39.93483,
+    "gn:longitude":125.4969,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Raengji-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747183 (Thaechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569801"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035014,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Raengji-gol",
     "wof:parent_id":1108747183,
     "wof:placetype":"locality",

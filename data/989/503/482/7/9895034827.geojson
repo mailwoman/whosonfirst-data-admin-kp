@@ -9,6 +9,19 @@
     "geom:bbox":"126.78666,38.77584,126.78666,38.77584",
     "geom:latitude":38.77584,
     "geom:longitude":126.78666,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875793",
+    "gn:asciiname":"Taean-dong",
+    "gn:country_code":"KP",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13543228,
+    "gn:latitude":38.77584,
+    "gn:longitude":126.78666,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Taean-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746969 (Koksan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13543228: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13543228"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034827,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taean-dong",
     "wof:parent_id":1108746969,
     "wof:placetype":"locality",

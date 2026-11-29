@@ -9,6 +9,19 @@
     "geom:bbox":"126.29975,38.38579,126.29975,38.38579",
     "geom:latitude":38.38579,
     "geom:longitude":126.29975,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1871875",
+    "gn:asciiname":"Ch'onghak-rodongjagu",
+    "gn:country_code":"KP",
+    "gn:dem":123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13643702,
+    "gn:latitude":38.38579,
+    "gn:longitude":126.29975,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Ch'\u014fnghak-rodongjagu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747923 (Phyongsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13643702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13643702"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035920,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'\u014fnghak-rodongjagu",
     "wof:parent_id":1108747923,
     "wof:placetype":"locality",

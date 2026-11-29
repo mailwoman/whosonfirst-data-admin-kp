@@ -9,6 +9,18 @@
     "geom:bbox":"127.65574,39.92061,127.65574,39.92061",
     "geom:latitude":39.92061,
     "geom:longitude":127.65574,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Heigi",
+    "gn:country_code":"KP",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12893442,
+    "gn:latitude":39.92061,
+    "gn:longitude":127.65574,
+    "gn:modification_date":"2024-05-17",
+    "gn:name":"Heigi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747745 (Hamhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12893442: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12893442"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033932,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Heigi",
     "wof:parent_id":1108747745,
     "wof:placetype":"locality",

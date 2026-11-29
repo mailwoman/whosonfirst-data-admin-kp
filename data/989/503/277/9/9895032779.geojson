@@ -9,6 +9,18 @@
     "geom:bbox":"129.96187,42.00984,129.96187,42.00984",
     "geom:latitude":42.00984,
     "geom:longitude":129.96187,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Nambunggye",
+    "gn:country_code":"KP",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12087526,
+    "gn:latitude":42.00984,
+    "gn:longitude":129.96187,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Nambunggye",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12087526: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12087526"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032779,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nambunggye",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

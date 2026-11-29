@@ -9,6 +9,19 @@
     "geom:bbox":"126.80043,38.13563,126.80043,38.13563",
     "geom:latitude":38.13563,
     "geom:longitude":126.80043,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Chaha-dong",
+    "gn:country_code":"KP",
+    "gn:dem":120,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569923,
+    "gn:latitude":38.13563,
+    "gn:longitude":126.80043,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Chaha-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569923: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569923"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035079,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chaha-dong",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

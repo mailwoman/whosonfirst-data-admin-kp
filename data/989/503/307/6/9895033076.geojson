@@ -9,6 +9,18 @@
     "geom:bbox":"128.23935,41.3293,128.23935,41.3293",
     "geom:latitude":41.3293,
     "geom:longitude":128.23935,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sat'egi",
+    "gn:country_code":"KP",
+    "gn:dem":849,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119801,
+    "gn:latitude":41.3293,
+    "gn:longitude":128.23935,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Sat'egi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746903 (Hyesan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119801"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033076,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sat'egi",
     "wof:parent_id":1108746903,
     "wof:placetype":"locality",

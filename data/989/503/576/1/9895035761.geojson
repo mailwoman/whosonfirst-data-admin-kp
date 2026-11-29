@@ -9,6 +9,19 @@
     "geom:bbox":"125.84181,38.6256,125.84181,38.6256",
     "geom:latitude":38.6256,
     "geom:longitude":125.84181,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865966",
+    "gn:asciiname":"Tokhwa-dong",
+    "gn:country_code":"KP",
+    "gn:dem":48,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628922,
+    "gn:latitude":38.6256,
+    "gn:longitude":125.84181,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"T\u014fkhwa-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748117 (Yonthan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628922: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628922"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035761,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T\u014fkhwa-dong",
     "wof:parent_id":1108748117,
     "wof:placetype":"locality",

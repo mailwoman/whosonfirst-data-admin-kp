@@ -9,6 +9,18 @@
     "geom:bbox":"129.76697,41.86781,129.76697,41.86781",
     "geom:latitude":41.86781,
     "geom:longitude":129.76697,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Saha-gol",
+    "gn:country_code":"KP",
+    "gn:dem":127,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12092914,
+    "gn:latitude":41.86781,
+    "gn:longitude":129.76697,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Saha-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746863 (Chongjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12092914: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12092914"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032847,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saha-gol",
     "wof:parent_id":1108746863,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"124.94545,40.10736,124.94545,40.10736",
     "geom:latitude":40.10736,
     "geom:longitude":124.94545,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2044670",
+    "gn:asciiname":"Kumgol-gu",
+    "gn:country_code":"KP",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13629151,
+    "gn:latitude":40.10736,
+    "gn:longitude":124.94545,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"K\u016dmgol-gu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746867 (Chonma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13629151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13629151"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035855,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u016dmgol-gu",
     "wof:parent_id":1108746867,
     "wof:placetype":"locality",

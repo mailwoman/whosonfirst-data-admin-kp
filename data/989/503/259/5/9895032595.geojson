@@ -9,6 +9,18 @@
     "geom:bbox":"126.18136,39.077,126.18136,39.077",
     "geom:latitude":39.077,
     "geom:longitude":126.18136,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Sokhyonmal",
+    "gn:country_code":"KP",
+    "gn:dem":204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792033,
+    "gn:latitude":39.077,
+    "gn:longitude":126.18136,
+    "gn:modification_date":"2021-02-11",
+    "gn:name":"S\u014fkhy\u014fnmal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747811 (Kangdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792033"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032595,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fkhy\u014fnmal",
     "wof:parent_id":1108747811,
     "wof:placetype":"locality",

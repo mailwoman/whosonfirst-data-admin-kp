@@ -9,6 +9,18 @@
     "geom:bbox":"126.12655,38.72234,126.12655,38.72234",
     "geom:latitude":38.72234,
     "geom:longitude":126.12655,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Habong",
+    "gn:country_code":"KP",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1931528,
+    "gn:latitude":38.72234,
+    "gn:longitude":126.12655,
+    "gn:modification_date":"2026-03-11",
+    "gn:name":"Habong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748117 (Yonthan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931528: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931528"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032365,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Habong",
     "wof:parent_id":1108748117,
     "wof:placetype":"locality",

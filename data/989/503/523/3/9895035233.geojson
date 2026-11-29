@@ -9,6 +9,19 @@
     "geom:bbox":"126.70568,38.16511,126.70568,38.16511",
     "geom:latitude":38.16511,
     "geom:longitude":126.70568,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Hahwang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578078,
+    "gn:latitude":38.16511,
+    "gn:longitude":126.70568,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Hahwang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578078"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035233,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hahwang-dong",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

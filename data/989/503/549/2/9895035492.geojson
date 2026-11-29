@@ -9,6 +9,19 @@
     "geom:bbox":"124.64207,39.99854,124.64207,39.99854",
     "geom:latitude":39.99854,
     "geom:longitude":124.64207,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1872626",
+    "gn:asciiname":"Kibong",
+    "gn:country_code":"KP",
+    "gn:dem":60,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13605037,
+    "gn:latitude":39.99854,
+    "gn:longitude":124.64207,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Kibong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747047 (Phihyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13605037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13605037"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035492,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kibong",
     "wof:parent_id":1108747047,
     "wof:placetype":"locality",

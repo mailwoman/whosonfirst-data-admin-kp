@@ -9,6 +9,18 @@
     "geom:bbox":"125.63881,39.43282,125.63881,39.43282",
     "geom:latitude":39.43282,
     "geom:longitude":125.63881,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Kumaemal",
+    "gn:country_code":"KP",
+    "gn:dem":23,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545437,
+    "gn:latitude":39.43282,
+    "gn:longitude":125.63881,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Kumaemal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748033 (Sukchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033640,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kumaemal",
     "wof:parent_id":1108748033,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.58282,39.47973,125.58282,39.47973",
     "geom:latitude":39.47973,
     "geom:longitude":125.58282,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Sodang",
+    "gn:country_code":"KP",
+    "gn:dem":41,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545427,
+    "gn:latitude":39.47973,
+    "gn:longitude":125.58282,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"S\u014fdang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747011 (Mundok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545427"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033635,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fdang",
     "wof:parent_id":1108747011,
     "wof:placetype":"locality",

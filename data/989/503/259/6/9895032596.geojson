@@ -9,6 +9,18 @@
     "geom:bbox":"125.91078,38.97715,125.91078,38.97715",
     "geom:latitude":38.97715,
     "geom:longitude":125.91078,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Yanghap",
+    "gn:country_code":"KP",
+    "gn:dem":36,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792034,
+    "gn:latitude":38.97715,
+    "gn:longitude":125.91078,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Yanghap",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792034"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032596,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yanghap",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

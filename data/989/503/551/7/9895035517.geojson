@@ -9,6 +9,19 @@
     "geom:bbox":"124.77403,40.2077,124.77403,40.2077",
     "geom:latitude":40.2077,
     "geom:longitude":124.77403,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2041535",
+    "gn:asciiname":"Tunjong-gol",
+    "gn:country_code":"KP",
+    "gn:dem":218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13607201,
+    "gn:latitude":40.2077,
+    "gn:longitude":124.77403,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Tunj\u014fng-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747105 (Sakju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13607201: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13607201"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035517,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tunj\u014fng-gol",
     "wof:parent_id":1108747105,
     "wof:placetype":"locality",

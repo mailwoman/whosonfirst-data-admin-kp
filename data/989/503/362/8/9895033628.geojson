@@ -9,6 +9,18 @@
     "geom:bbox":"125.6316,39.33709,125.6316,39.33709",
     "geom:latitude":39.33709,
     "geom:longitude":125.6316,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Pangsong",
+    "gn:country_code":"KP",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12545420,
+    "gn:latitude":39.33709,
+    "gn:longitude":125.6316,
+    "gn:modification_date":"2023-07-13",
+    "gn:name":"Pangs\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747925 (Phyongwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12545420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12545420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033628,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pangs\u014fng",
     "wof:parent_id":1108747925,
     "wof:placetype":"locality",

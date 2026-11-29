@@ -9,6 +9,18 @@
     "geom:bbox":"129.80382,42.7441,129.80382,42.7441",
     "geom:latitude":42.7441,
     "geom:longitude":129.80382,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Obong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12083902,
+    "gn:latitude":42.7441,
+    "gn:longitude":129.80382,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Obong-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12083902: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12083902"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032651,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Obong-dong",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

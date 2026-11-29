@@ -9,6 +9,18 @@
     "geom:bbox":"126.24359,38.98882,126.24359,38.98882",
     "geom:latitude":38.98882,
     "geom:longitude":126.24359,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Maemigol",
+    "gn:country_code":"KP",
+    "gn:dem":70,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792065,
+    "gn:latitude":38.98882,
+    "gn:longitude":126.24359,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Maemigol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747811 (Kangdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792065: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792065"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032604,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maemigol",
     "wof:parent_id":1108747811,
     "wof:placetype":"locality",

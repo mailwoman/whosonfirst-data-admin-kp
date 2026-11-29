@@ -9,6 +9,19 @@
     "geom:bbox":"129.57889,41.73192,129.57889,41.73192",
     "geom:latitude":41.73192,
     "geom:longitude":129.57889,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2042989",
+    "gn:asciiname":"Ayang",
+    "gn:country_code":"KP",
+    "gn:dem":223,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447214,
+    "gn:latitude":41.73192,
+    "gn:longitude":129.57889,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Ayang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747001 (Kyongsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447214: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447214"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034406,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ayang",
     "wof:parent_id":1108747001,
     "wof:placetype":"locality",

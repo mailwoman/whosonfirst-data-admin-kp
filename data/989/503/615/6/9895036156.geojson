@@ -9,6 +9,19 @@
     "geom:bbox":"126.77349,40.88956,126.77349,40.88956",
     "geom:latitude":40.88956,
     "geom:longitude":126.77349,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2040630",
+    "gn:asciiname":"Konggwi-dong",
+    "gn:country_code":"KP",
+    "gn:dem":766,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13658116,
+    "gn:latitude":40.88956,
+    "gn:longitude":126.77349,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Konggwi-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748019 (Songgan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13658116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13658116"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036156,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Konggwi-dong",
     "wof:parent_id":1108748019,
     "wof:placetype":"locality",

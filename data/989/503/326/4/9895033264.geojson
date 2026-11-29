@@ -9,6 +9,18 @@
     "geom:bbox":"127.08614,39.16523,127.08614,39.16523",
     "geom:latitude":39.16523,
     "geom:longitude":127.08614,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Ahobi",
+    "gn:country_code":"KP",
+    "gn:dem":535,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12214427,
+    "gn:latitude":39.16523,
+    "gn:longitude":127.08614,
+    "gn:modification_date":"2021-02-11",
+    "gn:name":"Ahobi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747065 (Popdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12214427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12214427"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033264,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ahobi",
     "wof:parent_id":1108747065,
     "wof:placetype":"locality",

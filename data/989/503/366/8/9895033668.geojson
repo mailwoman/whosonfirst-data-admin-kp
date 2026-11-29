@@ -9,6 +9,18 @@
     "geom:bbox":"126.49648,40.17454,126.49648,40.17454",
     "geom:latitude":40.17454,
     "geom:longitude":126.49648,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chakpak-kol",
+    "gn:country_code":"KP",
+    "gn:dem":376,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12566859,
+    "gn:latitude":40.17454,
+    "gn:longitude":126.49648,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Chakpak-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747201 (Tongsin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12566859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12566859"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033668,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chakpak-kol",
     "wof:parent_id":1108747201,
     "wof:placetype":"locality",

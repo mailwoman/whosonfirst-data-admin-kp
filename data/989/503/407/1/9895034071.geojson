@@ -9,6 +9,19 @@
     "geom:bbox":"128.64676,40.58223,128.64676,40.58223",
     "geom:latitude":40.58223,
     "geom:longitude":128.64676,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2040063",
+    "gn:asciiname":"Songjongch'on",
+    "gn:country_code":"KP",
+    "gn:dem":554,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12908315,
+    "gn:latitude":40.58223,
+    "gn:longitude":128.64676,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Songj\u014fngch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748049 (Tanchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908315: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908315"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034071,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Songj\u014fngch'on",
     "wof:parent_id":1108748049,
     "wof:placetype":"locality",

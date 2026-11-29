@@ -9,6 +9,19 @@
     "geom:bbox":"126.59178,41.46262,126.59178,41.46262",
     "geom:latitude":41.46262,
     "geom:longitude":126.59178,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2045006",
+    "gn:asciiname":"Sangdok",
+    "gn:country_code":"KP",
+    "gn:dem":631,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13299472,
+    "gn:latitude":41.46262,
+    "gn:longitude":126.59178,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Sangd\u014fk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13299472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13299472"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034349,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangd\u014fk",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

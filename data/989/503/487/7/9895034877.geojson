@@ -9,6 +9,19 @@
     "geom:bbox":"126.93857,38.54851,126.93857,38.54851",
     "geom:latitude":38.54851,
     "geom:longitude":126.93857,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1876674",
+    "gn:asciiname":"Sa-dong",
+    "gn:country_code":"KP",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13550472,
+    "gn:latitude":38.54851,
+    "gn:longitude":126.93857,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Sa-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13550472: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13550472"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034877,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sa-dong",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

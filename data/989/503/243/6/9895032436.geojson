@@ -9,6 +9,18 @@
     "geom:bbox":"129.71582,41.07773,129.71582,41.07773",
     "geom:latitude":41.07773,
     "geom:longitude":129.71582,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Maho-dong",
+    "gn:country_code":"KP",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2042943,
+    "gn:latitude":41.07773,
+    "gn:longitude":129.71582,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Maho-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747015 (Myongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2042943: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2042943"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032436,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maho-dong",
     "wof:parent_id":1108747015,
     "wof:placetype":"locality",

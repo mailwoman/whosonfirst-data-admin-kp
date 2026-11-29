@@ -9,6 +9,18 @@
     "geom:bbox":"128.79215,41.8162,128.79215,41.8162",
     "geom:latitude":41.8162,
     "geom:longitude":128.79215,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sa Ho-burak",
+    "gn:country_code":"KP",
+    "gn:dem":1105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12094392,
+    "gn:latitude":41.8162,
+    "gn:longitude":128.79215,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Sa Ho-burak",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747907 (Paekam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12094392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12094392"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032879,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sa Ho-burak",
     "wof:parent_id":1108747907,
     "wof:placetype":"locality",

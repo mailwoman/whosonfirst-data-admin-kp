@@ -9,6 +9,18 @@
     "geom:bbox":"126.36917,40.11887,126.36917,40.11887",
     "geom:latitude":40.11887,
     "geom:longitude":126.36917,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Saemal",
+    "gn:country_code":"KP",
+    "gn:dem":277,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12566865,
+    "gn:latitude":40.11887,
+    "gn:longitude":126.36917,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"Saemal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747201 (Tongsin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12566865: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12566865"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033669,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saemal",
     "wof:parent_id":1108747201,
     "wof:placetype":"locality",

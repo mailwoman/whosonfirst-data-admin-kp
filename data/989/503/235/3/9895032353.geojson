@@ -9,6 +9,18 @@
     "geom:bbox":"126.8829,38.44051,126.8829,38.44051",
     "geom:latitude":38.44051,
     "geom:longitude":126.8829,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Togi-dong",
+    "gn:country_code":"KP",
+    "gn:dem":322,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1931218,
+    "gn:latitude":38.44051,
+    "gn:longitude":126.8829,
+    "gn:modification_date":"2025-12-15",
+    "gn:name":"Togi-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931218: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931218"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032353,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Togi-dong",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

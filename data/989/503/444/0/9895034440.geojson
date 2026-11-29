@@ -9,6 +9,19 @@
     "geom:bbox":"125.35813,40.14741,125.35813,40.14741",
     "geom:latitude":40.14741,
     "geom:longitude":125.35813,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2039860",
+    "gn:asciiname":"Inp'ung",
+    "gn:country_code":"KP",
+    "gn:dem":146,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13453180,
+    "gn:latitude":40.14741,
+    "gn:longitude":125.35813,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Inp'ung",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747195 (Tongchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13453180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13453180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034440,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Inp'ung",
     "wof:parent_id":1108747195,
     "wof:placetype":"locality",

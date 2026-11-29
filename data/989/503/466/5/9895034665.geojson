@@ -9,6 +9,19 @@
     "geom:bbox":"127.40762,38.96083,127.40762,38.96083",
     "geom:latitude":38.96083,
     "geom:longitude":127.40762,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875637",
+    "gn:asciiname":"Ttanme",
+    "gn:country_code":"KP",
+    "gn:dem":161,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13533158,
+    "gn:latitude":38.96083,
+    "gn:longitude":127.40762,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Ttanme",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533158: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533158"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034665,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ttanme",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

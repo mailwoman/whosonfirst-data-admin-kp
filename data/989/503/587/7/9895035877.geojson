@@ -9,6 +9,19 @@
     "geom:bbox":"125.46076,40.27539,125.46076,40.27539",
     "geom:latitude":40.27539,
     "geom:longitude":125.46076,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"2039860",
+    "gn:asciiname":"Ongjang-gol",
+    "gn:country_code":"KP",
+    "gn:dem":221,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13629451,
+    "gn:latitude":40.27539,
+    "gn:longitude":125.46076,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Ongjang-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747195 (Tongchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13629451: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13629451"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035877,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ongjang-gol",
     "wof:parent_id":1108747195,
     "wof:placetype":"locality",

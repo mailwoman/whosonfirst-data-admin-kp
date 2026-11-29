@@ -9,6 +9,18 @@
     "geom:bbox":"127.1343,38.43384,127.1343,38.43384",
     "geom:latitude":38.43384,
     "geom:longitude":127.1343,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Naram",
+    "gn:country_code":"KP",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12500172,
+    "gn:latitude":38.43384,
+    "gn:longitude":127.1343,
+    "gn:modification_date":"2022-11-13",
+    "gn:name":"Naram",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747947 (Pyonggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12500172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12500172"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033418,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Naram",
     "wof:parent_id":1108747947,
     "wof:placetype":"locality",

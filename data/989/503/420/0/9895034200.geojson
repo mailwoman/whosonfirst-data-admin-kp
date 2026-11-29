@@ -9,6 +9,19 @@
     "geom:bbox":"126.7485,39.34043,126.7485,39.34043",
     "geom:latitude":39.34043,
     "geom:longitude":126.7485,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"6258675",
+    "gn:asciiname":"Namsongmaul",
+    "gn:country_code":"KP",
+    "gn:dem":487,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121673,
+    "gn:latitude":39.34043,
+    "gn:longitude":126.7485,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Nams\u014fngma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748031 (Sudong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121673"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034200,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nams\u014fngma\u016dl",
     "wof:parent_id":1108748031,
     "wof:placetype":"locality",

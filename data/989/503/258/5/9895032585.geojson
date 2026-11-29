@@ -9,6 +9,18 @@
     "geom:bbox":"125.90631,39.18811,125.90631,39.18811",
     "geom:latitude":39.18811,
     "geom:longitude":125.90631,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Namundul",
+    "gn:country_code":"KP",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792012,
+    "gn:latitude":39.18811,
+    "gn:longitude":125.90631,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Nam\u016dnd\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792012: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792012"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032585,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nam\u016dnd\u016dl",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

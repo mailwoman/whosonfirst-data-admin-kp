@@ -9,6 +9,18 @@
     "geom:bbox":"126.1658,38.50238,126.1658,38.50238",
     "geom:latitude":38.50238,
     "geom:longitude":126.1658,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Chomjong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":214,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1902022,
+    "gn:latitude":38.50238,
+    "gn:longitude":126.1658,
+    "gn:modification_date":"2026-04-17",
+    "gn:name":"Ch\u014fmj\u014fng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1902022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1902022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032317,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014fmj\u014fng-dong",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

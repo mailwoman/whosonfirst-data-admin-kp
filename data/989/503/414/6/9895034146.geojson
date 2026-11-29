@@ -9,6 +9,19 @@
     "geom:bbox":"127.24487,40.18887,127.24487,40.18887",
     "geom:latitude":40.18887,
     "geom:longitude":127.24487,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"Saebang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":588,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100705,
+    "gn:latitude":40.18887,
+    "gn:longitude":127.24487,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Saebang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100705: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100705"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034146,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saebang-dong",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

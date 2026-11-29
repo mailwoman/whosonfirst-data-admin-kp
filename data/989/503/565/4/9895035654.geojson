@@ -9,6 +9,19 @@
     "geom:bbox":"125.8712,38.68851,125.8712,38.68851",
     "geom:latitude":38.68851,
     "geom:longitude":125.8712,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865966",
+    "gn:asciiname":"Kwanjong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628478,
+    "gn:latitude":38.68851,
+    "gn:longitude":125.8712,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Kwanj\u014fng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748117 (Yonthan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628478: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628478"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035654,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwanj\u014fng-dong",
     "wof:parent_id":1108748117,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.30417,39.17361,125.30417,39.17361",
     "geom:latitude":39.17361,
     "geom:longitude":125.30417,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Komnyang",
+    "gn:country_code":"KP",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1875743,
+    "gn:latitude":39.17361,
+    "gn:longitude":125.30417,
+    "gn:modification_date":"2021-09-08",
+    "gn:name":"K\u014fmnyang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747801 (Jungsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1875743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1875743"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032257,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u014fmnyang",
     "wof:parent_id":1108747801,
     "wof:placetype":"locality",

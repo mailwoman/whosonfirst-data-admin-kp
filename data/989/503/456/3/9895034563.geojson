@@ -9,6 +9,19 @@
     "geom:bbox":"127.62744,38.68415,127.62744,38.68415",
     "geom:latitude":38.68415,
     "geom:longitude":127.62744,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1877150",
+    "gn:asciiname":"Ch'wibyongdae",
+    "gn:country_code":"KP",
+    "gn:dem":370,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13519836,
+    "gn:latitude":38.68415,
+    "gn:longitude":127.62744,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ch'wiby\u014fngdae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746887 (Hoeyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13519836: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13519836"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034563,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'wiby\u014fngdae",
     "wof:parent_id":1108746887,
     "wof:placetype":"locality",

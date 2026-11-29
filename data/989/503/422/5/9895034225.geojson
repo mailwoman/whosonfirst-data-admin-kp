@@ -9,6 +9,18 @@
     "geom:bbox":"127.41385,39.41016,127.41385,39.41016",
     "geom:latitude":39.41016,
     "geom:longitude":127.41385,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Nulgol",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13133916,
+    "gn:latitude":39.41016,
+    "gn:longitude":127.41385,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"N\u016dlgol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746869 (Chonnae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13133916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13133916"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895034225,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"N\u016dlgol",
     "wof:parent_id":1108746869,
     "wof:placetype":"locality",

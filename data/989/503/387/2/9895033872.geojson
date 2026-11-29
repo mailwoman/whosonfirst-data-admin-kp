@@ -9,6 +9,18 @@
     "geom:bbox":"125.52434,40.24348,125.52434,40.24348",
     "geom:latitude":40.24348,
     "geom:longitude":125.52434,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Yonggol",
+    "gn:country_code":"KP",
+    "gn:dem":182,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12809094,
+    "gn:latitude":40.24348,
+    "gn:longitude":125.52434,
+    "gn:modification_date":"2024-05-16",
+    "gn:name":"Yonggol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747195 (Tongchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12809094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12809094"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033872,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yonggol",
     "wof:parent_id":1108747195,
     "wof:placetype":"locality",

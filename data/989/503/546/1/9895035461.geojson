@@ -9,6 +9,19 @@
     "geom:bbox":"126.4343,38.86805,126.4343,38.86805",
     "geom:latitude":38.86805,
     "geom:longitude":126.4343,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1865975",
+    "gn:asciiname":"Taemyong-gol",
+    "gn:country_code":"KP",
+    "gn:dem":294,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13603542,
+    "gn:latitude":38.86805,
+    "gn:longitude":126.4343,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Taemy\u014fng-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748111 (Yonsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13603542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13603542"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035461,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taemy\u014fng-gol",
     "wof:parent_id":1108748111,
     "wof:placetype":"locality",

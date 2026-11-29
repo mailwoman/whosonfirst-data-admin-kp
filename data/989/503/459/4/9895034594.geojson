@@ -9,6 +9,19 @@
     "geom:bbox":"127.71493,38.44591,127.71493,38.44591",
     "geom:latitude":38.44591,
     "geom:longitude":127.71493,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875980",
+    "gn:asciiname":"Soyujong",
+    "gn:country_code":"KP",
+    "gn:dem":552,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13522948,
+    "gn:latitude":38.44591,
+    "gn:longitude":127.71493,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Soyuj\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746967 (Kimhwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13522948: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13522948"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034594,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Soyuj\u014fng",
     "wof:parent_id":1108746967,
     "wof:placetype":"locality",

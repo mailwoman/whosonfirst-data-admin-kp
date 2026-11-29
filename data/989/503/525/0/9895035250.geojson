@@ -9,6 +9,19 @@
     "geom:bbox":"126.56421,38.12592,126.56421,38.12592",
     "geom:latitude":38.12592,
     "geom:longitude":126.56421,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1876370",
+    "gn:asciiname":"Wondang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578131,
+    "gn:latitude":38.12592,
+    "gn:longitude":126.56421,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"W\u014fndang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747807 (Kaesong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578131: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578131"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035250,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"W\u014fndang-dong",
     "wof:parent_id":1108747807,
     "wof:placetype":"locality",

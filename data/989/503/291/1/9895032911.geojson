@@ -9,6 +9,18 @@
     "geom:bbox":"129.50005,41.05484,129.50005,41.05484",
     "geom:latitude":41.05484,
     "geom:longitude":129.50005,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Songmun-dong",
+    "gn:country_code":"KP",
+    "gn:dem":374,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102664,
+    "gn:latitude":41.05484,
+    "gn:longitude":129.50005,
+    "gn:modification_date":"2025-08-14",
+    "gn:name":"S\u014fngmun-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102664"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032911,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fngmun-dong",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

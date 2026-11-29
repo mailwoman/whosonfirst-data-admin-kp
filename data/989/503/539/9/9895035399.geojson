@@ -9,6 +9,19 @@
     "geom:bbox":"126.63744,37.79977,126.63744,37.79977",
     "geom:latitude":37.79977,
     "geom:longitude":126.63744,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1876370",
+    "gn:asciiname":"Pungnyon-mal",
+    "gn:country_code":"KP",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13599575,
+    "gn:latitude":37.79977,
+    "gn:longitude":126.63744,
+    "gn:modification_date":"2026-03-16",
+    "gn:name":"Pungny\u014fn-mal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747043 (Panmun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13599575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13599575"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035399,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pungny\u014fn-mal",
     "wof:parent_id":1108747043,
     "wof:placetype":"locality",

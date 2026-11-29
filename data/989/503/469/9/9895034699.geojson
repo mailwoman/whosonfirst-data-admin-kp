@@ -9,6 +9,19 @@
     "geom:bbox":"126.50644,40.25146,126.50644,40.25146",
     "geom:latitude":40.25146,
     "geom:longitude":126.50644,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2039727",
+    "gn:asciiname":"Soedoru",
+    "gn:country_code":"KP",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13533501,
+    "gn:latitude":40.25146,
+    "gn:longitude":126.50644,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Soedoru",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747201 (Tongsin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533501: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533501"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034699,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Soedoru",
     "wof:parent_id":1108747201,
     "wof:placetype":"locality",

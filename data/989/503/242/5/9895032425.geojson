@@ -9,6 +9,18 @@
     "geom:bbox":"129.7398,41.68996,129.7398,41.68996",
     "geom:latitude":41.68996,
     "geom:longitude":129.7398,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Song-am",
+    "gn:country_code":"KP",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2040670,
+    "gn:latitude":41.68996,
+    "gn:longitude":129.7398,
+    "gn:modification_date":"2020-01-09",
+    "gn:name":"Song-am",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747001 (Kyongsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2040670: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2040670"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032425,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Song-am",
     "wof:parent_id":1108747001,
     "wof:placetype":"locality",

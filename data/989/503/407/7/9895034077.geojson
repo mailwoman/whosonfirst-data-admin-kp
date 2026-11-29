@@ -9,6 +9,19 @@
     "geom:bbox":"128.51816,40.71821,128.51816,40.71821",
     "geom:latitude":40.71821,
     "geom:longitude":128.51816,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2044126",
+    "gn:asciiname":"Ch'angp'i",
+    "gn:country_code":"KP",
+    "gn:dem":476,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12908321,
+    "gn:latitude":40.71821,
+    "gn:longitude":128.51816,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Ch'angp'i",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746881 (Hochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12908321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12908321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034077,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'angp'i",
     "wof:parent_id":1108746881,
     "wof:placetype":"locality",

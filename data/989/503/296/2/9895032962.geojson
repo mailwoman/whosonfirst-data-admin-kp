@@ -9,6 +9,18 @@
     "geom:bbox":"129.46767,40.96321,129.46767,40.96321",
     "geom:latitude":40.96321,
     "geom:longitude":129.46767,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Hwabanggae",
+    "gn:country_code":"KP",
+    "gn:dem":396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12103081,
+    "gn:latitude":40.96321,
+    "gn:longitude":129.46767,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Hwabanggae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747015 (Myongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12103081: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12103081"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032962,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hwabanggae",
     "wof:parent_id":1108747015,
     "wof:placetype":"locality",

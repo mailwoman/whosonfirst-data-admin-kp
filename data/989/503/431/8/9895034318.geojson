@@ -9,6 +9,19 @@
     "geom:bbox":"125.81792,40.8484,125.81792,40.8484",
     "geom:latitude":40.8484,
     "geom:longitude":125.81792,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2044602",
+    "gn:asciiname":"Saemp'yong",
+    "gn:country_code":"KP",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13291170,
+    "gn:latitude":40.8484,
+    "gn:longitude":125.81792,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Saemp'y\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747741 (Chosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13291170: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13291170"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034318,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saemp'y\u014fng",
     "wof:parent_id":1108747741,
     "wof:placetype":"locality",

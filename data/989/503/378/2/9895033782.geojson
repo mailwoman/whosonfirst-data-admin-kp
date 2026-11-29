@@ -9,6 +9,18 @@
     "geom:bbox":"125.16561,40.48572,125.16561,40.48572",
     "geom:latitude":40.48572,
     "geom:longitude":125.16561,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Oeduk",
+    "gn:country_code":"KP",
+    "gn:dem":248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12786248,
+    "gn:latitude":40.48572,
+    "gn:longitude":125.16561,
+    "gn:modification_date":"2025-03-12",
+    "gn:name":"Oed\u016dk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747721 (Changsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12786248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12786248"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033782,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Oed\u016dk",
     "wof:parent_id":1108747721,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.68722,38.80778,125.68722,38.80778",
     "geom:latitude":38.80778,
     "geom:longitude":125.68722,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Sin-dong",
+    "gn:country_code":"KP",
+    "gn:dem":28,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1870612,
+    "gn:latitude":38.80778,
+    "gn:longitude":125.68722,
+    "gn:modification_date":"2021-08-06",
+    "gn:name":"Sin-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747765 (Hwangju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1870612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1870612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032235,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sin-dong",
     "wof:parent_id":1108747765,
     "wof:placetype":"locality",

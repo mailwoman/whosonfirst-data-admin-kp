@@ -9,6 +9,18 @@
     "geom:bbox":"126.69388,40.11228,126.69388,40.11228",
     "geom:latitude":40.11228,
     "geom:longitude":126.69388,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Tang-gol",
+    "gn:country_code":"KP",
+    "gn:dem":771,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6281338,
+    "gn:latitude":40.11228,
+    "gn:longitude":126.69388,
+    "gn:modification_date":"2025-10-14",
+    "gn:name":"Tang-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747025 (Nyongwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6281338: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6281338"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032515,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tang-gol",
     "wof:parent_id":1108747025,
     "wof:placetype":"locality",

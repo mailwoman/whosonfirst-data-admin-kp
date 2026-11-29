@@ -9,6 +9,18 @@
     "geom:bbox":"126.57426,38.25138,126.57426,38.25138",
     "geom:latitude":38.25138,
     "geom:longitude":126.57426,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Unbong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":147,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489944,
+    "gn:latitude":38.25138,
+    "gn:longitude":126.57426,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"\u016cnbong-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489944: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489944"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033369,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u016cnbong-dong",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

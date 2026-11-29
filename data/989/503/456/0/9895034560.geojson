@@ -9,6 +9,19 @@
     "geom:bbox":"127.7209,38.63602,127.7209,38.63602",
     "geom:latitude":38.63602,
     "geom:longitude":127.7209,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1879312",
+    "gn:asciiname":"Kwan-mal",
+    "gn:country_code":"KP",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13519824,
+    "gn:latitude":38.63602,
+    "gn:longitude":127.7209,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Kwan-mal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746849 (Changdo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13519824: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13519824"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034560,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwan-mal",
     "wof:parent_id":1108746849,
     "wof:placetype":"locality",

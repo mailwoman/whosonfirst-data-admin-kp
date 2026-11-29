@@ -9,6 +9,18 @@
     "geom:bbox":"125.92275,39.07681,125.92275,39.07681",
     "geom:latitude":39.07681,
     "geom:longitude":125.92275,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Kwangsan-dong",
+    "gn:country_code":"KP",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792014,
+    "gn:latitude":39.07681,
+    "gn:longitude":125.92275,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Kwangsan-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792014: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792014"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032587,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kwangsan-dong",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.21655,38.48109,126.21655,38.48109",
     "geom:latitude":38.48109,
     "geom:longitude":126.21655,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Saet'o",
+    "gn:country_code":"KP",
+    "gn:dem":153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13655236,
+    "gn:latitude":38.48109,
+    "gn:longitude":126.21655,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Saet'\u014f",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655236: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655236"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035991,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saet'\u014f",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

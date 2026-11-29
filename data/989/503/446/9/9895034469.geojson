@@ -9,6 +9,19 @@
     "geom:bbox":"126.06283,40.88867,126.06283,40.88867",
     "geom:latitude":40.88867,
     "geom:longitude":126.06283,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2039456",
+    "gn:asciiname":"Kuum-ni",
+    "gn:country_code":"KP",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458087,
+    "gn:latitude":40.88867,
+    "gn:longitude":126.06283,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Ku\u016dm-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747227 (Wiwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458087: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458087"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034469,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ku\u016dm-ni",
     "wof:parent_id":1108747227,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"128.57797,41.64876,128.57797,41.64876",
     "geom:latitude":41.64876,
     "geom:longitude":128.57797,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Ch'oega-ryong",
+    "gn:country_code":"KP",
+    "gn:dem":1195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12108783,
+    "gn:latitude":41.64876,
+    "gn:longitude":128.57797,
+    "gn:modification_date":"2025-11-17",
+    "gn:name":"Ch'oega-ry\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747927 (Pochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108783"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033000,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'oega-ry\u014fng",
     "wof:parent_id":1108747927,
     "wof:placetype":"locality",

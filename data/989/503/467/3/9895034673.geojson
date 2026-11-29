@@ -9,6 +9,19 @@
     "geom:bbox":"127.33272,38.84787,127.33272,38.84787",
     "geom:latitude":38.84787,
     "geom:longitude":127.33272,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875637",
+    "gn:asciiname":"Pon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":513,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13533359,
+    "gn:latitude":38.84787,
+    "gn:longitude":127.33272,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Pon-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746973 (Kosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533359: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533359"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034673,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pon-dong",
     "wof:parent_id":1108746973,
     "wof:placetype":"locality",

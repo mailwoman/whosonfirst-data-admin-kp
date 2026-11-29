@@ -9,6 +9,18 @@
     "geom:bbox":"129.55389,41.7638,129.55389,41.7638",
     "geom:latitude":41.7638,
     "geom:longitude":129.55389,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Iljon-dong",
+    "gn:country_code":"KP",
+    "gn:dem":191,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119066,
+    "gn:latitude":41.7638,
+    "gn:longitude":129.55389,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Ilj\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747001 (Kyongsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119066: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119066"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033038,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ilj\u014fn-dong",
     "wof:parent_id":1108747001,
     "wof:placetype":"locality",

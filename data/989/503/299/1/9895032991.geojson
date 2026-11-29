@@ -9,6 +9,18 @@
     "geom:bbox":"128.46438,41.55291,128.46438,41.55291",
     "geom:latitude":41.55291,
     "geom:longitude":128.46438,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Yosu-dong",
+    "gn:country_code":"KP",
+    "gn:dem":932,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12108633,
+    "gn:latitude":41.55291,
+    "gn:longitude":128.46438,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Y\u014fsu-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747927 (Pochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108633"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032991,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fsu-dong",
     "wof:parent_id":1108747927,
     "wof:placetype":"locality",

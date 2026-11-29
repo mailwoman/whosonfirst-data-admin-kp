@@ -9,6 +9,18 @@
     "geom:bbox":"126.30342,39.5288,126.30342,39.5288",
     "geom:latitude":39.5288,
     "geom:longitude":126.30342,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Chonggwang-ni",
+    "gn:country_code":"KP",
+    "gn:dem":139,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1878434,
+    "gn:latitude":39.5288,
+    "gn:longitude":126.30342,
+    "gn:modification_date":"2023-07-11",
+    "gn:name":"Ch\u014fnggwang-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747069 (Pukchang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1878434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1878434"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032268,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014fnggwang-ni",
     "wof:parent_id":1108747069,
     "wof:placetype":"locality",

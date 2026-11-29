@@ -9,6 +9,18 @@
     "geom:bbox":"127.38205,39.69445,127.38205,39.69445",
     "geom:latitude":39.69445,
     "geom:longitude":127.38205,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Inhung",
+    "gn:country_code":"KP",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606750,
+    "gn:latitude":39.69445,
+    "gn:longitude":127.38205,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Inh\u016dng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747795 (Jongphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606750: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606750"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033707,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Inh\u016dng",
     "wof:parent_id":1108747795,
     "wof:placetype":"locality",

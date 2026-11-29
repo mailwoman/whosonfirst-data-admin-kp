@@ -9,6 +9,18 @@
     "geom:bbox":"125.863,40.02585,125.863,40.02585",
     "geom:latitude":40.02585,
     "geom:longitude":125.863,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Maesanggol",
+    "gn:country_code":"KP",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607142,
+    "gn:latitude":40.02585,
+    "gn:longitude":125.863,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Maesanggol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748089 (Unsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607142"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033732,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maesanggol",
     "wof:parent_id":1108748089,
     "wof:placetype":"locality",

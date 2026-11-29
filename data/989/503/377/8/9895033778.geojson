@@ -9,6 +9,18 @@
     "geom:bbox":"125.07179,40.30967,125.07179,40.30967",
     "geom:latitude":40.30967,
     "geom:longitude":125.07179,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Onjong",
+    "gn:country_code":"KP",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12786242,
+    "gn:latitude":40.30967,
+    "gn:longitude":125.07179,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Onj\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747105 (Sakju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12786242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12786242"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033778,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Onj\u014fng",
     "wof:parent_id":1108747105,
     "wof:placetype":"locality",

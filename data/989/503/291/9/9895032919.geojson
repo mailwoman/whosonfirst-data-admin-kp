@@ -9,6 +9,18 @@
     "geom:bbox":"129.33649,41.1217,129.33649,41.1217",
     "geom:latitude":41.1217,
     "geom:longitude":129.33649,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Maebong",
+    "gn:country_code":"KP",
+    "gn:dem":359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102693,
+    "gn:latitude":41.1217,
+    "gn:longitude":129.33649,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Maebong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102693"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032919,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maebong",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

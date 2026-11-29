@@ -9,6 +9,18 @@
     "geom:bbox":"126.70027,38.35893,126.70027,38.35893",
     "geom:latitude":38.35893,
     "geom:longitude":126.70027,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Chajak-tong",
+    "gn:country_code":"KP",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489947,
+    "gn:latitude":38.35893,
+    "gn:longitude":126.70027,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Chajak-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747189 (Thosan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489947: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489947"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033370,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chajak-tong",
     "wof:parent_id":1108747189,
     "wof:placetype":"locality",

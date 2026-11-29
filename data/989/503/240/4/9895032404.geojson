@@ -9,6 +9,18 @@
     "geom:bbox":"127.55208,38.45022,127.55208,38.45022",
     "geom:latitude":38.45022,
     "geom:longitude":127.55208,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Magaji",
+    "gn:country_code":"KP",
+    "gn:dem":390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1948321,
+    "gn:latitude":38.45022,
+    "gn:longitude":127.55208,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Magaji",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746967 (Kimhwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1948321: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1948321"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032404,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Magaji",
     "wof:parent_id":1108746967,
     "wof:placetype":"locality",

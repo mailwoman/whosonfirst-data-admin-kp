@@ -9,6 +9,19 @@
     "geom:bbox":"126.57101,37.96932,126.57101,37.96932",
     "geom:latitude":37.96932,
     "geom:longitude":126.57101,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1876370",
+    "gn:asciiname":"Poson-dong",
+    "gn:country_code":"KP",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13587820,
+    "gn:latitude":37.96932,
+    "gn:longitude":126.57101,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Pos\u014fn-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747043 (Panmun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13587820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13587820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035353,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pos\u014fn-dong",
     "wof:parent_id":1108747043,
     "wof:placetype":"locality",

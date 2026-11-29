@@ -9,6 +9,19 @@
     "geom:bbox":"125.46144,39.76712,125.46144,39.76712",
     "geom:latitude":39.76712,
     "geom:longitude":125.46144,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1867275",
+    "gn:asciiname":"Kal-gol",
+    "gn:country_code":"KP",
+    "gn:dem":71,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589004,
+    "gn:latitude":39.76712,
+    "gn:longitude":125.46144,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Kal-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747213 (Unjon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589004"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035387,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kal-gol",
     "wof:parent_id":1108747213,
     "wof:placetype":"locality",

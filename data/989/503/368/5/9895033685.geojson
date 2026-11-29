@@ -9,6 +9,18 @@
     "geom:bbox":"127.18498,39.05068,127.18498,39.05068",
     "geom:latitude":39.05068,
     "geom:longitude":127.18498,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Piam",
+    "gn:country_code":"KP",
+    "gn:dem":544,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12606630,
+    "gn:latitude":39.05068,
+    "gn:longitude":127.18498,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Piam",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747065 (Popdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12606630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12606630"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033685,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Piam",
     "wof:parent_id":1108747065,
     "wof:placetype":"locality",

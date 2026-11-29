@@ -9,6 +9,19 @@
     "geom:bbox":"128.24981,38.61963,128.24981,38.61963",
     "geom:latitude":38.61963,
     "geom:longitude":128.24981,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875619",
+    "gn:asciiname":"Kan'gol",
+    "gn:country_code":"KP",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13515765,
+    "gn:latitude":38.61963,
+    "gn:longitude":128.24981,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Kan'gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746975 (Kosong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13515765: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13515765"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034487,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kan'gol",
     "wof:parent_id":1108746975,
     "wof:placetype":"locality",

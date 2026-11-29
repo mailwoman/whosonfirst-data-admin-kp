@@ -9,6 +9,19 @@
     "geom:bbox":"124.53546,39.84164,124.53546,39.84164",
     "geom:latitude":39.84164,
     "geom:longitude":124.53546,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1878581",
+    "gn:asciiname":"Pongsan",
+    "gn:country_code":"KP",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13623971,
+    "gn:latitude":39.84164,
+    "gn:longitude":124.53546,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Pongsan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747725 (Cholwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623971"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035645,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pongsan",
     "wof:parent_id":1108747725,
     "wof:placetype":"locality",

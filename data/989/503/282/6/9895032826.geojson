@@ -9,6 +9,18 @@
     "geom:bbox":"129.87435,42.8716,129.87435,42.8716",
     "geom:latitude":42.8716,
     "geom:longitude":129.87435,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Ho-dong",
+    "gn:country_code":"KP",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12090448,
+    "gn:latitude":42.8716,
+    "gn:longitude":129.87435,
+    "gn:modification_date":"2019-10-12",
+    "gn:name":"Ho-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747901 (Onsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12090448: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12090448"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032826,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ho-dong",
     "wof:parent_id":1108747901,
     "wof:placetype":"locality",

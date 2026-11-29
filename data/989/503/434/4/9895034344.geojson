@@ -9,6 +9,19 @@
     "geom:bbox":"126.16826,40.87005,126.16826,40.87005",
     "geom:latitude":40.87005,
     "geom:longitude":126.16826,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2039456",
+    "gn:asciiname":"Masang-dong",
+    "gn:country_code":"KP",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13294891,
+    "gn:latitude":40.87005,
+    "gn:longitude":126.16826,
+    "gn:modification_date":"2025-04-17",
+    "gn:name":"Masang-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747227 (Wiwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13294891: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13294891"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034344,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Masang-dong",
     "wof:parent_id":1108747227,
     "wof:placetype":"locality",

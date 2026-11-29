@@ -9,6 +9,18 @@
     "geom:bbox":"126.63105,41.52629,126.63105,41.52629",
     "geom:latitude":41.52629,
     "geom:longitude":126.63105,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ch'op'yongjang",
+    "gn:country_code":"KP",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12121269,
+    "gn:latitude":41.52629,
+    "gn:longitude":126.63105,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"Ch'op'y\u014fngjang",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12121269: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12121269"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033155,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch'op'y\u014fngjang",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

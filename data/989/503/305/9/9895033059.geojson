@@ -9,6 +9,18 @@
     "geom:bbox":"128.44791,41.3692,128.44791,41.3692",
     "geom:latitude":41.3692,
     "geom:longitude":128.44791,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Kuho",
+    "gn:country_code":"KP",
+    "gn:dem":1336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119559,
+    "gn:latitude":41.3692,
+    "gn:longitude":128.44791,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Kuho",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747209 (Unhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119559"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033059,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kuho",
     "wof:parent_id":1108747209,
     "wof:placetype":"locality",

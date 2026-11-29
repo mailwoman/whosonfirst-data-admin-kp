@@ -9,6 +9,18 @@
     "geom:bbox":"129.29932,40.79828,129.29932,40.79828",
     "geom:latitude":40.79828,
     "geom:longitude":129.29932,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Yongduk-kol",
+    "gn:country_code":"KP",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102869,
+    "gn:latitude":40.79828,
+    "gn:longitude":129.29932,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Yongd\u016dk-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747763 (Hwadae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102869"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032953,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yongd\u016dk-kol",
     "wof:parent_id":1108747763,
     "wof:placetype":"locality",

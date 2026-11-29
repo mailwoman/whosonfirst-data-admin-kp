@@ -9,6 +9,18 @@
     "geom:bbox":"128.3844,41.31845,128.3844,41.31845",
     "geom:latitude":41.31845,
     "geom:longitude":128.3844,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Pangyo-ri",
+    "gn:country_code":"KP",
+    "gn:dem":1042,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119632,
+    "gn:latitude":41.31845,
+    "gn:longitude":128.3844,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Pangyo-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747209 (Unhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119632: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119632"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033070,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Pangyo-ri",
     "wof:parent_id":1108747209,
     "wof:placetype":"locality",

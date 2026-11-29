@@ -9,6 +9,18 @@
     "geom:bbox":"125.69417,38.7725,125.69417,38.7725",
     "geom:latitude":38.7725,
     "geom:longitude":125.69417,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Nae-dong",
+    "gn:country_code":"KP",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1874019,
+    "gn:latitude":38.7725,
+    "gn:longitude":125.69417,
+    "gn:modification_date":"2021-08-06",
+    "gn:name":"Nae-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747765 (Hwangju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1874019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1874019"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032250,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nae-dong",
     "wof:parent_id":1108747765,
     "wof:placetype":"locality",

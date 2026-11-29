@@ -9,6 +9,18 @@
     "geom:bbox":"128.40401,41.53504,128.40401,41.53504",
     "geom:latitude":41.53504,
     "geom:longitude":128.40401,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Chami",
+    "gn:country_code":"KP",
+    "gn:dem":977,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12108657,
+    "gn:latitude":41.53504,
+    "gn:longitude":128.40401,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Chami",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747927 (Pochon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12108657: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12108657"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032994,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chami",
     "wof:parent_id":1108747927,
     "wof:placetype":"locality",

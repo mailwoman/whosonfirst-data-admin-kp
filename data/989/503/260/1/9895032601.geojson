@@ -9,6 +9,18 @@
     "geom:bbox":"125.68578,38.92657,125.68578,38.92657",
     "geom:latitude":38.92657,
     "geom:longitude":125.68578,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Kobawi",
+    "gn:country_code":"KP",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792042,
+    "gn:latitude":38.92657,
+    "gn:longitude":125.68578,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Kobawi",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747815 (Kangnam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792042: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792042"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032601,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kobawi",
     "wof:parent_id":1108747815,
     "wof:placetype":"locality",

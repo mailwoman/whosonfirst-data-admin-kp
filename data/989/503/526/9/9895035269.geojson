@@ -9,6 +9,19 @@
     "geom:bbox":"126.55669,38.1199,126.55669,38.1199",
     "geom:latitude":38.1199,
     "geom:longitude":126.55669,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"1876370",
+    "gn:asciiname":"Sin-ch'on",
+    "gn:country_code":"KP",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578188,
+    "gn:latitude":38.1199,
+    "gn:longitude":126.55669,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Sin-ch'on",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747807 (Kaesong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578188"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035269,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sin-ch'on",
     "wof:parent_id":1108747807,
     "wof:placetype":"locality",

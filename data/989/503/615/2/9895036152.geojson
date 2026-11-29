@@ -9,6 +9,19 @@
     "geom:bbox":"125.55496,39.82579,125.55496,39.82579",
     "geom:latitude":39.82579,
     "geom:longitude":125.55496,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1868849",
+    "gn:asciiname":"Map'yeong",
+    "gn:country_code":"KP",
+    "gn:dem":74,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656870,
+    "gn:latitude":39.82579,
+    "gn:longitude":125.55496,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Map'ye\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747183 (Thaechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656870"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036152,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Map'ye\u014fng",
     "wof:parent_id":1108747183,
     "wof:placetype":"locality",

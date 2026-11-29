@@ -9,6 +9,19 @@
     "geom:bbox":"128.17222,38.74825,128.17222,38.74825",
     "geom:latitude":38.74825,
     "geom:longitude":128.17222,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1875619",
+    "gn:asciiname":"Puksong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":59,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13515834,
+    "gn:latitude":38.74825,
+    "gn:longitude":128.17222,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Puks\u014fng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746975 (Kosong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13515834: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13515834"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034493,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Puks\u014fng-dong",
     "wof:parent_id":1108746975,
     "wof:placetype":"locality",

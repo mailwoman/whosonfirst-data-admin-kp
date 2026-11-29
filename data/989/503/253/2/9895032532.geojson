@@ -9,6 +9,18 @@
     "geom:bbox":"129.36167,41.54417,129.36167,41.54417",
     "geom:latitude":41.54417,
     "geom:longitude":129.36167,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Chunggorogu",
+    "gn:country_code":"KP",
+    "gn:dem":367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6305053,
+    "gn:latitude":41.54417,
+    "gn:longitude":129.36167,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Chunggor\u014fgu",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747001 (Kyongsong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6305053: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6305053"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032532,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chunggor\u014fgu",
     "wof:parent_id":1108747001,
     "wof:placetype":"locality",

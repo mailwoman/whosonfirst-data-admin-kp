@@ -9,6 +9,19 @@
     "geom:bbox":"126.97206,38.54942,126.97206,38.54942",
     "geom:latitude":38.54942,
     "geom:longitude":126.97206,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1876674",
+    "gn:asciiname":"Tojang-gol",
+    "gn:country_code":"KP",
+    "gn:dem":296,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13550441,
+    "gn:latitude":38.54942,
+    "gn:longitude":126.97206,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Tojang-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13550441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13550441"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034873,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tojang-gol",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

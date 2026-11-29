@@ -9,6 +9,18 @@
     "geom:bbox":"127.08105,40.48368,127.08105,40.48368",
     "geom:latitude":40.48368,
     "geom:longitude":127.08105,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Puksu-ri",
+    "gn:country_code":"KP",
+    "gn:dem":1156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12788411,
+    "gn:latitude":40.48368,
+    "gn:longitude":127.08105,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Puksu-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746913 (Jangjin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12788411: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12788411"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033824,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Puksu-ri",
     "wof:parent_id":1108746913,
     "wof:placetype":"locality",

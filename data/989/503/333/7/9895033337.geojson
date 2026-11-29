@@ -9,6 +9,18 @@
     "geom:bbox":"124.91159,38.38843,124.91159,38.38843",
     "geom:latitude":38.38843,
     "geom:longitude":124.91159,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Nae-maul",
+    "gn:country_code":"KP",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12451258,
+    "gn:latitude":38.38843,
+    "gn:longitude":124.91159,
+    "gn:modification_date":"2022-04-19",
+    "gn:name":"Nae-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746993 (Kwail), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12451258: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12451258"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033337,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Nae-ma\u016dl",
     "wof:parent_id":1108746993,
     "wof:placetype":"locality",

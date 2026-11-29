@@ -9,6 +9,19 @@
     "geom:bbox":"126.51276,40.33236,126.51276,40.33236",
     "geom:latitude":40.33236,
     "geom:longitude":126.51276,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"2039727",
+    "gn:asciiname":"Sanggol",
+    "gn:country_code":"KP",
+    "gn:dem":334,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13454583,
+    "gn:latitude":40.33236,
+    "gn:longitude":126.51276,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sanggol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747201 (Tongsin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13454583: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13454583"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034443,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sanggol",
     "wof:parent_id":1108747201,
     "wof:placetype":"locality",

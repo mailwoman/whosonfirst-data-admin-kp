@@ -9,6 +9,19 @@
     "geom:bbox":"125.25412,39.98966,125.25412,39.98966",
     "geom:latitude":39.98966,
     "geom:longitude":125.25412,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1875101",
+    "gn:asciiname":"Songan-dong",
+    "gn:country_code":"KP",
+    "gn:dem":91,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13557879,
+    "gn:latitude":39.98966,
+    "gn:longitude":125.25412,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"S\u014fngan-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747859 (Kusong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13557879: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13557879"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034918,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fngan-dong",
     "wof:parent_id":1108747859,
     "wof:placetype":"locality",

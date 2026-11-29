@@ -9,6 +9,19 @@
     "geom:bbox":"126.67153,39.29324,126.67153,39.29324",
     "geom:latitude":39.29324,
     "geom:longitude":126.67153,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1866790",
+    "gn:asciiname":"Un-dong",
+    "gn:country_code":"KP",
+    "gn:dem":499,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13121663,
+    "gn:latitude":39.29324,
+    "gn:longitude":126.67153,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Un-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748101 (Yangdok), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13121663: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13121663"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034195,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Un-dong",
     "wof:parent_id":1108748101,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"126.76744,38.54256,126.76744,38.54256",
     "geom:latitude":38.54256,
     "geom:longitude":126.76744,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1876674",
+    "gn:asciiname":"Kumsong-gol",
+    "gn:country_code":"KP",
+    "gn:dem":308,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13550376,
+    "gn:latitude":38.54256,
+    "gn:longitude":126.76744,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"K\u016dms\u014fng-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746905 (Ichon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13550376: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13550376"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034853,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u016dms\u014fng-gol",
     "wof:parent_id":1108746905,
     "wof:placetype":"locality",

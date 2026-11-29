@@ -9,6 +9,18 @@
     "geom:bbox":"126.58678,38.20717,126.58678,38.20717",
     "geom:latitude":38.20717,
     "geom:longitude":126.58678,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Sangdaedun",
+    "gn:country_code":"KP",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1890855,
+    "gn:latitude":38.20717,
+    "gn:longitude":126.58678,
+    "gn:modification_date":"2026-01-19",
+    "gn:name":"Sangdaedun",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1890855: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1890855"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032291,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangdaedun",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.73517,40.48714,125.73517,40.48714",
     "geom:latitude":40.48714,
     "geom:longitude":125.73517,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Soksangburak",
+    "gn:country_code":"KP",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12788875,
+    "gn:latitude":40.48714,
+    "gn:longitude":125.73517,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"S\u014fksangburak",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746971 (Kophung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12788875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12788875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033840,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fksangburak",
     "wof:parent_id":1108746971,
     "wof:placetype":"locality",

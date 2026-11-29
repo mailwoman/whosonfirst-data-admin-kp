@@ -9,6 +9,19 @@
     "geom:bbox":"126.04947,38.35706,126.04947,38.35706",
     "geom:latitude":38.35706,
     "geom:longitude":126.04947,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1876510",
+    "gn:asciiname":"Ro-dong",
+    "gn:country_code":"KP",
+    "gn:dem":118,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13655833,
+    "gn:latitude":38.35706,
+    "gn:longitude":126.04947,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Ro-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747093 (Rinsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655833"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036024,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ro-dong",
     "wof:parent_id":1108747093,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"129.81491,42.63718,129.81491,42.63718",
     "geom:latitude":42.63718,
     "geom:longitude":129.81491,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Tarimokkae",
+    "gn:country_code":"KP",
+    "gn:dem":418,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":2040004,
+    "gn:latitude":42.63718,
+    "gn:longitude":129.81491,
+    "gn:modification_date":"2025-06-12",
+    "gn:name":"Tarimokkae",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2040004: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2040004"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032424,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tarimokkae",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

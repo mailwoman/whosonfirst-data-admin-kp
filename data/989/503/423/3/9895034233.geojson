@@ -9,6 +9,18 @@
     "geom:bbox":"127.37858,39.40014,127.37858,39.40014",
     "geom:latitude":39.40014,
     "geom:longitude":127.37858,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Kap'o-ri",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13133942,
+    "gn:latitude":39.40014,
+    "gn:longitude":127.37858,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kap'o-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746869 (Chonnae), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13133942: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13133942"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895034233,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kap'o-ri",
     "wof:parent_id":1108746869,
     "wof:placetype":"locality",

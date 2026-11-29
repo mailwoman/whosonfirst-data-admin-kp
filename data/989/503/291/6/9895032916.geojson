@@ -9,6 +9,18 @@
     "geom:bbox":"129.41295,41.19004,129.41295,41.19004",
     "geom:latitude":41.19004,
     "geom:longitude":129.41295,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Yongban-dong",
+    "gn:country_code":"KP",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102675,
+    "gn:latitude":41.19004,
+    "gn:longitude":129.41295,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Yongban-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747019 (Myonggan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102675: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102675"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032916,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yongban-dong",
     "wof:parent_id":1108747019,
     "wof:placetype":"locality",

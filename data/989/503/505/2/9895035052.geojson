@@ -9,6 +9,19 @@
     "geom:bbox":"126.80372,38.171,126.80372,38.171",
     "geom:latitude":38.171,
     "geom:longitude":126.80372,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Tarak-kol",
+    "gn:country_code":"KP",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569882,
+    "gn:latitude":38.171,
+    "gn:longitude":126.80372,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Tarak-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569882"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035052,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tarak-kol",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

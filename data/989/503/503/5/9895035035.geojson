@@ -9,6 +9,19 @@
     "geom:bbox":"126.81781,38.17709,126.81781,38.17709",
     "geom:latitude":38.17709,
     "geom:longitude":126.81781,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Sopche-dong",
+    "gn:country_code":"KP",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569851,
+    "gn:latitude":38.17709,
+    "gn:longitude":126.81781,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"S\u014fpche-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569851: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569851"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035035,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fpche-dong",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

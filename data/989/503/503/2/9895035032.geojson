@@ -9,6 +9,19 @@
     "geom:bbox":"126.83138,38.17823,126.83138,38.17823",
     "geom:latitude":38.17823,
     "geom:longitude":126.83138,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1879105",
+    "gn:asciiname":"Sangch'on-dong",
+    "gn:country_code":"KP",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13569845,
+    "gn:latitude":38.17823,
+    "gn:longitude":126.83138,
+    "gn:modification_date":"2026-02-12",
+    "gn:name":"Sangch'on-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746915 (Jangphung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13569845: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13569845"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035032,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sangch'on-dong",
     "wof:parent_id":1108746915,
     "wof:placetype":"locality",

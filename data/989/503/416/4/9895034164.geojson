@@ -9,6 +9,19 @@
     "geom:bbox":"126.64989,39.94222,126.64989,39.94222",
     "geom:latitude":39.94222,
     "geom:longitude":126.64989,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"1866047",
+    "gn:asciiname":"Kindul",
+    "gn:country_code":"KP",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13103307,
+    "gn:latitude":39.94222,
+    "gn:longitude":126.64989,
+    "gn:modification_date":"2024-10-12",
+    "gn:name":"Kind\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747025 (Nyongwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13103307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13103307"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034164,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kind\u016dl",
     "wof:parent_id":1108747025,
     "wof:placetype":"locality",

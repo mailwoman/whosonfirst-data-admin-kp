@@ -9,6 +9,19 @@
     "geom:bbox":"124.56656,39.77565,124.56656,39.77565",
     "geom:latitude":39.77565,
     "geom:longitude":124.56656,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1878581",
+    "gn:asciiname":"Taegyedo-ri",
+    "gn:country_code":"KP",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623681,
+    "gn:latitude":39.77565,
+    "gn:longitude":124.56656,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Taegyedo-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747725 (Cholwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623681: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623681"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035601,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taegyedo-ri",
     "wof:parent_id":1108747725,
     "wof:placetype":"locality",

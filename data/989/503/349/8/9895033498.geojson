@@ -9,6 +9,18 @@
     "geom:bbox":"126.86976,39.48222,126.86976,39.48222",
     "geom:latitude":39.48222,
     "geom:longitude":126.86976,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Kumjong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":310,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12539532,
+    "gn:latitude":39.48222,
+    "gn:longitude":126.86976,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"K\u016dmj\u014fng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748031 (Sudong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12539532: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12539532"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033498,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u016dmj\u014fng-dong",
     "wof:parent_id":1108748031,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"126.52026,41.39491,126.52026,41.39491",
     "geom:latitude":41.39491,
     "geom:longitude":126.52026,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Tokpaugol",
+    "gn:country_code":"KP",
+    "gn:dem":316,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12142843,
+    "gn:latitude":41.39491,
+    "gn:longitude":126.52026,
+    "gn:modification_date":"2020-03-11",
+    "gn:name":"Tokpaugol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746919 (Jasong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12142843: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12142843"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033196,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Tokpaugol",
     "wof:parent_id":1108746919,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.50306,38.84306,125.50306,38.84306",
     "geom:latitude":38.84306,
     "geom:longitude":125.50306,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Taean",
+    "gn:country_code":"KP",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1865783,
+    "gn:latitude":38.84306,
+    "gn:longitude":125.50306,
+    "gn:modification_date":"2024-06-10",
+    "gn:name":"Taean",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748037 (Taean), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1865783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1865783"
         }
     ],
     "mz:is_current":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895032212,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Taean",
     "wof:parent_id":1108748037,
     "wof:placetype":"locality",

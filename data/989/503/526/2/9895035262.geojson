@@ -9,6 +9,19 @@
     "geom:bbox":"126.57789,38.15469,126.57789,38.15469",
     "geom:latitude":38.15469,
     "geom:longitude":126.57789,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875414",
+    "gn:asciiname":"T'aeyong-dong",
+    "gn:country_code":"KP",
+    "gn:dem":78,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578167,
+    "gn:latitude":38.15469,
+    "gn:longitude":126.57789,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"T'aeyong-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578167: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578167"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035262,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"T'aeyong-dong",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

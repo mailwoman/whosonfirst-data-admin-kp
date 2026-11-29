@@ -9,6 +9,18 @@
     "geom:bbox":"127.82554,38.98219,127.82554,38.98219",
     "geom:latitude":38.98219,
     "geom:longitude":127.82554,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Chongdong-ni",
+    "gn:country_code":"KP",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1927234,
+    "gn:latitude":38.98219,
+    "gn:longitude":127.82554,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Ch\u014fngd\u014fng-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747187 (Thongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1927234: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1927234"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032340,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014fngd\u014fng-ni",
     "wof:parent_id":1108747187,
     "wof:placetype":"locality",

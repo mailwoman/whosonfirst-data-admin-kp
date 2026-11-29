@@ -9,6 +9,19 @@
     "geom:bbox":"126.75032,38.64804,126.75032,38.64804",
     "geom:latitude":38.64804,
     "geom:longitude":126.75032,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1872704",
+    "gn:asciiname":"Me-gol",
+    "gn:country_code":"KP",
+    "gn:dem":318,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13574860,
+    "gn:latitude":38.64804,
+    "gn:longitude":126.75032,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"Me-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747045 (Phangyo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13574860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13574860"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035204,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Me-gol",
     "wof:parent_id":1108747045,
     "wof:placetype":"locality",

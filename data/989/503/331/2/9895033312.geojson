@@ -9,6 +9,18 @@
     "geom:bbox":"125.57537,37.86286,125.57537,37.86286",
     "geom:latitude":37.86286,
     "geom:longitude":125.57537,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Saeng-gol",
+    "gn:country_code":"KP",
+    "gn:dem":37,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12421330,
+    "gn:latitude":37.86286,
+    "gn:longitude":125.57537,
+    "gn:modification_date":"2022-02-19",
+    "gn:name":"Saeng-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747817 (Kangryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12421330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12421330"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033312,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Saeng-gol",
     "wof:parent_id":1108747817,
     "wof:placetype":"locality",

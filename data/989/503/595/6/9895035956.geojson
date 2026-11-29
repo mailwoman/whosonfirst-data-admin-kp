@@ -9,6 +9,19 @@
     "geom:bbox":"125.66059,39.99443,125.66059,39.99443",
     "geom:latitude":39.99443,
     "geom:longitude":125.66059,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1868849",
+    "gn:asciiname":"Uje",
+    "gn:country_code":"KP",
+    "gn:dem":138,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13644328,
+    "gn:latitude":39.99443,
+    "gn:longitude":125.66059,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Uje",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747183 (Thaechon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13644328: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13644328"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035956,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Uje",
     "wof:parent_id":1108747183,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.45802,38.31499,125.45802,38.31499",
     "geom:latitude":38.31499,
     "geom:longitude":125.45802,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Mangil-dong",
+    "gn:country_code":"KP",
+    "gn:dem":96,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489903,
+    "gn:latitude":38.31499,
+    "gn:longitude":125.45802,
+    "gn:modification_date":"2022-06-21",
+    "gn:name":"Mangil-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747123 (Sinchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489903: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489903"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033359,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mangil-dong",
     "wof:parent_id":1108747123,
     "wof:placetype":"locality",

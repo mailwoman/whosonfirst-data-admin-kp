@@ -9,6 +9,18 @@
     "geom:bbox":"126.31297,39.14618,126.31297,39.14618",
     "geom:latitude":39.14618,
     "geom:longitude":126.31297,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Koji-dong",
+    "gn:country_code":"KP",
+    "gn:dem":352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6366796,
+    "gn:latitude":39.14618,
+    "gn:longitude":126.31297,
+    "gn:modification_date":"2023-06-14",
+    "gn:name":"K\u014fji-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746883 (Hoechang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6366796: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6366796"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032557,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"K\u014fji-dong",
     "wof:parent_id":1108746883,
     "wof:placetype":"locality",

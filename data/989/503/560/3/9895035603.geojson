@@ -9,6 +9,19 @@
     "geom:bbox":"124.64723,39.77167,124.64723,39.77167",
     "geom:latitude":39.77167,
     "geom:longitude":124.64723,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1878581",
+    "gn:asciiname":"Paem-gol",
+    "gn:country_code":"KP",
+    "gn:dem":32,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623688,
+    "gn:latitude":39.77167,
+    "gn:longitude":124.64723,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Paem-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747725 (Cholwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623688: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623688"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035603,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Paem-gol",
     "wof:parent_id":1108747725,
     "wof:placetype":"locality",

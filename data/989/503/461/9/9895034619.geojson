@@ -9,6 +9,19 @@
     "geom:bbox":"127.95001,38.82083,127.95001,38.82083",
     "geom:latitude":38.82083,
     "geom:longitude":127.95001,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1867930",
+    "gn:asciiname":"Myongmunam-ni",
+    "gn:country_code":"KP",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524204,
+    "gn:latitude":38.82083,
+    "gn:longitude":127.95001,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"My\u014fngmunam-ni",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747187 (Thongchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524204: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524204"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034619,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"My\u014fngmunam-ni",
     "wof:parent_id":1108747187,
     "wof:placetype":"locality",

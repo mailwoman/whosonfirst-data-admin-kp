@@ -9,6 +9,18 @@
     "geom:bbox":"127.08915,39.47322,127.08915,39.47322",
     "geom:latitude":39.47322,
     "geom:longitude":127.08915,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Haksan",
+    "gn:country_code":"KP",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1888912,
+    "gn:latitude":39.47322,
+    "gn:longitude":127.08915,
+    "gn:modification_date":"2024-11-13",
+    "gn:name":"Haksan",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746977 (Kowon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1888912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1888912"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032278,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Haksan",
     "wof:parent_id":1108746977,
     "wof:placetype":"locality",

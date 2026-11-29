@@ -9,6 +9,18 @@
     "geom:bbox":"125.34447,38.28871,125.34447,38.28871",
     "geom:latitude":38.28871,
     "geom:longitude":125.34447,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Hansaemol",
+    "gn:country_code":"KP",
+    "gn:dem":114,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489887,
+    "gn:latitude":38.28871,
+    "gn:longitude":125.34447,
+    "gn:modification_date":"2022-06-21",
+    "gn:name":"Hansaemol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747123 (Sinchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489887: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489887"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033353,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hansaemol",
     "wof:parent_id":1108747123,
     "wof:placetype":"locality",

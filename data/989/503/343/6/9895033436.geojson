@@ -9,6 +9,18 @@
     "geom:bbox":"127.45866,38.77101,127.45866,38.77101",
     "geom:latitude":38.77101,
     "geom:longitude":127.45866,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Mogunmal",
+    "gn:country_code":"KP",
+    "gn:dem":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12512165,
+    "gn:latitude":38.77101,
+    "gn:longitude":127.45866,
+    "gn:modification_date":"2023-02-12",
+    "gn:name":"Mogunmal",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746887 (Hoeyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12512165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12512165"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033436,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Mogunmal",
     "wof:parent_id":1108746887,
     "wof:placetype":"locality",

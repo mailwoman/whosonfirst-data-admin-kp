@@ -9,6 +9,19 @@
     "geom:bbox":"126.06289,38.46347,126.06289,38.46347",
     "geom:latitude":38.46347,
     "geom:longitude":126.06289,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870041",
+    "gn:asciiname":"Norumok",
+    "gn:country_code":"KP",
+    "gn:dem":62,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13655265,
+    "gn:latitude":38.46347,
+    "gn:longitude":126.06289,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Norumok",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13655265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13655265"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895036001,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Norumok",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

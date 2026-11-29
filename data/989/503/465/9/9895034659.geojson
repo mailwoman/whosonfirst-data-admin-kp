@@ -9,6 +9,19 @@
     "geom:bbox":"127.33795,38.98215,127.33795,38.98215",
     "geom:latitude":38.98215,
     "geom:longitude":127.33795,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1879673",
+    "gn:asciiname":"Hak-kol",
+    "gn:country_code":"KP",
+    "gn:dem":608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13533118,
+    "gn:latitude":38.98215,
+    "gn:longitude":127.33795,
+    "gn:modification_date":"2025-10-16",
+    "gn:name":"Hak-kol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746845 (Anbyon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13533118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13533118"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034659,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Hak-kol",
     "wof:parent_id":1108746845,
     "wof:placetype":"locality",

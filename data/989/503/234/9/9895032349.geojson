@@ -9,6 +9,18 @@
     "geom:bbox":"127.04579,38.40921,127.04579,38.40921",
     "geom:latitude":38.40921,
     "geom:longitude":127.04579,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Sadamul",
+    "gn:country_code":"KP",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1931102,
+    "gn:latitude":38.40921,
+    "gn:longitude":127.04579,
+    "gn:modification_date":"2022-11-12",
+    "gn:name":"Sadamul",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747947 (Pyonggang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931102"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032349,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sadamul",
     "wof:parent_id":1108747947,
     "wof:placetype":"locality",

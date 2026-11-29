@@ -9,6 +9,19 @@
     "geom:bbox":"127.25778,40.11781,127.25778,40.11781",
     "geom:latitude":40.11781,
     "geom:longitude":127.25778,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2039115",
+    "gn:asciiname":"Solbanmaul",
+    "gn:country_code":"KP",
+    "gn:dem":457,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12907911,
+    "gn:latitude":40.11781,
+    "gn:longitude":127.25778,
+    "gn:modification_date":"2024-06-11",
+    "gn:name":"Solbanma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748109 (Yonggwan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12907911: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12907911"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034040,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Solbanma\u016dl",
     "wof:parent_id":1108748109,
     "wof:placetype":"locality",

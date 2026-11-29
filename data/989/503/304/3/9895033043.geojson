@@ -9,6 +9,18 @@
     "geom:bbox":"129.73708,41.93486,129.73708,41.93486",
     "geom:latitude":41.93486,
     "geom:longitude":129.73708,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Nulme-gol",
+    "gn:country_code":"KP",
+    "gn:dem":215,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119089,
+    "gn:latitude":41.93486,
+    "gn:longitude":129.73708,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"N\u016dlme-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747943 (Puryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119089: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119089"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033043,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"N\u016dlme-gol",
     "wof:parent_id":1108747943,
     "wof:placetype":"locality",

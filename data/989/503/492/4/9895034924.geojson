@@ -9,6 +9,19 @@
     "geom:bbox":"125.25771,39.98224,125.25771,39.98224",
     "geom:latitude":39.98224,
     "geom:longitude":125.25771,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1875101",
+    "gn:asciiname":"Yokhung-dong",
+    "gn:country_code":"KP",
+    "gn:dem":79,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13557899,
+    "gn:latitude":39.98224,
+    "gn:longitude":125.25771,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Y\u014fkh\u016dng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747859 (Kusong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13557899: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13557899"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034924,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fkh\u016dng-dong",
     "wof:parent_id":1108747859,
     "wof:placetype":"locality",

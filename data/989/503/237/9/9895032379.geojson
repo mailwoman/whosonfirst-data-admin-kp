@@ -9,6 +9,18 @@
     "geom:bbox":"126.16843,38.63712,126.16843,38.63712",
     "geom:latitude":38.63712,
     "geom:longitude":126.16843,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Songhyon-dong-maul",
+    "gn:country_code":"KP",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1931634,
+    "gn:latitude":38.63712,
+    "gn:longitude":126.16843,
+    "gn:modification_date":"2026-04-17",
+    "gn:name":"Songhy\u014fn-dong-ma\u016dl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747145 (Sohung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1931634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1931634"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032379,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Songhy\u014fn-dong-ma\u016dl",
     "wof:parent_id":1108747145,
     "wof:placetype":"locality",

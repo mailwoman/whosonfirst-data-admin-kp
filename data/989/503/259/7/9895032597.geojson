@@ -9,6 +9,18 @@
     "geom:bbox":"125.88917,38.92533,125.88917,38.92533",
     "geom:latitude":38.92533,
     "geom:longitude":125.88917,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Unhadong",
+    "gn:country_code":"KP",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792036,
+    "gn:latitude":38.92533,
+    "gn:longitude":125.88917,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"\u016cnhadong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747951 (Pyongyang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792036"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032597,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u016cnhadong",
     "wof:parent_id":1108747951,
     "wof:placetype":"locality",

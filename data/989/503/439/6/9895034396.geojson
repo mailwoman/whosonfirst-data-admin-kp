@@ -9,6 +9,19 @@
     "geom:bbox":"129.83753,42.50275,129.83753,42.50275",
     "geom:latitude":42.50275,
     "geom:longitude":129.83753,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"2044094",
+    "gn:asciiname":"Ye-dong",
+    "gn:country_code":"KP",
+    "gn:dem":385,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13398529,
+    "gn:latitude":42.50275,
+    "gn:longitude":129.83753,
+    "gn:modification_date":"2025-06-15",
+    "gn:name":"Ye-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746885 (Hoeryong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13398529: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13398529"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034396,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ye-dong",
     "wof:parent_id":1108746885,
     "wof:placetype":"locality",

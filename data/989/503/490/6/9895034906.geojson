@@ -9,6 +9,19 @@
     "geom:bbox":"127.00091,38.4064,127.00091,38.4064",
     "geom:latitude":38.4064,
     "geom:longitude":127.00091,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"1878166",
+    "gn:asciiname":"Yongjin",
+    "gn:country_code":"KP",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13552777,
+    "gn:latitude":38.4064,
+    "gn:longitude":127.00091,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Y\u014fngjin",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747727 (Cholwon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13552777: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13552777"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034906,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Y\u014fngjin",
     "wof:parent_id":1108747727,
     "wof:placetype":"locality",

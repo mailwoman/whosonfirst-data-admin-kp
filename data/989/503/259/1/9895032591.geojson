@@ -9,6 +9,18 @@
     "geom:bbox":"126.24317,39.04867,126.24317,39.04867",
     "geom:latitude":39.04867,
     "geom:longitude":126.24317,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Kutpari",
+    "gn:country_code":"KP",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11792021,
+    "gn:latitude":39.04867,
+    "gn:longitude":126.24317,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Kutpari",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747811 (Kangdong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11792021: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11792021"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032591,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kutpari",
     "wof:parent_id":1108747811,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.86155,40.13533,125.86155,40.13533",
     "geom:latitude":40.13533,
     "geom:longitude":125.86155,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Chosambong",
+    "gn:country_code":"KP",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607133,
+    "gn:latitude":40.13533,
+    "gn:longitude":125.86155,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Chosambong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748089 (Unsan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607133: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607133"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033725,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chosambong",
     "wof:parent_id":1108748089,
     "wof:placetype":"locality",

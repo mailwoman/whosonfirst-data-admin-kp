@@ -9,6 +9,18 @@
     "geom:bbox":"124.5552,39.75934,124.5552,39.75934",
     "geom:latitude":39.75934,
     "geom:longitude":124.5552,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Maemsom",
+    "gn:country_code":"KP",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13623684,
+    "gn:latitude":39.75934,
+    "gn:longitude":124.5552,
+    "gn:modification_date":"2026-05-14",
+    "gn:name":"Maems\u014fm",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85676633 (North P'y\u014fngan), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13623684: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13623684"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090359,
-    "wof:lastmodified":1795746181,
+    "wof:lastmodified":1795932785,
     "wof:name":"Maems\u014fm",
     "wof:parent_id":85676633,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"129.02826,41.05807,129.02826,41.05807",
     "geom:latitude":41.05807,
     "geom:longitude":129.02826,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Sae-gol",
+    "gn:country_code":"KP",
+    "gn:dem":1263,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12102826,
+    "gn:latitude":41.05807,
+    "gn:longitude":129.02826,
+    "gn:modification_date":"2019-11-08",
+    "gn:name":"Sae-gol",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746955 (Kilju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12102826: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12102826"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032945,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sae-gol",
     "wof:parent_id":1108746955,
     "wof:placetype":"locality",

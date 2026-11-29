@@ -9,6 +9,18 @@
     "geom:bbox":"128.69446,41.25782,128.69446,41.25782",
     "geom:latitude":41.25782,
     "geom:longitude":128.69446,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Sinyu-tong",
+    "gn:country_code":"KP",
+    "gn:dem":1368,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12109317,
+    "gn:latitude":41.25782,
+    "gn:longitude":128.69446,
+    "gn:modification_date":"2025-12-16",
+    "gn:name":"Sinyu-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747209 (Unhung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109317"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033022,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Sinyu-tong",
     "wof:parent_id":1108747209,
     "wof:placetype":"locality",

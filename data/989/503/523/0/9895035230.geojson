@@ -9,6 +9,19 @@
     "geom:bbox":"126.51052,38.18601,126.51052,38.18601",
     "geom:latitude":38.18601,
     "geom:longitude":126.51052,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1875414",
+    "gn:asciiname":"Sokpaei",
+    "gn:country_code":"KP",
+    "gn:dem":55,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13578073,
+    "gn:latitude":38.18601,
+    "gn:longitude":126.51052,
+    "gn:modification_date":"2026-01-21",
+    "gn:name":"S\u014fkpaei",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747851 (Kumchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13578073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13578073"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035230,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"S\u014fkpaei",
     "wof:parent_id":1108747851,
     "wof:placetype":"locality",

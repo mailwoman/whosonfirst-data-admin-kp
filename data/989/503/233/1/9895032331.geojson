@@ -9,6 +9,18 @@
     "geom:bbox":"127.89918,38.45986,127.89918,38.45986",
     "geom:latitude":38.45986,
     "geom:longitude":127.89918,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Punjisu-ri",
+    "gn:country_code":"KP",
+    "gn:dem":466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":1927155,
+    "gn:latitude":38.45986,
+    "gn:longitude":127.89918,
+    "gn:modification_date":"2025-09-09",
+    "gn:name":"Punjisu-ri",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746849 (Changdo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1927155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1927155"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032331,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Punjisu-ri",
     "wof:parent_id":1108746849,
     "wof:placetype":"locality",

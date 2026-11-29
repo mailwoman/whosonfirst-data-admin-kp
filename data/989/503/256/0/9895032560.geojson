@@ -9,6 +9,18 @@
     "geom:bbox":"126.874,38.89282,126.874,38.89282",
     "geom:latitude":38.89282,
     "geom:longitude":126.874,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Samgak-tong",
+    "gn:country_code":"KP",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":6366965,
+    "gn:latitude":38.89282,
+    "gn:longitude":126.874,
+    "gn:modification_date":"2025-11-16",
+    "gn:name":"Samgak-tong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6366965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6366965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032560,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Samgak-tong",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

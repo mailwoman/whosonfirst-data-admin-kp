@@ -9,6 +9,19 @@
     "geom:bbox":"126.89151,38.92423,126.89151,38.92423",
     "geom:latitude":38.92423,
     "geom:longitude":126.89151,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870370",
+    "gn:asciiname":"Unhaeng-dong",
+    "gn:country_code":"KP",
+    "gn:dem":442,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13542882,
+    "gn:latitude":38.92423,
+    "gn:longitude":126.89151,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"\u016cnhaeng-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13542882: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13542882"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034787,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"\u016cnhaeng-dong",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

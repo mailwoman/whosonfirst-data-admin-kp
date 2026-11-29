@@ -9,6 +9,18 @@
     "geom:bbox":"130.37746,42.53856,130.37746,42.53856",
     "geom:latitude":42.53856,
     "geom:longitude":130.37746,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Kuksu-dong",
+    "gn:country_code":"KP",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":12083753,
+    "gn:latitude":42.53856,
+    "gn:longitude":130.37746,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Kuksu-dong",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746997 (Kyonghung), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12083753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12083753"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032618,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Kuksu-dong",
     "wof:parent_id":1108746997,
     "wof:placetype":"locality",

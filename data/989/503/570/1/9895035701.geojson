@@ -9,6 +9,19 @@
     "geom:bbox":"125.76383,38.69785,125.76383,38.69785",
     "geom:latitude":38.69785,
     "geom:longitude":125.76383,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1876874",
+    "gn:asciiname":"Yangjong",
+    "gn:country_code":"KP",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628579,
+    "gn:latitude":38.69785,
+    "gn:longitude":125.76383,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Yangj\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747765 (Hwangju), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628579"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895035701,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Yangj\u014fng",
     "wof:parent_id":1108747765,
     "wof:placetype":"locality",

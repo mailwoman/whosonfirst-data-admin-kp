@@ -9,6 +9,18 @@
     "geom:bbox":"129.22168,40.74237,129.22168,40.74237",
     "geom:latitude":40.74237,
     "geom:longitude":129.22168,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Haksong",
+    "gn:country_code":"KP",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12158886,
+    "gn:latitude":40.74237,
+    "gn:longitude":129.22168,
+    "gn:modification_date":"2020-07-13",
+    "gn:name":"Haks\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746957 (Kim Chaek), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12158886: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12158886"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033251,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Haks\u014fng",
     "wof:parent_id":1108746957,
     "wof:placetype":"locality",

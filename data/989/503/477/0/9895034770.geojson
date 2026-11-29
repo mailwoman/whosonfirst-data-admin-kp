@@ -9,6 +9,19 @@
     "geom:bbox":"126.83847,38.93343,126.83847,38.93343",
     "geom:latitude":38.93343,
     "geom:longitude":126.83847,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"1870370",
+    "gn:asciiname":"Twisaebol",
+    "gn:country_code":"KP",
+    "gn:dem":227,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13542833,
+    "gn:latitude":38.93343,
+    "gn:longitude":126.83847,
+    "gn:modification_date":"2025-11-18",
+    "gn:name":"Twisaeb\u014fl",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108748001 (Sinphyong), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13542833: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13542833"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895034770,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Twisaeb\u014fl",
     "wof:parent_id":1108748001,
     "wof:placetype":"locality",

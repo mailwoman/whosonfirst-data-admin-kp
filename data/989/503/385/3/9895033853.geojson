@@ -9,6 +9,18 @@
     "geom:bbox":"126.2734,40.3748,126.2734,40.3748",
     "geom:latitude":40.3748,
     "geom:longitude":126.2734,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chungp'yong",
+    "gn:country_code":"KP",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12791341,
+    "gn:latitude":40.3748,
+    "gn:longitude":126.2734,
+    "gn:modification_date":"2024-04-24",
+    "gn:name":"Chungp'y\u014fng",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747789 (Jonchon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12791341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12791341"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033853,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Chungp'y\u014fng",
     "wof:parent_id":1108747789,
     "wof:placetype":"locality",

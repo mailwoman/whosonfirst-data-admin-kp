@@ -9,6 +9,18 @@
     "geom:bbox":"127.35548,41.45459,127.35548,41.45459",
     "geom:latitude":41.45459,
     "geom:longitude":127.35548,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Rajuk",
+    "gn:country_code":"KP",
+    "gn:dem":504,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12120994,
+    "gn:latitude":41.45459,
+    "gn:longitude":127.35548,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Rajuk",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108746965 (Kimh Yong Jik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12120994: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12120994"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895033119,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Rajuk",
     "wof:parent_id":1108746965,
     "wof:placetype":"locality",

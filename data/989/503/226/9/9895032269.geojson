@@ -9,6 +9,18 @@
     "geom:bbox":"125.65361,38.9175,125.65361,38.9175",
     "geom:latitude":38.9175,
     "geom:longitude":125.65361,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Choksol-li",
+    "gn:country_code":"KP",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1878626,
+    "gn:latitude":38.9175,
+    "gn:longitude":125.65361,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Ch\u014fks\u014fl-li",
+    "gn:timezone":"Asia/Pyongyang",
     "iso:country":"KP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108747815 (Kangnam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1878626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1878626"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895032269,
-    "wof:lastmodified":1795734963,
+    "wof:lastmodified":1795932785,
     "wof:name":"Ch\u014fks\u014fl-li",
     "wof:parent_id":1108747815,
     "wof:placetype":"locality",
