@@ -28,160 +28,18 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ace_x_preferred":[
-        "Hamgyeong Utara"
-    ],
-    "name:ara_x_preferred":[
-        "\u0645\u0646\u0637\u0642\u0629 \u0634\u0645\u0627\u0644 \u0647\u0627\u0645\u063a\u064a\u0648\u0646\u063a"
-    ],
-    "name:aze_x_preferred":[
-        "Hamqyon-Pukto"
-    ],
-    "name:ban_x_preferred":[
-        "Hamgyong Kal\u00e9r"
-    ],
     "name:bel_x_preferred":[
         "\u0425\u0430\u043c\u0433\u0451\u043d-\u041f\u0443\u043a\u0442\u0430"
     ],
-    "name:bel_x_variant":[
-        "\u0425\u0430\u043c\u0433\u0451\u043d-\u041f\u0443\u043a\u0442\u043e"
-    ],
-    "name:bul_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u0435\u043d \u0425\u0430\u043c\u0433\u044c\u043e\u043d"
-    ],
-    "name:cat_x_preferred":[
-        "Hamgyong del Nord"
-    ],
-    "name:cdo_x_preferred":[
-        "Hamgy\u014fng B\u00e1e\u0324k-d\u00f4\u0324"
-    ],
-    "name:ceb_x_preferred":[
-        "Hambuk"
-    ],
-    "name:ces_x_preferred":[
-        "Severn\u00ed Hamgj\u014fng"
-    ],
-    "name:dan_x_preferred":[
-        "Nord-Hamgyong"
-    ],
-    "name:deu_x_preferred":[
-        "Hamgy\u014fng-pukto"
-    ],
     "name:eng_x_preferred":[
-        "Hamgyong-bukto"
-    ],
-    "name:epo_x_preferred":[
-        "Nord-Hamgjong"
-    ],
-    "name:eus_x_preferred":[
-        "Ipar Hamgyong"
-    ],
-    "name:fas_x_preferred":[
-        "\u0627\u0633\u062a\u0627\u0646 \u0647\u0627\u0645\u06af\u06cc\u0648\u0646\u06af \u0634\u0645\u0627\u0644\u06cc"
-    ],
-    "name:fin_x_preferred":[
-        "Pohjois-Hamgy\u014fng"
-    ],
-    "name:fra_x_preferred":[
-        "Hamgyong du Nord"
-    ],
-    "name:frr_x_preferred":[
-        "Nuurd Hamgy\u014fng"
-    ],
-    "name:hak_x_preferred":[
-        "Hamgy\u014fng Pet-tho"
-    ],
-    "name:heb_x_preferred":[
-        "\u05e6\u05e4\u05d5\u05df \u05d4\u05d0\u05de\u05d2\u05d9\u05d5\u05e0\u05d2"
-    ],
-    "name:hun_x_preferred":[
-        "\u00c9szak-Hamgjong"
-    ],
-    "name:ind_x_preferred":[
-        "Hamgyong Utara"
-    ],
-    "name:ita_x_preferred":[
-        "Nord Hamgyong"
-    ],
-    "name:jpn_x_preferred":[
-        "\u54b8\u93e1\u5317\u9053"
+        "Rason"
     ],
     "name:kor_x_preferred":[
         "\ub098\uc120"
     ],
-    "name:kor_x_variant":[
-        "\ud568\uacbd\ubd81\ub3c4",
-        "Hamgy\u014fng-bukto"
-    ],
-    "name:lit_x_preferred":[
-        "\u0160iaur\u0117s Hamgiongo provincija"
-    ],
-    "name:mon_x_preferred":[
-        "\u0423\u043c\u0430\u0440 \u0425\u0430\u043c\u0433\u0451\u043d"
-    ],
-    "name:nan_x_preferred":[
-        "Hamgyong Pak-t\u014d"
-    ],
-    "name:nds_x_preferred":[
-        "Noord-Hamgyong"
-    ],
-    "name:nld_x_preferred":[
-        "Hamgy\u014fng-pukto"
-    ],
-    "name:nob_x_preferred":[
-        "Nord-Hamgyong"
-    ],
-    "name:pnb_x_preferred":[
-        "\u0627\u062a\u0644\u0627 \u06c1\u0627\u0645\u06af\u06cc\u0648\u0646\u06af"
-    ],
-    "name:pol_x_preferred":[
-        "Hamgy\u014fng P\u00f3\u0142nocny"
-    ],
-    "name:por_x_preferred":[
-        "Hamgyong Norte"
-    ],
-    "name:rus_x_preferred":[
-        "\u0425\u0430\u043c\u0433\u0451\u043d-\u041f\u0443\u043a\u0442\u043e"
-    ],
-    "name:sco_x_preferred":[
-        "Hamgyongbuk-do"
-    ],
-    "name:slv_x_preferred":[
-        "Provinca Ju\u017eni Hamgyong"
-    ],
-    "name:spa_x_preferred":[
-        "Hamgy\u014fng del Norte"
-    ],
-    "name:srp_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u043d\u0438 \u0425\u0430\u043c\u0433\u0458\u043e\u043d\u0433"
-    ],
-    "name:swe_x_preferred":[
-        "Norra Hamgyong"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e2e\u0e31\u0e21\u0e01\u0e22\u0e47\u0e2d\u0e07\u0e40\u0e2b\u0e19\u0e37\u0e2d"
-    ],
-    "name:tur_x_preferred":[
-        "Kuzey Hamgyong"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0456\u0432\u043d\u0456\u0447\u043d\u0430 \u043f\u0440\u043e\u0432\u0456\u043d\u0446\u0456\u044f \u0425\u0430\u043c\u0433\u044c\u043e\u043d"
-    ],
     "name:und_x_variant":[
         "\ub77c\uc120\ud2b9\ubcc4\uc2dc",
         "Hampuk"
-    ],
-    "name:urd_x_preferred":[
-        "\u0634\u0645\u0627\u0644\u06cc \u06c1\u0627\u0645\u06af\u06cc\u0648\u0646\u06af \u0635\u0648\u0628\u06c1"
-    ],
-    "name:vie_x_preferred":[
-        "Hamgyong B\u1eafc"
-    ],
-    "name:yue_x_preferred":[
-        "\u54b8\u93e1\u5317\u9053"
-    ],
-    "name:zho_x_preferred":[
-        "\u54b8\u955c\u5317\u9053"
     ],
     "qs:a0":"North Korea",
     "qs:a0_lc":"KP",
@@ -205,11 +63,11 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2044245,
+        "gn:id":2054927,
         "gp:id":2345958,
         "iso:code":"KP-13",
         "qs_pg:id":894912,
-        "wd:id":"Q109361",
+        "wd:id":"Q221734",
         "wk:page":"North Hamgyong Province"
     },
     "wof:concordances_official":"iso:code",
@@ -232,7 +90,7 @@
     "wof:lang_x_spoken":[
         "kor"
     ],
-    "wof:lastmodified":1695884519,
+    "wof:lastmodified":1796117942,
     "wof:name":"Ras\u014fn",
     "wof:parent_id":85632639,
     "wof:placetype":"region",
